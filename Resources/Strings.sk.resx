@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Uložiť</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Zrušiť</value></data>
+  <data name="Close" xml:space="preserve"><value>Zavrieť</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Obnoviť</value></data>
+  <data name="Back" xml:space="preserve"><value>Späť</value></data>
+  <data name="Next" xml:space="preserve"><value>Ďalej</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Použiť a spustiť</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Zobraziť ukážku</value></data>
+  <data name="Browse" xml:space="preserve"><value>Prehľadávať</value></data>
+  <data name="Delete" xml:space="preserve"><value>Odstrániť</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Pridať kategóriu</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Pridať priečinok</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Pridať masku súboru</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Pridať masku ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Jazyky</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Auto (jazyk systému)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Jazyk môžete neskôr zmeniť v Nastaveniach.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} – Sprievodca nastavením</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} – Nastavenia</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} – Denník operácií</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Starí inštalatéri</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} – triedič sťahovania</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Krok 1 zo 6 – Jazyk</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Krok 2 zo 6 - Cieľ</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Krok 3 zo 6 – Kategórie</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Krok 4 zo 6 - Inštalatéri</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Krok 5 zo 6 – Vylúčenia</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Krok 6 zo 6 – Skontrolujte a požiadajte</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Vyberte jazyk rozhrania</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Program dokáže automaticky zistiť jazyk vášho systému.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Vyberte, kde budú umiestnené zoradené súbory</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Inside Downloads (odporúčané)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Vnútri sťahovania</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Vedľa položky na prevzatie ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Vlastný priečinok</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Zdrojový priečinok:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Štruktúra priečinkov bude vyzerať takto</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(žiadne vybraté kategórie – súbory zostanú tam, kde sú)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Vyberte kategórie, ktoré potrebujete. Môžete ich premenovať - ​​názov sa stane názvom priečinka.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Uveďte prípony oddelené čiarkami. Kategória „{0}“ zahŕňa všetko ostatné.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Povolené</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Názov priečinka</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Rozšírenia (oddelené čiarkou)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Inštalátori sú najčastejšou príčinou neporiadku v súboroch na stiahnutie</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Presuňte sa do priečinka „{0}“.</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Presuňte inštalátory do samostatného priečinka</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Nedotýkajte sa inštalatérov</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Nedotýkajte sa inštalatérov</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Ponúknite odstránenie starých inštalátorov</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Dni:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>dní</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Program sám od seba nikdy nič nevymaže: zobrazí sa upozornenie s tlačidlami „{0}“ a „{1}“.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Program sa nikdy nedotkne súborov a priečinkov z tohto zoznamu</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Príklad: {0} je pracovný priečinok, ktorý by sa nemal triediť; maska ​​{1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Kliknutím na „{0}“ zobrazíte plán triedenia.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Triediť existujúce súbory ihneď po použití</value></data>
+  <data name="File" xml:space="preserve"><value>Súbor</value></data>
+  <data name="Category" xml:space="preserve"><value>Kategória</value></data>
+  <data name="Destination" xml:space="preserve"><value>Cieľ</value></data>
+  <data name="Note" xml:space="preserve"><value>Poznámka</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>Súbory ({0}) by boli presunuté, {1} preskočené.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>Počet starých inštalátorov starších ako {1} dní bude ponúknutých na odstránenie.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Odstránenie starých inštalátorov je zakázané.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Nepodarilo sa vytvoriť ukážku: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Zdroj: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Plán: presunúť {0} súborov, preskočiť {1}, staré inštalátory: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Chyba ukážky: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Akcie</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Reštartujte sprievodcu nastavením</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Zrušiť posledné triedenie</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Obnoviť triedenie</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Otvorte denník</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Súbory sa vymažú až po vašom potvrdení v okne s upozornením.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Spustite pri štarte systému Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Sledujte priečinok Stiahnuté súbory</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Považujte súbor za dokončený, keď jeho veľkosť zostane nezmenená</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>sek.</value></data>
+  <data name="Time" xml:space="preserve"><value>Čas</value></data>
+  <data name="From" xml:space="preserve"><value>Od</value></data>
+  <data name="To" xml:space="preserve"><value>Komu</value></data>
+  <data name="Status" xml:space="preserve"><value>Stav</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Presunúť históriu</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Presunuté</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Nedokončené</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Odstránené</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Vymazať denník</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Odporúčame vymazať staré inštalačné programy</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Vyberte tie, ktoré môžete odstrániť. Bez vášho potvrdenia sa nič nevymaže.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Odstrániť vybraté</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Všetky si ponechajte</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} dní</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Otvorte nastavenia</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Otvorte denník</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pauza</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Obnoviť</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Zrušiť posledné triedenie</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Obnoviť triedenie</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Odísť</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Triedenie je aktívne.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Pozastavené</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Nové súbory sa zatiaľ netriedia.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Triedenie bolo obnovené</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Program opäť sleduje súbory na stiahnutie.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Starí inštalatéri</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Ponúknuť odstránenie {0} inštalátorov starších ako {1} dní.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Inštalátory boli odstránené</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Odstránené súbory: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Zrušiť posledné triedenie</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Obnoviť triedenie</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Vrátiť všetky súbory z triediacich priečinkov späť do Stiahnuté a odstrániť prázdne priečinky?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Nastavenia a protokol sa nezmenia. Nebudú odstránené žiadne súbory.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Vrátené súbory: {0}. Odstránené prázdne priečinky: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Nepodarilo sa vrátiť: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Preskočené priečinky: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} – chyba</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Nie je potrebné nič vrátiť späť – denník presunov je prázdny.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Vrátené: {0} z {1} súborov sa vrátilo do pôvodných umiestnení.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Dočasný stiahnutý súbor – preskočený</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Vylúčené pravidlom</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Inštalátori zostanú nedotknuté</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Žiadna zodpovedajúca kategória</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Starý inštalátor - ponúkne sa odstránenie</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Inštalatéri</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>dokumenty</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Obrázky</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Archívy</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Zvuk</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Iné</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>všetko ostatné</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Priečinok: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Maska: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Vyberte priečinok</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Priečinky a kategórie</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Inštalatéri a výnimky</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Správanie a bezpečnosť</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Overenie kopírovania zlyhalo: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Priečinky premenované: {0}. Presunuté súbory: {1}. Zlyhalo: {2}.</value></data>
+</root>

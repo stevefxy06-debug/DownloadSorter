@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Gorde</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Utzi</value></data>
+  <data name="Close" xml:space="preserve"><value>Itxi</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Freskatu</value></data>
+  <data name="Back" xml:space="preserve"><value>Itzuli</value></data>
+  <data name="Next" xml:space="preserve"><value>Hurrengoa</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Aplikatu eta exekutatu</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Erakutsi aurrebista</value></data>
+  <data name="Browse" xml:space="preserve"><value>Arakatu</value></data>
+  <data name="Delete" xml:space="preserve"><value>Ezabatu</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Gehitu kategoria</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Gehitu karpeta</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Gehitu fitxategi-maskara</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Gehitu maskara ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Hizkuntzak</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Auto (sistemaren hizkuntza)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Geroago hizkuntza alda dezakezu Ezarpenak atalean.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - Konfigurazio morroia</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - Ezarpenak</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - Eragiketen erregistroa</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Instalatzaile zaharrak</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - deskargak sailkatzeko</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>6tik 1. urratsa - Hizkuntza</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>6tik 2. urratsa - Helmuga</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>6tik 3. urratsa - Kategoriak</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>6tik 4. urratsa - Instalatzaileak</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>6tik 5. urratsa - Bazterketak</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>6tik 6. urratsa - Berrikusi eta aplikatu</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Aukeratu interfazearen hizkuntza</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Programak zure sistemaren hizkuntza automatikoki hauteman dezake.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Aukeratu non kokatuko diren ordenatutako fitxategiak</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Barruko deskargak (gomendatua)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Deskargak barne</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Deskargaren ondoan ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Karpeta pertsonalizatua</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Iturburu karpeta:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Karpeta egiturak itxura hau izango du</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(ez dago kategoriarik hautatu - fitxategiak dauden lekuan geratuko dira)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Hautatu behar dituzun kategoriak. Izena aldatu dezakezu - izena karpeta-izen bihurtzen da.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Zerrenda luzapenak komaz bereizita. "{0}" kategoriak gainontzeko guztia hartzen du.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Gaituta</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Karpeta izena</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Luzapenak (komaz bereizita)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Instalatzaileak dira Deskargan nahaste-kausa ohikoena</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Mugitu "{0}" karpetara</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Eraman instalatzaileak beste karpeta batera</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Ez ukitu instalatzaileak</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Ez ukitu instalatzaileak</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Instalatzaile zaharrak ezabatzeko eskaintza</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Egunak:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>egunak</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Programak ez du inoiz ezer ezabatuko berez: "{0}" eta "{1}" botoiekin jakinarazpen bat agertuko da.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Programak ez ditu inoiz zerrenda honetako fitxategiak eta karpetak ukitzen</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Adibidez: {0} ordenatu behar ez den laneko karpeta da; maskara {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Sakatu "{0}" ordenatzeko plana ikusteko.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Ordenatu lehendik dauden fitxategiak aplikatu eta berehala</value></data>
+  <data name="File" xml:space="preserve"><value>Fitxategia</value></data>
+  <data name="Category" xml:space="preserve"><value>Kategoria</value></data>
+  <data name="Destination" xml:space="preserve"><value>Helmuga</value></data>
+  <data name="Note" xml:space="preserve"><value>Oharra</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} fitxategi mugituko lirateke, {1} saltatu.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{1} egun baino zaharragoak diren {0} instalatzaile zaharrak eskainiko dira ezabatzeko.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Instalatzaile zaharrak ezabatzea desgaituta dago.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Ezin izan da aurrebista sortu: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Iturria: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Plana: mugitu {0} fitxategi(k), saltatu {1}, instalatzaile zaharrak: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Aurrebista-errorea: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Ekintzak</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Berrabiarazi konfigurazio morroia</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Desegin azken sailkapena</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Berrezarri ordenazioa</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Ireki erregistroa</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Fitxategiak jakinarazpen-leihoan berretsi ondoren bakarrik ezabatzen dira.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Exekutatu Windows abiaraztean</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Ikusi Deskargak karpeta</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Demagun fitxategi bat osatuta bere tamaina aldatu gabe geratzen denean</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>seg.</value></data>
+  <data name="Time" xml:space="preserve"><value>Denbora</value></data>
+  <data name="From" xml:space="preserve"><value>Bertatik</value></data>
+  <data name="To" xml:space="preserve"><value>To</value></data>
+  <data name="Status" xml:space="preserve"><value>Egoera</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Mugitu historia</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Mugitu</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Desegin</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Ezabatu da</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Garbitu erregistroa</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Instalatzaile zaharrak ezabatzea gomendatzen dugu</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Hautatu ezaba ditzakezunak. Ez da ezer ezabatuko zure berrespenik gabe.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Ezabatu hautatutakoa</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Gorde guztiak</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} egun</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Ireki ezarpenak</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Ireki erregistroa</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pausa</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Curriculuma</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Desegin azken sailkapena</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Berrezarri ordenazioa</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Irten</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Sailkatzea aktibo dago.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Pausatuta</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Fitxategi berriak oraingoz ez daude ordenatuta.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Sailkapena berriro hasi da</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Programa Deskargak ikusten ari da berriro.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Instalatzaile zaharrak</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Eskaintza {1} egun baino zaharragoak diren {0} instalatzaile(k) ezabatzea.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Instalatzaileak ezabatu dira</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Ezabatutako fitxategiak: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Desegin azken sailkapena</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Berrezarri ordenazioa</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Sailkatzeko karpetako fitxategi guztiak Deskargara itzuli eta karpeta hutsak kendu?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Ezarpenak eta erregistroa ez dira aldatuko. Ez da fitxategirik ezabatuko.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Itzulitako fitxategiak: {0}. Karpeta hutsak kendu dira: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Ezin izan da itzuli: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Saltatu diren karpetak: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - errorea</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Ez dago ezer desegin - mugimenduen erregistroa hutsik dago.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Desegin: {0}/{1} fitxategi jatorrizko kokapenetara itzuli dira.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Aldi baterako deskarga fitxategia - saltatu egin da</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Arau batek baztertua</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Instalatzaileak ukitu gabe geratzen dira</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Ez dago bat datorren kategoriarik</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Instalatzaile zaharra - ezabatzea eskainiko da</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Instalatzaileak</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Dokumentuak</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Irudiak</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Artxiboak</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Bideoa</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Audioa</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Bestela</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>beste guztia</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Karpeta: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Maskara: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Hautatu karpeta bat</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Karpetak eta kategoriak</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Instalatzaileak eta bazterketak</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Portaera eta segurtasuna</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Kopiatu egiaztapenak huts egin du: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Karpeta izena aldatu da: {0}. Mugitu diren fitxategiak: {1}. Huts egin du: {2}.</value></data>
+</root>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Зачувај</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Откажи</value></data>
+  <data name="Close" xml:space="preserve"><value>Затвори</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Освежи</value></data>
+  <data name="Back" xml:space="preserve"><value>Назад</value></data>
+  <data name="Next" xml:space="preserve"><value>Следно</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Аплицирајте и трчајте</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Прикажи преглед</value></data>
+  <data name="Browse" xml:space="preserve"><value>Прелистајте</value></data>
+  <data name="Delete" xml:space="preserve"><value>Избриши</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Додадете категорија</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Додадете папка</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Додадете маска за датотеки</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Додај маска ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Јазици</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Автоматски (јазик на системот)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Може да го промените јазикот подоцна во Поставки.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - Волшебник за поставување</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - Поставки</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - Дневник на операции</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Стари монтери</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - подредувач на преземања</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Чекор 1 од 6 - Јазик</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Чекор 2 од 6 - Дестинација</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Чекор 3 од 6 - Категории</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Чекор 4 од 6 - Инсталатори</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Чекор 5 од 6 - Исклучувања</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Чекор 6 од 6 - Прегледајте и аплицирајте</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Изберете го јазикот на интерфејсот</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Програмата може автоматски да го открие вашиот системски јазик.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Изберете каде ќе се ставаат подредените датотеки</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Внатрешни преземања (препорачано)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Внатре преземања</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>До преземања ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Прилагодена папка</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Изворна папка:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Структурата на папката ќе изгледа вака</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(не се избрани категории - датотеките ќе останат таму каде што се)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Изберете ги категориите што ви се потребни. Можете да ги преименувате - името станува име на папката.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Наставките на листа одделени со запирки. Категоријата „{0}“ опфаќа сè друго.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Овозможено</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Име на папка</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Екстензии (одделени со запирки)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Инсталаторите се најчеста причина за неред во преземањата</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Премести во папката „{0}“.</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Преместете ги инсталатерите во посебна папка</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Не допирајте монтери</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Не допирајте монтери</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Понуда за бришење на стари инсталатери</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Денови:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>денови</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Програмата никогаш нема да избрише ништо сама по себе: ќе се појави известување со копчињата „{0}“ и „{1}“.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Програмата никогаш не допира датотеки и папки од оваа листа</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Пример: {0} е работна папка што не треба да се подредува; маска {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Кликнете на „{0}“ за да го видите планот за сортирање.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Подредете ги постоечките датотеки веднаш по аплицирањето</value></data>
+  <data name="File" xml:space="preserve"><value>Датотека</value></data>
+  <data name="Category" xml:space="preserve"><value>Категорија</value></data>
+  <data name="Destination" xml:space="preserve"><value>Дестинација</value></data>
+  <data name="Note" xml:space="preserve"><value>Забелешка</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>Ќе се преместат {0} датотеки, {1} се прескокнуваат.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>Ќе бидат понудени за бришење {0} стар инсталатер(и) постари од {1} дена.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Бришењето на старите инсталатери е оневозможено.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Не може да се изгради преглед: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Извор: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>План: преместете {0} датотеки, прескокнете {1}, стари инсталатери: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Грешка во прегледот: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Акции</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Рестартирајте го волшебникот за поставување</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Врати го последното сортирање</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Ресетирајте го сортирањето</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Отвори дневник</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Датотеките се бришат само по вашата потврда во прозорецот за известување.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Стартувај при стартување на Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Гледајте ја папката Преземања</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Сметаат дека датотеката е завршена кога нејзината големина останува непроменета</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>сек.</value></data>
+  <data name="Time" xml:space="preserve"><value>Време</value></data>
+  <data name="From" xml:space="preserve"><value>Од</value></data>
+  <data name="To" xml:space="preserve"><value>На</value></data>
+  <data name="Status" xml:space="preserve"><value>Статус</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Премести историја</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Преместен</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Вратено</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Избришано</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Исчисти дневник</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Предлагаме да ги избришете старите инсталатери</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Изберете ги оние што можете да ги избришете. Ништо нема да биде избришано без ваша потврда.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Избришете го избраното</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Чувајте ги сите</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} дена</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Отворете ги поставките</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Отвори дневник</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Пауза</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Продолжи</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Врати го последното сортирање</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Ресетирајте го сортирањето</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Излезете</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Сортирањето е активно.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Паузирано</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Новите датотеки засега не се подредени.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Сортирањето продолжи</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Програмата повторно гледа Преземања.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Стари монтери</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Понуда за бришење на {0} инсталатер(и) постари од {1} дена.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Инсталаторите се избришани</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Избришани датотеки: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Врати го последното сортирање</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Ресетирајте го сортирањето</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Да се вратат сите датотеки од сортирање папки назад во Преземања и да се отстранат празните папки?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Поставките и дневникот нема да се променат. Ниту една датотека нема да биде избришана.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Вратени датотеки: {0}. Отстранети се празни папки: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Не успеа да се врати: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Прескокнати папки: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - грешка</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Нема што да се врати - дневникот за преместување е празен.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Врати: {0} од {1} датотеки се вратени на нивните оригинални локации.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Привремена датотека за преземање - прескокната</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Исклучено по правило</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Инсталаторите се оставени недопрени</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Нема соодветна категорија</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Ќе се нуди стар инсталатер - бришење</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Инсталатори</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Документи</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Слики</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Архиви</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Видео</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Аудио</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Друго</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>се друго</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Папка: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Маска: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Изберете папка</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Папки и категории</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Инсталатори и исклучувања</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Однесување и безбедност</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Потврдата за копирање не успеа: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Папките се преименувани: {0}. Преместени датотеки: {1}. Не успеа: {2}.</value></data>
+</root>

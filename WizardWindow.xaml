@@ -1,0 +1,223 @@
+<Window x:Class="DownloadSorter.WizardWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="DownloadSorter — мастер настройки"
+        Height="700" Width="900" ResizeMode="NoResize" WindowStartupLocation="CenterScreen">
+    <Grid Margin="24,18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="0,0,0,16">
+            <TextBlock Text="DownloadSorter" FontSize="24" FontWeight="SemiBold" />
+            <TextBlock Text="{Binding StepTitle}" Margin="0,4,0,0" FontSize="15" Foreground="{StaticResource AccentBrush}" />
+        </StackPanel>
+
+        <Grid Grid.Row="1">
+            <!-- Шаг 1: язык -->
+            <StackPanel Visibility="{Binding IsStep1, Converter={StaticResource BoolToVis}}" VerticalAlignment="Center" Margin="40,0">
+                <TextBlock Text="{Binding Strings[LanguagePageTitle], Source={StaticResource Loc}}"
+                           FontSize="18" FontWeight="SemiBold" Margin="0,0,0,16" />
+                <TextBlock Text="{Binding Strings[LanguageStepHint], Source={StaticResource Loc}}"
+                           Foreground="{StaticResource MutedBrush}" Margin="0,0,0,18" />
+                <ComboBox ItemsSource="{Binding Languages, Source={StaticResource Loc}}"
+                          SelectedValuePath="Code" DisplayMemberPath="NativeName"
+                          SelectedValue="{Binding Language}" Width="360" HorizontalAlignment="Left" />
+            </StackPanel>
+
+            <!-- Шаг 2: папка назначения -->
+            <ScrollViewer Visibility="{Binding IsStep2, Converter={StaticResource BoolToVis}}" VerticalScrollBarVisibility="Auto">
+                <StackPanel>
+                    <TextBlock Text="{Binding Strings[DestTitle], Source={StaticResource Loc}}" Margin="0,0,0,12" />
+                    <RadioButton Content="{Binding Strings[DestInsideRecommended], Source={StaticResource Loc}}" IsChecked="{Binding IsInsideDownloads}" GroupName="Destination" Margin="0,6" />
+                    <RadioButton Content="{Binding DestNextToText}" IsChecked="{Binding IsNextToDownloads}" GroupName="Destination" Margin="0,6" />
+                    <RadioButton Content="{Binding Strings[DestCustom], Source={StaticResource Loc}}" IsChecked="{Binding IsCustomDestination}" GroupName="Destination" Margin="0,6" />
+                    <StackPanel Orientation="Horizontal" Margin="24,8,0,12"
+                                Visibility="{Binding IsCustomDestination, Converter={StaticResource BoolToVis}}">
+                        <TextBox Text="{Binding CustomPath, UpdateSourceTrigger=PropertyChanged}" Width="440" />
+                        <Button Content="{Binding Strings[Browse], Source={StaticResource Loc}}" Style="{StaticResource SecondaryButton}" Margin="8,0,0,0"
+                                Command="{Binding BrowseDestinationCommand}" />
+                    </StackPanel>
+
+                    <TextBlock Text="{Binding Strings[SourceLabel], Source={StaticResource Loc}}" Foreground="{StaticResource MutedBrush}" Margin="0,8,0,2" />
+                    <TextBlock Text="{Binding SourceFolder}" Foreground="{StaticResource MutedBrush}" />
+
+                    <TextBlock Text="{Binding Strings[StructureTitle], Source={StaticResource Loc}}" FontWeight="SemiBold" Margin="0,24,0,8" />
+                    <Border Background="{StaticResource CardBrush}" BorderBrush="{StaticResource BorderBrushSoft}"
+                            BorderThickness="1" CornerRadius="8" Padding="12">
+                        <TextBox Text="{Binding StructurePreview, Mode=OneWay}" IsReadOnly="True" AcceptsReturn="True"
+                                 FontFamily="Consolas" FontSize="13" BorderThickness="0" Background="Transparent" />
+                    </Border>
+                </StackPanel>
+            </ScrollViewer>
+
+            <!-- Шаг 2 -->
+            <Grid Visibility="{Binding IsStep3, Converter={StaticResource BoolToVis}}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <StackPanel Grid.Row="0" Margin="0,0,0,10">
+                    <TextBlock Text="{Binding Strings[CategoriesTitle], Source={StaticResource Loc}}" />
+                    <TextBlock Text="{Binding CategoriesHintText}"
+                               Foreground="{StaticResource MutedBrush}" Margin="0,4,0,0" />
+                </StackPanel>
+                <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                    <ItemsControl ItemsSource="{Binding Categories}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border Background="{StaticResource CardBrush}" BorderBrush="{StaticResource BorderBrushSoft}"
+                                        BorderThickness="1" CornerRadius="6" Padding="8" Margin="0,0,0,6">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="32" />
+                                            <ColumnDefinition Width="190" />
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="70" />
+                                        </Grid.ColumnDefinitions>
+                                        <CheckBox Grid.Column="0" IsChecked="{Binding Enabled}" HorizontalAlignment="Center" />
+                                        <TextBox Grid.Column="1" Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,8,0" />
+                                        <TextBox Grid.Column="2" Text="{Binding ExtensionsDisplay, Mode=OneWay}" IsReadOnly="True"
+                                                 Foreground="{StaticResource MutedBrush}" />
+                                        <Button Grid.Column="3" Content="{Binding Strings[Delete], Source={StaticResource Loc}}" Style="{StaticResource SecondaryButton}"
+                                                FontSize="11" Padding="6,4"
+                                                Command="{Binding DataContext.RemoveCategoryCommand, RelativeSource={RelativeSource AncestorType=Window}}"
+                                                CommandParameter="{Binding}" />
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </ScrollViewer>
+                <Border Grid.Row="2" Background="{StaticResource CardBrush}" BorderBrush="{StaticResource BorderBrushSoft}"
+                        BorderThickness="1" CornerRadius="6" Padding="10" Margin="0,10,0,0">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="170" />
+                            <ColumnDefinition Width="290" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBox Grid.Column="0" Text="{Binding NewCategoryName, UpdateSourceTrigger=PropertyChanged}"
+                                 Margin="0,0,6,0" />
+                        <TextBox Grid.Column="1" Text="{Binding NewCategoryExtensions, UpdateSourceTrigger=PropertyChanged}"
+                                 Margin="0,0,6,0" />
+                        <Button Grid.Column="2" Content="{Binding Strings[AddCategory], Source={StaticResource Loc}}" Style="{StaticResource SecondaryButton}"
+                                Command="{Binding AddCategoryCommand}" />
+                    </Grid>
+                </Border>
+            </Grid>
+
+            <!-- Шаг 3 -->
+            <StackPanel Visibility="{Binding IsStep4, Converter={StaticResource BoolToVis}}">
+                <TextBlock Text="{Binding Strings[InstallersTitle], Source={StaticResource Loc}}" FontSize="15" Margin="0,0,0,12" />
+                <RadioButton Content="{Binding Strings[MoveInstallers], Source={StaticResource Loc}}" IsChecked="{Binding MoveInstallers}" GroupName="Installers" Margin="0,6" />
+                <RadioButton Content="{Binding Strings[LeaveInstallers], Source={StaticResource Loc}}" IsChecked="{Binding LeaveInstallers}" GroupName="Installers" Margin="0,6" />
+
+                <Border Background="{StaticResource CardBrush}" BorderBrush="{StaticResource BorderBrushSoft}"
+                        BorderThickness="1" CornerRadius="8" Padding="16" Margin="0,20,0,0">
+                    <StackPanel>
+                        <CheckBox Content="{Binding Strings[OfferDeleteOld], Source={StaticResource Loc}}" IsChecked="{Binding OfferDeleteOld}" />
+                        <StackPanel Orientation="Horizontal" Margin="24,10,0,0">
+                            <TextBlock Text="{Binding Strings[DaysLabel], Source={StaticResource Loc}}" VerticalAlignment="Center" Margin="0,0,8,0" />
+                            <TextBox Text="{Binding OldInstallerDays}" Width="70" />
+                            <TextBlock Text="{Binding Strings[DaysUnit], Source={StaticResource Loc}}" VerticalAlignment="Center" Margin="8,0,0,0" Foreground="{StaticResource MutedBrush}" />
+                        </StackPanel>
+                        <TextBlock Text="{Binding DeleteSafetyText}"
+                                   Foreground="{StaticResource MutedBrush}" Margin="24,10,0,0" TextWrapping="Wrap" />
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+
+            <!-- Шаг 4 -->
+            <Grid Visibility="{Binding IsStep5, Converter={StaticResource BoolToVis}}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0" Text="{Binding Strings[ExclusionsTitle], Source={StaticResource Loc}}" Margin="0,0,0,10" />
+                <Border Grid.Row="1" Background="{StaticResource CardBrush}" BorderBrush="{StaticResource BorderBrushSoft}"
+                        BorderThickness="1" CornerRadius="8" Padding="12">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBox Grid.Column="0" Text="{Binding NewExclusionValue, UpdateSourceTrigger=PropertyChanged}" />
+                        <Button Grid.Column="1" Content="{Binding Strings[AddFolder], Source={StaticResource Loc}}" Style="{StaticResource SecondaryButton}"
+                                Margin="8,0,0,0" Command="{Binding AddFolderExclusionCommand}" />
+                        <Button Grid.Column="2" Content="{Binding Strings[AddMask], Source={StaticResource Loc}}" Style="{StaticResource SecondaryButton}"
+                                Margin="8,0,0,0" Command="{Binding AddMaskExclusionCommand}" />
+                    </Grid>
+                </Border>
+                <ListBox Grid.Row="2" ItemsSource="{Binding Exclusions}" Margin="0,12,0,0"
+                         Background="{StaticResource CardBrush}" BorderBrush="{StaticResource BorderBrushSoft}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Grid.Column="0" Text="{Binding Display}" VerticalAlignment="Center" />
+                                <Button Grid.Column="1" Content="{Binding Strings[Delete], Source={StaticResource Loc}}" Style="{StaticResource SecondaryButton}" FontSize="11"
+                                        Padding="6,4"
+                                        Command="{Binding DataContext.RemoveExclusionCommand, RelativeSource={RelativeSource AncestorType=Window}}"
+                                        CommandParameter="{Binding}" />
+                            </Grid>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+                <TextBlock Grid.Row="2" Text="{Binding ExclusionExampleText}"
+                           Foreground="{StaticResource MutedBrush}" VerticalAlignment="Bottom" Margin="4,0,0,6" />
+            </Grid>
+
+            <!-- Шаг 5 -->
+            <Grid Visibility="{Binding IsStep6, Converter={StaticResource BoolToVis}}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <Border Grid.Row="0" Background="{StaticResource CardBrush}" BorderBrush="{StaticResource BorderBrushSoft}"
+                        BorderThickness="1" CornerRadius="8" Padding="12">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" Text="{Binding PreviewSummary}" TextWrapping="Wrap" VerticalAlignment="Center" />
+                        <Button Grid.Column="1" Content="{Binding Strings[ShowPreview], Source={StaticResource Loc}}" Style="{StaticResource SecondaryButton}"
+                                Margin="12,0,0,0" Command="{Binding ShowPreviewCommand}" />
+                    </Grid>
+                </Border>
+                <DataGrid Grid.Row="2" ItemsSource="{Binding PreviewEntries}" Margin="0,12,0,0"
+                          AutoGenerateColumns="False" IsReadOnly="True" CanUserSortColumns="False"
+                          GridLinesVisibility="Horizontal" HeadersVisibility="Column">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="{Binding Strings[File], Source={StaticResource Loc}}" Binding="{Binding FileName}" Width="170" />
+                        <DataGridTextColumn Header="{Binding Strings[Category], Source={StaticResource Loc}}" Binding="{Binding CategoryName}" Width="120" />
+                        <DataGridTextColumn Header="{Binding Strings[Destination], Source={StaticResource Loc}}" Binding="{Binding DestinationPath}" Width="*" />
+                        <DataGridTextColumn Header="{Binding Strings[Note], Source={StaticResource Loc}}" Binding="{Binding Note}" Width="210" />
+                    </DataGrid.Columns>
+                </DataGrid>
+                <CheckBox Grid.Row="3" Content="{Binding Strings[SortNow], Source={StaticResource Loc}}"
+                          IsChecked="{Binding SortExistingFiles}" Margin="0,12,0,0" />
+            </Grid>
+        </Grid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+            <Button Content="{Binding Strings[Back], Source={StaticResource Loc}}" Style="{StaticResource SecondaryButton}" Command="{Binding BackCommand}"
+                    Visibility="{Binding CanGoBack, Converter={StaticResource BoolToVis}}" />
+            <Button Content="{Binding Strings[Next], Source={StaticResource Loc}}" Style="{StaticResource PrimaryButton}" Margin="12,0,0,0"
+                    Command="{Binding NextCommand}" Visibility="{Binding CanGoNext, Converter={StaticResource BoolToVis}}" />
+            <Button Content="{Binding Strings[ApplyAndRun], Source={StaticResource Loc}}" Style="{StaticResource PrimaryButton}" Margin="12,0,0,0"
+                    Command="{Binding ApplyCommand}" Visibility="{Binding IsStep6, Converter={StaticResource BoolToVis}}" />
+        </StackPanel>
+    </Grid>
+</Window>

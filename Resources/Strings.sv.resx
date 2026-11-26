@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Spara</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Avbryt</value></data>
+  <data name="Close" xml:space="preserve"><value>Stäng</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Uppdatera</value></data>
+  <data name="Back" xml:space="preserve"><value>Tillbaka</value></data>
+  <data name="Next" xml:space="preserve"><value>Nästa</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Applicera och kör</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Visa förhandsvisning</value></data>
+  <data name="Browse" xml:space="preserve"><value>Bläddra</value></data>
+  <data name="Delete" xml:space="preserve"><value>Ta bort</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Lägg till kategori</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Lägg till mapp</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Lägg till filmask</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Lägg till mask ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Språk</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Auto (systemspråk)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Du kan ändra språket senare i Inställningar.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - Installationsguide</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - Inställningar</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} – Operationslogg</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Gamla installatörer</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - sorterare för nedladdningar</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Steg 1 av 6 - Språk</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Steg 2 av 6 - Destination</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Steg 3 av 6 - Kategorier</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Steg 4 av 6 - Installatörer</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Steg 5 av 6 - Uteslutningar</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Steg 6 av 6 – Granska och ansök</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Välj gränssnittsspråk</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Programmet kan upptäcka ditt systemspråk automatiskt.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Välj var sorterade filer ska placeras</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Inside-nedladdningar (rekommenderas)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Inuti nedladdningar</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Bredvid Nedladdningar ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Anpassad mapp</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Källmapp:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Mappstrukturen kommer att se ut så här</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(inga kategorier har valts - filerna stannar där de är)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Välj de kategorier du behöver. Du kan byta namn på dem - namnet blir mappnamnet.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Lista tillägg separerade med kommatecken. Kategorien "{0}" fångar allt annat.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Aktiverad</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Mappnamn</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Tillägg (kommaseparerade)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Installatörer är den vanligaste orsaken till trassel i nedladdningar</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Flytta till mappen "{0}".</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Flytta installationsprogram till en separat mapp</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Rör inte installatörer</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Rör inte installatörer</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Erbjud dig att ta bort gamla installatörer</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Dagar:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>dagar</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Programmet kommer aldrig att radera något av sig självt: ett meddelande med knapparna "{0}" och "{1}" visas.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Programmet rör aldrig filer och mappar från den här listan</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Exempel: {0} är en arbetsmapp som inte bör sorteras; mask {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Klicka på "{0}" för att se sorteringsplanen.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Sortera befintliga filer direkt efter applicering</value></data>
+  <data name="File" xml:space="preserve"><value>Arkiv</value></data>
+  <data name="Category" xml:space="preserve"><value>Kategori</value></data>
+  <data name="Destination" xml:space="preserve"><value>Destination</value></data>
+  <data name="Note" xml:space="preserve"><value>Obs</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} fil(er) skulle flyttas, {1} hoppades över.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} gamla installationsprogram som är äldre än {1} dagar kommer att erbjudas för radering.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Radering av gamla installationsprogram är inaktiverat.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Kunde inte skapa förhandsvisning: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Källa: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Planera: flytta {0} fil(er), hoppa över {1}, gamla installationsprogram: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Förhandsgranskningsfel: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Åtgärder</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Starta om installationsguiden</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Ångra den senaste sorteringen</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Återställ sorteringen</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Öppna loggen</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Filer raderas först efter din bekräftelse i meddelandefönstret.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Kör vid Windows-start</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Titta på mappen Nedladdningar</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Betrakta en fil som färdig när dess storlek förblir oförändrad</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>sek.</value></data>
+  <data name="Time" xml:space="preserve"><value>Tid</value></data>
+  <data name="From" xml:space="preserve"><value>Från</value></data>
+  <data name="To" xml:space="preserve"><value>Till</value></data>
+  <data name="Status" xml:space="preserve"><value>Status</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Flytta historik</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Flyttade</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Ångrat</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Raderad</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Rensa logg</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Vi föreslår att du tar bort gamla installationsprogram</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Välj de du kan ta bort. Ingenting kommer att raderas utan din bekräftelse.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Ta bort markerade</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Behåll allt</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} dagar</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Öppna inställningar</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Öppna loggen</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pausa</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Återuppta</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Ångra den senaste sorteringen</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Återställ sorteringen</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Avsluta</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Sortering är aktiv.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Pausad</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Nya filer sorteras inte för närvarande.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Sorteringen återupptogs</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Programmet tittar på Downloads igen.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Gamla installatörer</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Erbjud dig att ta bort {0} installationsprogram som är äldre än {1} dagar.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Installatörer raderade</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Raderade filer: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Ångra den senaste sorteringen</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Återställ sorteringen</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Vill du returnera alla filer från sorteringsmappar till Nedladdningar och ta bort tomma mappar?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Inställningar och loggen kommer inte att ändras. Inga filer kommer att raderas.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Filer som returneras: {0}. Tomma mappar borttagna: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Det gick inte att returnera: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Mappar som hoppades över: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - fel</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Inget att ångra - flyttloggen är tom.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Ångrat: {0} av {1} fil(er) återvände till sina ursprungliga platser.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Tillfällig nedladdningsfil - hoppas över</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Utesluten av en regel</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Installatörer lämnas orörda</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Ingen matchande kategori</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Gammalt installationsprogram - radering kommer att erbjudas</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Installatörer</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Dokument</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Bilder</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Arkiv</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Ljud</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Annat</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>allt annat</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Mapp: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Mask: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Välj en mapp</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Mappar och kategorier</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Installatörer och undantag</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Beteende och säkerhet</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Kopieringsverifiering misslyckades: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Mappar som har bytt namn: {0}. Filer flyttade: {1}. Misslyckades: {2}.</value></data>
+</root>

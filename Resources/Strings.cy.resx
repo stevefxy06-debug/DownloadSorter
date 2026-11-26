@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Arbed</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Canslo</value></data>
+  <data name="Close" xml:space="preserve"><value>Cau</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Adnewyddu</value></data>
+  <data name="Back" xml:space="preserve"><value>Yn ol</value></data>
+  <data name="Next" xml:space="preserve"><value>Nesaf</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Gwneud cais a rhedeg</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Dangos rhagolwg</value></data>
+  <data name="Browse" xml:space="preserve"><value>Pori</value></data>
+  <data name="Delete" xml:space="preserve"><value>Dileu</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Ychwanegu categori</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Ychwanegu ffolder</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Ychwanegu mwgwd ffeil</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Ychwanegu mwgwd ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Ieithoedd</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Auto (iaith system)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Gallwch newid yr iaith yn ddiweddarach yn y Gosodiadau.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - Dewin Gosod</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - Gosodiadau</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - Log gweithredu</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Hen osodwyr</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - didolwr lawrlwythiadau</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Cam 1 o 6 - Iaith</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Cam 2 o 6 - Cyrchfan</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Cam 3 o 6 - Categorïau</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Cam 4 o 6 - Gosodwyr</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Cam 5 o 6 - Gwaharddiadau</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Cam 6 o 6 - Adolygu a gwneud cais</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Dewiswch iaith y rhyngwyneb</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Gall y rhaglen ganfod eich iaith system yn awtomatig.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Dewiswch ble bydd y ffeiliau wedi'u didoli yn cael eu gosod</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Lawrlwythiadau Mewnol (argymhellir)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Lawrlwythiadau Tu Mewn</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Wrth ymyl Lawrlwythiadau ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Ffolder personol</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Ffolder ffynhonnell:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Bydd strwythur y ffolder yn edrych fel hyn</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(dim categorïau wedi'u dewis - bydd ffeiliau'n aros lle maen nhw)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Dewiswch y categorïau sydd eu hangen arnoch chi. Gallwch eu hail-enwi - daw'r enw yn enw'r ffolder.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Rhestrwch estyniadau wedi'u gwahanu gan atalnodau. Mae'r categori "{0}" yn dal popeth arall.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Galluogwyd</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Enw ffolder</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Estyniadau (wedi'u gwahanu gan goma)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Gosodwyr yw'r achos mwyaf cyffredin o annibendod mewn Dadlwythiadau</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Symud i'r ffolder "{0}".</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Symudwch y gosodwyr i ffolder ar wahân</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Peidiwch â chyffwrdd â gosodwyr</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Peidiwch â chyffwrdd â gosodwyr</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Cynnig dileu hen osodwyr</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Dyddiau:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>dyddiau</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Ni fydd y rhaglen byth yn dileu unrhyw beth ar ei ben ei hun: bydd hysbysiad gyda botymau "{0}" a "{1}" yn ymddangos.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Nid yw'r rhaglen byth yn cyffwrdd â ffeiliau a ffolderi o'r rhestr hon</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Enghraifft: Mae {0} yn ffolder gwaith na ddylid ei ddidoli; mwgwd {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Cliciwch "{0}" i weld y cynllun didoli.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Trefnwch y ffeiliau presennol yn syth ar ôl gwneud cais</value></data>
+  <data name="File" xml:space="preserve"><value>Ffeil</value></data>
+  <data name="Category" xml:space="preserve"><value>Categori</value></data>
+  <data name="Destination" xml:space="preserve"><value>Cyrchfan</value></data>
+  <data name="Note" xml:space="preserve"><value>Nodyn</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>Byddai {0} ffeil(iau) yn cael eu symud, {1} wedi'u hepgor.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>Bydd {0} hen osodwr(wyr) sy'n hŷn na {1} diwrnod yn cael eu cynnig i'w dileu.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Mae dileu hen osodwyr wedi'i analluogi.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Methu adeiladu rhagolwg: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Ffynhonnell: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Cynllun: symud {0} ffeil(iau), sgipio {1}, hen osodwyr: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Gwall rhagolwg: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Gweithredoedd</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Ailgychwyn y dewin gosod</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Dadwneud y didoli diwethaf</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Ailosod didoli</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Agor log</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Dim ond ar ôl eich cadarnhad yn y ffenestr hysbysu y caiff ffeiliau eu dileu.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Rhedeg wrth gychwyn Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Gwyliwch y ffolder Lawrlwythiadau</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Ystyriwch ffeil gyflawn pan na fydd ei maint yn newid</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>eiliad.</value></data>
+  <data name="Time" xml:space="preserve"><value>Amser</value></data>
+  <data name="From" xml:space="preserve"><value>Oddiwrth</value></data>
+  <data name="To" xml:space="preserve"><value>I</value></data>
+  <data name="Status" xml:space="preserve"><value>Statws</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Symud hanes</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Wedi symud</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Dadwneud</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Wedi'i ddileu</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Log clir</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Rydym yn awgrymu dileu hen osodwyr</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Dewiswch y rhai y gallwch eu dileu. Ni fydd unrhyw beth yn cael ei ddileu heb eich cadarnhad.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Dileu a ddewiswyd</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Cadwch y cyfan</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} diwrnod</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Agor gosodiadau</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Agor log</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Oedwch</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Ail-ddechrau</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Dadwneud y didoli diwethaf</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Ailosod didoli</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Ymadael</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Mae didoli yn weithredol.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Wedi seibio</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Nid yw ffeiliau newydd yn cael eu didoli am y tro.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Ailddechreuodd y drefn</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Mae'r rhaglen yn gwylio Lawrlwythiadau eto.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Hen osodwyr</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Cynnig dileu {0} gosodwr(wyr) sy'n hŷn na {1} diwrnod.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Gosodwyr wedi'u dileu</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Ffeiliau wedi'u dileu: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Dadwneud y didoli diwethaf</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Ailosod didoli</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Dychwelyd pob ffeil o ffolderi didoli yn ôl i Lawrlwythiadau a dileu ffolderi gwag?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Ni fydd gosodiadau a'r log yn newid. Ni fydd unrhyw ffeiliau yn cael eu dileu.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Ffeiliau wedi'u dychwelyd: {0}. Ffolderi gwag wedi'u tynnu: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Wedi methu â dychwelyd: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Ffolderi wedi'u hepgor: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - gwall</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Dim byd i'w ddadwneud - mae'r log symud yn wag.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Dadwneud: {0} o {1} ffeil(iau) wedi'u dychwelyd i'w lleoliadau gwreiddiol.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Ffeil llwytho i lawr dros dro - hepgor</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Eithriedig gan reol</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Mae gosodwyr yn cael eu gadael heb eu cyffwrdd</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Dim categori cyfatebol</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Hen osodwr - cynigir dileu</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Gosodwyr</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Dogfennau</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Delweddau</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Archifau</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Fideo</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Sain</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Arall</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>popeth arall</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Ffolder: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Mwgwd: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Dewiswch ffolder</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Ffolderi a chategorïau</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Gosodwyr a gwaharddiadau</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Ymddygiad a diogelwch</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Methodd dilysu copi: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Ffolderi wedi'u hail-enwi: {0}. Ffeiliau wedi'u symud: {1}. Wedi methu: {2}.</value></data>
+</root>

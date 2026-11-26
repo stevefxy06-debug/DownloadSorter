@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>រក្សាទុក</value></data>
+  <data name="Cancel" xml:space="preserve"><value>បោះបង់</value></data>
+  <data name="Close" xml:space="preserve"><value>បិទ</value></data>
+  <data name="Refresh" xml:space="preserve"><value>ធ្វើឱ្យស្រស់</value></data>
+  <data name="Back" xml:space="preserve"><value>ត្រឡប់មកវិញ</value></data>
+  <data name="Next" xml:space="preserve"><value>បន្ទាប់</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>អនុវត្តនិងដំណើរការ</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>បង្ហាញការមើលជាមុន</value></data>
+  <data name="Browse" xml:space="preserve"><value>រុករក</value></data>
+  <data name="Delete" xml:space="preserve"><value>លុប</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>បន្ថែមប្រភេទ</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>បន្ថែមថត</value></data>
+  <data name="AddMask" xml:space="preserve"><value>បន្ថែមរបាំងឯកសារ</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>បន្ថែមរបាំង ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>ភាសា</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>ស្វ័យប្រវត្តិ (ភាសាប្រព័ន្ធ)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>អ្នកអាចប្តូរភាសានៅពេលក្រោយនៅក្នុងការកំណត់។</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - អ្នកជំនួយការដំឡើង</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - ការកំណត់</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - កំណត់ហេតុប្រតិបត្តិការ</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>អ្នកដំឡើងចាស់</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - កម្មវិធីតម្រៀបការទាញយក</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>ជំហានទី 1 នៃ 6 - ភាសា</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>ជំហានទី 2 នៃ 6 - ទិសដៅ</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>ជំហានទី 3 នៃ 6 - ប្រភេទ</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>ជំហានទី 4 នៃ 6 - អ្នកដំឡើង</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>ជំហានទី 5 នៃ 6 - ការបដិសេធ</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>ជំហានទី 6 នៃ 6 - ពិនិត្យ និងអនុវត្ត</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>ជ្រើសរើសភាសាចំណុចប្រទាក់</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>កម្មវិធីអាចរកឃើញភាសាប្រព័ន្ធរបស់អ្នកដោយស្វ័យប្រវត្តិ។</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>ជ្រើសរើសកន្លែងដែលឯកសារដែលបានតម្រៀបនឹងត្រូវបានដាក់</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>ការទាញយកនៅខាងក្នុង (បានណែនាំ)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>ការទាញយកនៅខាងក្នុង</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>នៅជាប់នឹងការទាញយក ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>ថតឯកសារផ្ទាល់ខ្លួន</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>ថតប្រភព៖</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>រចនាសម្ព័ន្ធថតនឹងមើលទៅដូចនេះ</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(មិនបានជ្រើសរើសប្រភេទទេ - ឯកសារនឹងនៅដដែល)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>ជ្រើសរើសប្រភេទដែលអ្នកត្រូវការ។ អ្នកអាចប្តូរឈ្មោះពួកវា - ឈ្មោះក្លាយជាឈ្មោះថត។</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>បញ្ជីផ្នែកបន្ថែមដែលបំបែកដោយសញ្ញាក្បៀស។ ប្រភេទ "{0}" ចាប់យកអ្វីៗផ្សេងទៀត។</value></data>
+  <data name="Enabled" xml:space="preserve"><value>បានបើក</value></data>
+  <data name="FolderName" xml:space="preserve"><value>ឈ្មោះ​ថត</value></data>
+  <data name="Extensions" xml:space="preserve"><value>ផ្នែកបន្ថែម (បំបែកដោយសញ្ញាក្បៀស)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>អ្នកដំឡើងគឺជាមូលហេតុទូទៅបំផុតនៃការពង្រាយនៅក្នុងការទាញយក</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>ផ្លាស់ទី​ទៅ​ថត "{0}"</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>ផ្លាស់ទីកម្មវិធីដំឡើងទៅថតដាច់ដោយឡែក</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>កុំប៉ះអ្នកដំឡើង</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>កុំប៉ះអ្នកដំឡើង</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>ផ្តល់ជូនដើម្បីលុបកម្មវិធីដំឡើងចាស់</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>ថ្ងៃ៖</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>ថ្ងៃ</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>កម្មវិធីនឹងមិនលុបអ្វីទាំងអស់ដោយខ្លួនឯងទេ៖ ការជូនដំណឹងដែលមានប៊ូតុង "{0}" និង "{1}" នឹងបង្ហាញឡើង។</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>កម្មវិធីមិនដែលប៉ះឯកសារ និងថតឯកសារពីបញ្ជីនេះទេ។</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>ឧទាហរណ៍៖ {0} គឺជាថតការងារដែលមិនគួរត្រូវបានតម្រៀប។ របាំង {1} ។</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>ចុច "{0}" ដើម្បីមើលផែនការតម្រៀប។</value></data>
+  <data name="SortNow" xml:space="preserve"><value>តម្រៀបឯកសារដែលមានស្រាប់ភ្លាមៗបន្ទាប់ពីដាក់ពាក្យ</value></data>
+  <data name="File" xml:space="preserve"><value>ឯកសារ</value></data>
+  <data name="Category" xml:space="preserve"><value>ប្រភេទ</value></data>
+  <data name="Destination" xml:space="preserve"><value>គោលដៅ</value></data>
+  <data name="Note" xml:space="preserve"><value>ចំណាំ</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>ឯកសារ {0} នឹងត្រូវបានផ្លាស់ទី {1} រំលង។</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>កម្មវិធីដំឡើងចាស់ {0} ដែលចាស់ជាង {1} ថ្ងៃនឹងត្រូវបានផ្តល់ជូនសម្រាប់ការលុប។</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>ការលុបកម្មវិធីដំឡើងចាស់ត្រូវបានបិទ។</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>មិនអាចបង្កើតការមើលជាមុនបានទេ៖ {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>ប្រភព៖ {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>ផែនការ៖ ផ្លាស់ទីឯកសារ {0} រំលង {1} កម្មវិធីដំឡើងចាស់៖ {2} ។</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>កំហុសក្នុងការមើលជាមុន៖ {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>សកម្មភាព</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>ចាប់ផ្តើមអ្នកជំនួយការដំឡើងឡើងវិញ</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>បោះបង់ការតម្រៀបចុងក្រោយ</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>កំណត់ការតម្រៀបឡើងវិញ</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>បើកកំណត់ហេតុ</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>ឯកសារត្រូវបានលុបតែបន្ទាប់ពីការបញ្ជាក់របស់អ្នកនៅក្នុងបង្អួចជូនដំណឹងប៉ុណ្ណោះ។</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>ដំណើរការនៅពេលចាប់ផ្ដើមវីនដូ</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>មើលថតឯកសារទាញយក</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>ពិចារណាឯកសារពេញលេញនៅពេលដែលទំហំរបស់វានៅតែមិនផ្លាស់ប្តូរ</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>វិ។</value></data>
+  <data name="Time" xml:space="preserve"><value>ពេលវេលា</value></data>
+  <data name="From" xml:space="preserve"><value>ពី</value></data>
+  <data name="To" xml:space="preserve"><value>ទៅ</value></data>
+  <data name="Status" xml:space="preserve"><value>ស្ថានភាព</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>ផ្លាស់ទីប្រវត្តិ</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>បានផ្លាស់ទី</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>មិនធ្វើ</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>បានលុប</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>ជម្រះកំណត់ហេតុ</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>យើងស្នើឱ្យលុបកម្មវិធីដំឡើងចាស់</value></data>
+  <data name="OldHint" xml:space="preserve"><value>ជ្រើសរើសអ្វីដែលអ្នកអាចលុបបាន។ គ្មានអ្វីនឹងត្រូវបានលុបដោយគ្មានការបញ្ជាក់របស់អ្នកទេ។</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>លុបដែលបានជ្រើសរើស</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>រក្សាទាំងអស់។</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} ថ្ងៃ។</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>បើកការកំណត់</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>បើកកំណត់ហេតុ</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>ផ្អាក</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>បន្ត</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>បោះបង់ការតម្រៀបចុងក្រោយ</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>កំណត់ការតម្រៀបឡើងវិញ</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>ចេញ</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>ការតម្រៀបគឺសកម្ម។</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>ផ្អាក</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>ឯកសារថ្មីមិនត្រូវបានតម្រៀបទេឥឡូវនេះ។</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>ការ​តម្រៀប​បាន​បន្ត</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>កម្មវិធីកំពុងមើលការទាញយកម្តងទៀត។</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>អ្នកដំឡើងចាស់</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>ផ្តល់ជូនដើម្បីលុបកម្មវិធីដំឡើង {0} ដែលចាស់ជាង {1} ថ្ងៃ។</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>អ្នកដំឡើងត្រូវបានលុប</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>ឯកសារដែលបានលុប៖ {0}។</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>បោះបង់ការតម្រៀបចុងក្រោយ</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>កំណត់ការតម្រៀបឡើងវិញ</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>ត្រឡប់ឯកសារទាំងអស់ពីការតម្រៀបថតត្រឡប់ទៅការទាញយក និងលុបថតទទេឬ?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>ការកំណត់ និងកំណត់ហេតុនឹងមិនផ្លាស់ប្តូរទេ។ គ្មានឯកសារនឹងត្រូវបានលុបទេ។</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>ឯកសារត្រឡប់មកវិញ៖ {0}។ ថតទទេត្រូវបានដកចេញ៖ {1}។</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>បរាជ័យក្នុងការត្រឡប់មកវិញ៖ {0}។</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>ថតបានរំលង៖ {0}។</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - កំហុស</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>គ្មាន​អ្វី​ត្រូវ​ធ្វើ​វិញ​ទេ - កំណត់​ហេតុ​ផ្លាស់ទី​ទទេ។</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>មិនធ្វើវិញ៖ {0} នៃឯកសារ {1} បានត្រឡប់ទៅទីតាំងដើមរបស់ពួកគេវិញ។</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>ឯកសារទាញយកបណ្តោះអាសន្ន - រំលង</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>មិនរាប់បញ្ចូលដោយច្បាប់</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>អ្នកដំឡើងត្រូវបានទុកចោល</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>មិនមានប្រភេទដែលត្រូវគ្នាទេ។</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>កម្មវិធីដំឡើងចាស់ - ការលុបនឹងត្រូវបានផ្តល់ជូន</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>អ្នកដំឡើង</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>ឯកសារ</value></data>
+  <data name="CatImages" xml:space="preserve"><value>រូបភាព</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>បណ្ណសារ</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>វីដេអូ</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>អូឌីយ៉ូ</value></data>
+  <data name="CatOther" xml:space="preserve"><value>ផ្សេងៗ</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>អ្វីៗផ្សេងទៀត។</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>ថតឯកសារ៖ {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>របាំង៖ {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>ជ្រើសរើសថតឯកសារ</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>ថតឯកសារ និងប្រភេទ</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>អ្នកដំឡើង និងការលើកលែង</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>អាកប្បកិរិយា និងសុវត្ថិភាព</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>ការផ្ទៀងផ្ទាត់ការចម្លងបានបរាជ័យ៖ {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>ថតបានប្តូរឈ្មោះ៖ {0}។ បាន​ផ្លាស់ទី​ឯកសារ៖ {1}។ បរាជ័យ៖ {2}។</value></data>
+</root>

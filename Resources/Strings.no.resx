@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Lagre</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Avbryt</value></data>
+  <data name="Close" xml:space="preserve"><value>Lukk</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Oppdater</value></data>
+  <data name="Back" xml:space="preserve"><value>Tilbake</value></data>
+  <data name="Next" xml:space="preserve"><value>Neste</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Påfør og løp</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Vis forhåndsvisning</value></data>
+  <data name="Browse" xml:space="preserve"><value>Bla gjennom</value></data>
+  <data name="Delete" xml:space="preserve"><value>Slett</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Legg til kategori</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Legg til mappe</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Legg til filmaske</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Legg til maske ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Språk</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Auto (systemspråk)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Du kan endre språket senere i Innstillinger.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} – Konfigurasjonsveiviser</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} – Innstillinger</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} – Driftslogg</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Gamle installatører</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - laster ned sorterer</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Trinn 1 av 6 - Språk</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Trinn 2 av 6 – Destinasjon</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Trinn 3 av 6 - Kategorier</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Trinn 4 av 6 - Installatører</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Trinn 5 av 6 – Ekskluderinger</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Trinn 6 av 6 – Gjennomgå og søk</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Velg grensesnittspråket</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Programmet kan oppdage systemspråket ditt automatisk.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Velg hvor sorterte filer skal plasseres</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Innsidenedlastinger (anbefalt)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Innside nedlastinger</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Ved siden av Nedlastinger ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Egendefinert mappe</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Kilde mappe:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Mappestrukturen vil se slik ut</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(ingen kategorier er valgt - filene forblir der de er)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Velg kategoriene du trenger. Du kan gi dem nytt navn - navnet blir mappenavnet.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Liste utvidelser atskilt med komma. "{0}"-kategorien fanger opp alt annet.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Aktivert</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Mappenavn</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Utvidelser (kommaseparert)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Installasjonsprogrammer er den vanligste årsaken til rot i nedlastinger</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Flytt til mappen "{0}".</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Flytt installatører til en egen mappe</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Ikke berør installatører</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Ikke berør installatører</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Tilby å slette gamle installatører</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Dager:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>dager</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Programmet vil aldri slette noe av seg selv: et varsel med knappene "{0}" og "{1}" vises.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Programmet berører aldri filer og mapper fra denne listen</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Eksempel: {0} er en arbeidsmappe som ikke skal sorteres; maske {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Klikk "{0}" for å se sorteringsplanen.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Sorter eksisterende filer umiddelbart etter påføring</value></data>
+  <data name="File" xml:space="preserve"><value>Fil</value></data>
+  <data name="Category" xml:space="preserve"><value>Kategori</value></data>
+  <data name="Destination" xml:space="preserve"><value>Destinasjon</value></data>
+  <data name="Note" xml:space="preserve"><value>Merk</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} fil(er) ville bli flyttet, {1} hoppet over.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} gamle installatører som er eldre enn {1} dager vil bli tilbudt for sletting.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Sletting av gamle installatører er deaktivert.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Kunne ikke bygge forhåndsvisning: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Kilde: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Plan: flytt {0} fil(er), hopp over {1}, gamle installasjonsprogrammer: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Forhåndsvisningsfeil: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Handlinger</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Start oppsettsveiviseren på nytt</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Angre siste sortering</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Tilbakestill sorteringen</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Åpne logg</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Filer slettes først etter bekreftelse i varslingsvinduet.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Kjør ved oppstart av Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Se nedlastingsmappen</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Betrakt en fil som fullført når størrelsen forblir uendret</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>sek.</value></data>
+  <data name="Time" xml:space="preserve"><value>Tid</value></data>
+  <data name="From" xml:space="preserve"><value>Fra</value></data>
+  <data name="To" xml:space="preserve"><value>Til</value></data>
+  <data name="Status" xml:space="preserve"><value>Status</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Flytt historikk</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Flyttet</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Angret</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Slettet</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Tøm logg</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Vi foreslår å slette gamle installasjonsprogrammer</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Velg de du kan slette. Ingenting vil bli slettet uten din bekreftelse.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Slett valgte</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Behold alt</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} dager</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Åpne innstillinger</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Åpne logg</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pause</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Fortsett</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Angre siste sortering</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Tilbakestill sorteringen</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Avslutt</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Sortering er aktiv.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Pause</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Nye filer er ikke sortert foreløpig.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Sorteringen ble gjenopptatt</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Programmet ser på nedlastinger igjen.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Gamle installatører</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Tilby å slette {0} installatører som er eldre enn {1} dager.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Installatører slettet</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Slettede filer: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Angre siste sortering</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Tilbakestill sorteringen</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Vil du returnere alle filer fra sorteringsmapper til Nedlastinger og fjerne tomme mapper?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Innstillinger og loggen endres ikke. Ingen filer vil bli slettet.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Filer returnert: {0}. Tomme mapper fjernet: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Kunne ikke returnere: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Mapper hoppet over: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - feil</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Ingenting å angre - flytteloggen er tom.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Angret: {0} av {1} fil(er) ble returnert til sine opprinnelige plasseringer.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Midlertidig nedlastingsfil - hoppet over</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Utelukket av en regel</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Installatører blir stående urørt</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Ingen samsvarende kategori</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Gammelt installasjonsprogram - sletting vil bli tilbudt</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Installatører</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Dokumenter</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Bilder</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Arkiver</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Lyd</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Annet</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>alt annet</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Mappe: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Maske: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Velg en mappe</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Mapper og kategorier</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Installatører og ekskluderinger</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Atferd og sikkerhet</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Kopibekreftelse mislyktes: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Mapper med nytt navn: {0}. Filer flyttet: {1}. Mislyktes: {2}.</value></data>
+</root>

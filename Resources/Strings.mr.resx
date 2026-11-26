@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>जतन करा</value></data>
+  <data name="Cancel" xml:space="preserve"><value>रद्द करा</value></data>
+  <data name="Close" xml:space="preserve"><value>बंद करा</value></data>
+  <data name="Refresh" xml:space="preserve"><value>रिफ्रेश करा</value></data>
+  <data name="Back" xml:space="preserve"><value>मागे</value></data>
+  <data name="Next" xml:space="preserve"><value>पुढे</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>अर्ज करा आणि चालवा</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>पूर्वावलोकन दाखवा</value></data>
+  <data name="Browse" xml:space="preserve"><value>ब्राउझ करा</value></data>
+  <data name="Delete" xml:space="preserve"><value>हटवा</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>श्रेणी जोडा</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>फोल्डर जोडा</value></data>
+  <data name="AddMask" xml:space="preserve"><value>फाइल मास्क जोडा</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>मास्क जोडा ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>भाषा</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>ऑटो (सिस्टम भाषा)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>तुम्ही नंतर सेटिंग्जमध्ये भाषा बदलू शकता.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - सेटअप विझार्ड</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - सेटिंग्ज</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - ऑपरेशन लॉग</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>जुने इंस्टॉलर</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - डाउनलोड सॉर्टर</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>6 पैकी 1 पायरी - भाषा</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>6 पैकी 2 पायरी - गंतव्य</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>6 पैकी 3 पायरी - श्रेण्या</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>6 पैकी 4 पायरी - इंस्टॉलर</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>6 पैकी 5 पायरी - बहिष्कार</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>6 पैकी 6 पायरी - पुनरावलोकन करा आणि अर्ज करा</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>इंटरफेस भाषा निवडा</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>प्रोग्राम तुमची सिस्टम भाषा आपोआप ओळखू शकतो.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>क्रमवारी लावलेल्या फायली कुठे ठेवल्या जातील ते निवडा</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>अंतर्गत डाउनलोड (शिफारस केलेले)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>डाउनलोड्सच्या आत</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>डाउनलोडच्या पुढे ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>सानुकूल फोल्डर</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>स्रोत फोल्डर:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>फोल्डरची रचना अशी दिसेल</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(कोणत्याही श्रेण्या निवडल्या नाहीत - फायली आहेत तिथेच राहतील)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>तुम्हाला आवश्यक असलेल्या श्रेणी निवडा. तुम्ही त्यांचे नाव बदलू शकता - नाव फोल्डरचे नाव बनते.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>स्वल्पविरामाने विभक्त केलेल्या विस्तारांची सूची. "{0}" श्रेणी इतर सर्व गोष्टी पकडते.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>सक्षम केले</value></data>
+  <data name="FolderName" xml:space="preserve"><value>फोल्डरचे नाव</value></data>
+  <data name="Extensions" xml:space="preserve"><value>विस्तार (स्वल्पविरामाने विभक्त)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>इंस्टॉलर हे डाउनलोडमधील गोंधळाचे सर्वात सामान्य कारण आहेत</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>"{0}" फोल्डरमध्ये हलवा</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>इन्स्टॉलर्सना वेगळ्या फोल्डरमध्ये हलवा</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>इंस्टॉलर्सना स्पर्श करू नका</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>इंस्टॉलर्सना स्पर्श करू नका</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>जुने इंस्टॉलर हटवण्याची ऑफर</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>दिवस:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>दिवस</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>प्रोग्राम स्वतःहून काहीही हटवणार नाही: "{0}" आणि "{1}" बटणांसह एक सूचना दिसून येईल.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>प्रोग्राम या सूचीतील फाइल्स आणि फोल्डर्सना कधीही स्पर्श करत नाही</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>उदाहरण: {0} हे कार्य फोल्डर आहे ज्याची क्रमवारी लावली जाऊ नये; मुखवटा {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>क्रमवारी योजना पाहण्यासाठी "{0}" वर क्लिक करा.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>अर्ज केल्यानंतर ताबडतोब विद्यमान फायली क्रमवारी लावा</value></data>
+  <data name="File" xml:space="preserve"><value>फाईल</value></data>
+  <data name="Category" xml:space="preserve"><value>श्रेणी</value></data>
+  <data name="Destination" xml:space="preserve"><value>गंतव्यस्थान</value></data>
+  <data name="Note" xml:space="preserve"><value>नोंद</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} फाईल हलवली जाईल, {1} वगळली जाईल.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{1} दिवसांपेक्षा जुने {0} जुने इंस्टॉलर हटवण्यासाठी ऑफर केले जातील.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>जुने इंस्टॉलर हटवणे अक्षम केले आहे.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>पूर्वावलोकन तयार करू शकलो नाही: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>स्रोत: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>योजना: हलवा {0} फाईल, वगळा {1}, जुने इंस्टॉलर: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>पूर्वावलोकन त्रुटी: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>क्रिया</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>सेटअप विझार्ड रीस्टार्ट करा</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>शेवटची क्रमवारी पूर्ववत करा</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>क्रमवारी रीसेट करा</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>लॉग उघडा</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>सूचना विंडोमध्ये तुमच्या पुष्टीकरणानंतरच फाइल्स हटवल्या जातात.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>विंडोज स्टार्टअपवर चालवा</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>डाउनलोड फोल्डर पहा</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>फाइलचा आकार अपरिवर्तित राहतो तेव्हा पूर्ण विचार करा</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>सेकंद</value></data>
+  <data name="Time" xml:space="preserve"><value>वेळ</value></data>
+  <data name="From" xml:space="preserve"><value>पासून</value></data>
+  <data name="To" xml:space="preserve"><value>ला</value></data>
+  <data name="Status" xml:space="preserve"><value>स्थिती</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>इतिहास हलवा</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>हलवले</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>पूर्ववत केले</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>हटवले</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>लॉग साफ करा</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>आम्ही जुने इंस्टॉलर हटवण्याचा सल्ला देतो</value></data>
+  <data name="OldHint" xml:space="preserve"><value>तुम्ही हटवू शकता ते निवडा. तुमच्या पुष्टीकरणाशिवाय काहीही हटवले जाणार नाही.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>निवडलेले हटवा</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>सर्व ठेवा</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} दिवस</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>सेटिंग्ज उघडा</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>लॉग उघडा</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>विराम द्या</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>पुन्हा सुरू करा</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>शेवटची क्रमवारी पूर्ववत करा</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>क्रमवारी रीसेट करा</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>बाहेर पडा</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>क्रमवारी सक्रिय आहे.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>विराम दिला</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>नवीन फाइल्स सध्या क्रमवारी लावलेल्या नाहीत.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>क्रमवारी पुन्हा सुरू झाली</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>कार्यक्रम पुन्हा डाउनलोड पहात आहे.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>जुने इंस्टॉलर</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>{1} दिवसांपेक्षा जुने {0} इंस्टॉलर हटवण्याची ऑफर द्या.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>इंस्टॉलर हटवले</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>हटवलेल्या फाइल्स: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>शेवटची क्रमवारी पूर्ववत करा</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>क्रमवारी रीसेट करा</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>फोल्डरची क्रमवारी लावल्यापासून सर्व फायली डाउनलोडमध्ये परत करायच्या आणि रिकामे फोल्डर काढायचे?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>सेटिंग्ज आणि लॉग बदलणार नाहीत. कोणतीही फाइल हटवली जाणार नाही.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>फायली परत केल्या: {0}. रिक्त फोल्डर काढले: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>परत करण्यात अयशस्वी: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>फोल्डर वगळले: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - त्रुटी</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>पूर्ववत करण्यासाठी काहीही नाही - हलवा लॉग रिक्त आहे.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>पूर्ववत: {1} पैकी {0} फाइल(स्) त्यांच्या मूळ स्थानांवर परतल्या.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>तात्पुरती डाउनलोड फाइल - वगळली</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>नियमाने वगळलेले</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>इंस्टॉलर अस्पर्शित राहिले आहेत</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>कोणतीही जुळणारी श्रेणी नाही</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>जुना इंस्टॉलर - हटवण्याची ऑफर दिली जाईल</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>इंस्टॉलर्स</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>कागदपत्रे</value></data>
+  <data name="CatImages" xml:space="preserve"><value>प्रतिमा</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>अभिलेखागार</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>व्हिडिओ</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>ऑडिओ</value></data>
+  <data name="CatOther" xml:space="preserve"><value>इतर</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>इतर सर्व काही</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>फोल्डर: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>मुखवटा: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>फोल्डर निवडा</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>फोल्डर आणि श्रेण्या</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>इंस्टॉलर आणि बहिष्कार</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>वर्तन आणि सुरक्षितता</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>कॉपी सत्यापन अयशस्वी: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>फोल्डरचे नाव बदलले: {0}. फायली हलवल्या: {1}. अयशस्वी: {2}.</value></data>
+</root>

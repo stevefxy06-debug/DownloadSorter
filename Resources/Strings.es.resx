@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Ahorrar</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="Close" xml:space="preserve"><value>Cerca</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Refrescar</value></data>
+  <data name="Back" xml:space="preserve"><value>Atrás</value></data>
+  <data name="Next" xml:space="preserve"><value>Próximo</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Aplicar y ejecutar</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Mostrar vista previa</value></data>
+  <data name="Browse" xml:space="preserve"><value>Navegar</value></data>
+  <data name="Delete" xml:space="preserve"><value>Borrar</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Añadir categoría</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Agregar carpeta</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Agregar máscara de archivo</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Agregar máscara ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Idiomas</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Auto (idioma del sistema)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Puedes cambiar el idioma más tarde en Configuración.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - Asistente de configuración</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - Configuración</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - Registro de operaciones</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>instaladores antiguos</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - clasificador de descargas</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Paso 1 de 6 - Idioma</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Paso 2 de 6 - Destino</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Paso 3 de 6 - Categorías</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Paso 4 de 6 - Instaladores</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Paso 5 de 6 - Exclusiones</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Paso 6 de 6 - Revisar y aplicar</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Elige el idioma de la interfaz</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>El programa puede detectar el idioma de su sistema automáticamente.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Elija dónde se colocarán los archivos ordenados</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Descargas internas (recomendado)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Descargas internas</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Junto a Descargas ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Carpeta personalizada</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Carpeta de origen:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>La estructura de carpetas se verá así.</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(no hay categorías seleccionadas; los archivos permanecerán donde están)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Select the categories you need. You can rename them - the name becomes the folder name.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>List extensions separated by commas. The "{0}" category catches everything else.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Activado</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Nombre de la carpeta</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Extensiones (separadas por comas)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Los instaladores son la causa más común de desorden en Descargas</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Mover a la carpeta "{0}"</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Mover los instaladores a una carpeta separada</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>No tocar a los instaladores.</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>No tocar a los instaladores.</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Oferta para eliminar instaladores antiguos</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Días:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>días</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>El programa nunca borrará nada por sí solo: aparecerá una notificación con los botones "{0}" y "{1}".</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>El programa nunca toca archivos y carpetas de esta lista.</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Example: {0} is a work folder that should not be sorted; mask {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Haga clic en "{0}" para ver el plan de clasificación.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Ordene los archivos existentes inmediatamente después de aplicar</value></data>
+  <data name="File" xml:space="preserve"><value>Archivo</value></data>
+  <data name="Category" xml:space="preserve"><value>Categoría</value></data>
+  <data name="Destination" xml:space="preserve"><value>Destino</value></data>
+  <data name="Note" xml:space="preserve"><value>Nota</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>Se moverán {0} archivos y se omitirá {1}.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>Se ofrecerá la eliminación de {0} instaladores antiguos con más de {1} días.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>La eliminación de instaladores antiguos está deshabilitada.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>No se pudo generar la vista previa: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Fuente: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Plan: mover {0} archivo(s), omitir {1}, instaladores antiguos: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Error de vista previa: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Comportamiento</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Reiniciar el asistente de configuración</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Deshacer la última clasificación</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Restablecer clasificación</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Abrir registro</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Los archivos se eliminan sólo después de su confirmación en la ventana de notificación.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Ejecutar al iniciar Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Mira la carpeta de Descargas</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Se considera que un archivo está completo cuando su tamaño permanece sin cambios durante</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>segundo.</value></data>
+  <data name="Time" xml:space="preserve"><value>Tiempo</value></data>
+  <data name="From" xml:space="preserve"><value>De</value></data>
+  <data name="To" xml:space="preserve"><value>A</value></data>
+  <data name="Status" xml:space="preserve"><value>Estado</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Mover historial</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Emocionado</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Deshecho</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Eliminado</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Borrar registro</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Sugerimos eliminar instaladores antiguos.</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Select the ones you can delete. Nothing will be deleted without your confirmation.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Eliminar seleccionado</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>mantener todo</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} días</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Abrir configuración</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Abrir registro</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pausa</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Reanudar</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Deshacer la última clasificación</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Restablecer clasificación</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Salida</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>La clasificación está activa.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>En pausa</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Los archivos nuevos no están ordenados por ahora.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Se reanudó la clasificación</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>El programa está viendo Descargas nuevamente.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>instaladores antiguos</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Oferta para eliminar {0} instaladores con más de {1} días.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Instaladores eliminados</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Archivos eliminados: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Deshacer la última clasificación</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Restablecer clasificación</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>¿Devolver todos los archivos de las carpetas de clasificación a Descargas y eliminar las carpetas vacías?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Settings and the log will not change. No files will be deleted.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Files returned: {0}. Empty folders removed: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>No se pudo devolver: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Carpetas omitidas: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0}-error</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>No hay nada que deshacer: el registro de movimientos está vacío.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Deshacer: {0} de {1} archivo(s) regresaron a sus ubicaciones originales.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Archivo de descarga temporal: omitido</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Excluido por una regla</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Los instaladores quedan intactos</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Ninguna categoría coincidente</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Instalador antiguo: se ofrecerá la eliminación</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Instaladores</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Documentos</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Imágenes</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Archivo</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Audio</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Otro</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>todo lo demás</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Carpeta: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Máscara: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Seleccione una carpeta</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Carpetas y categorías</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Instaladores y exclusiones</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Comportamiento y seguridad</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Error en la verificación de copia: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Carpetas renombradas: {0}. Archivos movidos: {1}. Error: {2}.</value></data>
+</root>

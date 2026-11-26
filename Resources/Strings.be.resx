@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Захаваць</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Адмяніць</value></data>
+  <data name="Close" xml:space="preserve"><value>Блізка</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Абнавіць</value></data>
+  <data name="Back" xml:space="preserve"><value>Назад</value></data>
+  <data name="Next" xml:space="preserve"><value>Далей</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Наносіцца і бяжыць</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Паказаць папярэдні прагляд</value></data>
+  <data name="Browse" xml:space="preserve"><value>Праглядзіце</value></data>
+  <data name="Delete" xml:space="preserve"><value>Выдаліць</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Дадаць катэгорыю</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Дадаць тэчку</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Дадаць маску файла</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Дадаць маску ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Мовы</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Аўта (сістэмная мова)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Вы можаце змяніць мову пазней у наладах.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - Майстар наладкі</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - Налады</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - Журнал аперацый</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Старыя ўсталёўшчыкі</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - сартавальнік загрузак</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Крок 1 з 6 - Мова</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Крок 2 з 6 - Пункт прызначэння</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Крок 3 з 6 - Катэгорыі</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Крок 4 з 6 - Усталёўшчыкі</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Крок 5 з 6 - Выключэнні</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Крок 6 з 6 - Прагляд і прымяненне</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Выберыце мову інтэрфейсу</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Праграма можа вызначыць мову вашай сістэмы аўтаматычна.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Выберыце месца размяшчэння адсартаваных файлаў</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Унутраныя загрузкі (рэкамендуецца)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Унутраныя загрузкі</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Побач са спампоўкамі ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Карыстальніцкая тэчка</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Зыходная папка:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Структура тэчак будзе выглядаць так</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(катэгорыі не выбраны - файлы застануцца там, дзе яны ёсць)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Select the categories you need. You can rename them - the name becomes the folder name.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>List extensions separated by commas. The "{0}" category catches everything else.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Уключаны</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Імя тэчкі</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Пашырэнні (падзеленыя коскамі)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Праграмы ўстаноўкі з'яўляюцца найбольш распаўсюджанай прычынай бязладзіцы ў загрузках</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Перамясціць у тэчку "{0}".</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Перанясіце ўсталёўшчыкі ў асобную тэчку</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Не чапайце мантажнікаў</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Не чапайце мантажнікаў</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Прапанова выдаліць старыя ўсталёўшчыкі</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>дні:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>дзён</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Праграма ніколі нічога не выдаліць сама: з'явіцца апавяшчэнне з кнопкамі "{0}" і "{1}".</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Праграма ніколі не закранае файлы і тэчкі з гэтага спісу</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Example: {0} is a work folder that should not be sorted; mask {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Націсніце "{0}", каб убачыць план сартавання.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Адсартуйце існуючыя файлы адразу пасля падачы заяўкі</value></data>
+  <data name="File" xml:space="preserve"><value>Файл</value></data>
+  <data name="Category" xml:space="preserve"><value>Катэгорыя</value></data>
+  <data name="Destination" xml:space="preserve"><value>Пункт прызначэння</value></data>
+  <data name="Note" xml:space="preserve"><value>Заўвага</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} файл(ы) будуць перамешчаны, {1} прапушчаны.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} старых праграм усталёўкі, старэйшых за {1} дзён, будуць прапанаваны для выдалення.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Выдаленне старых праграм усталёўкі адключана.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Не атрымалася стварыць папярэдні прагляд: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Крыніца: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>План: перамясціць файл(ы) {0}, прапусціць {1}, старыя праграмы ўстаноўкі: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Памылка папярэдняга прагляду: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Дзеянні</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Перазапусціць майстар наладкі</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Адмяніць апошнюю сартаванне</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Скінуць сартаванне</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Адкрыты журнал</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Файлы выдаляюцца толькі пасля вашага пацверджання ў акне паведамлення.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Запуск пры запуску Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Сачыце за папкай "Спампоўкі".</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Лічыць файл завершаным, калі яго памер застаецца нязменным</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>сек.</value></data>
+  <data name="Time" xml:space="preserve"><value>Час</value></data>
+  <data name="From" xml:space="preserve"><value>Ад</value></data>
+  <data name="To" xml:space="preserve"><value>каб</value></data>
+  <data name="Status" xml:space="preserve"><value>Статус</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Перанесці гісторыю</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Пераехаў</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Адменена</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Выдалены</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Ачысціць журнал</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Мы прапануем выдаліць старыя ўсталёўшчыкі</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Select the ones you can delete. Nothing will be deleted without your confirmation.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Выдаліць выбранае</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Захаваць усе</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} дзён</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Адкрыйце налады</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Адкрыты журнал</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Паўза</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Рэзюмэ</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Адмяніць апошнюю сартаванне</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Скінуць сартаванне</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Выхад</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Сартаванне актыўна.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Прыпынена</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Новыя файлы пакуль не сартуюцца.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Сартаванне аднавілася</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Праграма зноў глядзіць загрузкі.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Старыя ўсталёўшчыкі</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Прапанаваць выдаліць {0} праграмы ўстаноўкі, старэйшыя за {1} дзён.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Праграмы ўстаноўкі выдалены</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Выдаленыя файлы: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Адмяніць апошнюю сартаванне</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Скінуць сартаванне</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Вярнуць усе файлы з папак сартавання назад у Спампоўкі і выдаліць пустыя папкі?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Settings and the log will not change. No files will be deleted.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Files returned: {0}. Empty folders removed: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Не атрымалася вярнуць: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Прапушчаныя тэчкі: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - памылка</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Няма чаго адмяняць - журнал перамяшчэння пусты.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Адменена: {0} з {1} файлаў вернуты ў зыходныя месцы.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Часовы файл спампоўкі - прапушчаны</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Выключана правілам</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Мантажнікі застаюцца некранутымі</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Няма адпаведнай катэгорыі</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Стары ўсталёўшчык - будзе прапанавана выдаліць</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Мантажнікі</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Дакументы</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Малюнкі</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Архівы</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Відэа</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Аўдыё</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Іншае</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>усё астатняе</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Папка: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Маска: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Выберыце тэчку</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Тэчкі і катэгорыі</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Усталёўшчыкі і выключэнні</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Паводзіны і бяспека</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Памылка праверкі копіі: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Перайменаваныя тэчкі: {0}. Перамешчаныя файлы: {1}. Збой: {2}.</value></data>
+</root>

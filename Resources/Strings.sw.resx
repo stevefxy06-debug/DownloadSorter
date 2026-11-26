@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Hifadhi</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Ghairi</value></data>
+  <data name="Close" xml:space="preserve"><value>Funga</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Onyesha upya</value></data>
+  <data name="Back" xml:space="preserve"><value>Nyuma</value></data>
+  <data name="Next" xml:space="preserve"><value>Inayofuata</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Omba na kukimbia</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Onyesha onyesho la kukagua</value></data>
+  <data name="Browse" xml:space="preserve"><value>Vinjari</value></data>
+  <data name="Delete" xml:space="preserve"><value>Futa</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Ongeza kategoria</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Ongeza folda</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Ongeza kinyago cha faili</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Ongeza barakoa ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Lugha</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Otomatiki (lugha ya mfumo)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Unaweza kubadilisha lugha baadaye katika Mipangilio.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - Mchawi wa Kuweka</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - Mipangilio</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - Kumbukumbu ya uendeshaji</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Wasakinishaji wa zamani</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - kipangaji vipakuliwa</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Hatua ya 1 kati ya 6 - Lugha</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Hatua ya 2 kati ya 6 - Lengwa</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Hatua ya 3 kati ya 6 - Kategoria</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Hatua ya 4 kati ya 6 - Waliosakinisha</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Hatua ya 5 kati ya 6 - Vighairi</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Hatua ya 6 kati ya 6 - Kagua na utekeleze</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Chagua lugha ya kiolesura</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Programu inaweza kutambua lugha ya mfumo wako kiotomatiki.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Chagua mahali faili zilizopangwa zitawekwa</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Ndani ya Vipakuliwa (inapendekezwa)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Ndani ya Vipakuliwa</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Karibu na Vipakuliwa ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Folda maalum</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Folda ya chanzo:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Muundo wa folda utaonekana kama hii</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(hakuna kategoria zilizochaguliwa - faili zitabaki hapo zilipo)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Chagua kategoria unazohitaji. Unaweza kuwapa jina jipya - jina linakuwa jina la folda.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Orodhesha viendelezi vilivyotenganishwa na koma. Kategoria ya "{0}" inapata kila kitu kingine.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Imewashwa</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Jina la folda</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Viendelezi (vimetenganishwa kwa koma)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Wasakinishaji ndio sababu ya kawaida ya msongamano katika Vipakuliwa</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Hamisha hadi kwenye folda ya "{0}".</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Hamisha visakinishi kwenye folda tofauti</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Usiguse visakinishi</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Usiguse visakinishi</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Jitolee kufuta visakinishi vya zamani</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Siku:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>siku</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Programu haitawahi kufuta chochote peke yake: arifa iliyo na vibonye "{0}" na "{1}" itaonekana.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Programu haigusi kamwe faili na folda kutoka kwenye orodha hii</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Mfano: {0} ni folda ya kazi ambayo haifai kupangwa; barakoa {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Bofya "{0}" ili kuona mpango wa kupanga.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Panga faili zilizopo mara baada ya kutuma maombi</value></data>
+  <data name="File" xml:space="preserve"><value>Faili</value></data>
+  <data name="Category" xml:space="preserve"><value>Kategoria</value></data>
+  <data name="Destination" xml:space="preserve"><value>Marudio</value></data>
+  <data name="Note" xml:space="preserve"><value>Kumbuka</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} faili zitahamishwa, {1} zitarukwa.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} visakinishi vya zamani vilivyo zaidi ya siku {1} vitatolewa ili vifutwe.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Ufutaji wa visakinishi vya zamani umezimwa.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Haikuweza kuunda onyesho la kuchungulia: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Chanzo: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Mpango: hamisha {0} faili, ruka {1}, visakinishi vya zamani: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Hitilafu ya onyesho la kukagua: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Vitendo</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Anzisha tena mchawi wa usanidi</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Tendua upangaji wa mwisho</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Weka upya kupanga</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Fungua logi</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Faili hufutwa tu baada ya uthibitisho wako kwenye dirisha la arifa.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Endesha kwenye uanzishaji wa Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Tazama folda ya Vipakuliwa</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Zingatia faili iliyokamilika wakati ukubwa wake haujabadilika</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>sekunde.</value></data>
+  <data name="Time" xml:space="preserve"><value>Muda</value></data>
+  <data name="From" xml:space="preserve"><value>Kutoka</value></data>
+  <data name="To" xml:space="preserve"><value>Kwa</value></data>
+  <data name="Status" xml:space="preserve"><value>Hali</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Sogeza historia</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Imehamishwa</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Imetenduliwa</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Imefutwa</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Futa kumbukumbu</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Tunapendekeza kufuta visakinishi vya zamani</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Chagua zile unazoweza kufuta. Hakuna kitakachofutwa bila uthibitisho wako.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Futa iliyochaguliwa</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Weka zote</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>siku {0}</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Fungua mipangilio</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Fungua logi</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Sitisha</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Endelea</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Tendua upangaji wa mwisho</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Weka upya kupanga</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Toka</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Kupanga kunatumika.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Imesitishwa</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Faili mpya hazijapangwa kwa sasa.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Upangaji umeanza tena</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Kipindi kinatazama Vipakuliwa tena.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Wasakinishaji wa zamani</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Jitolee kufuta {0} watu waliosakinisha programu kwa zaidi ya siku {1}.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Wasakinishaji wamefutwa</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Faili zilizofutwa: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Tendua upangaji wa mwisho</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Weka upya kupanga</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Ungependa kurejesha faili zote kutoka kwa kupanga folda hadi kwenye Vipakuliwa na uondoe folda tupu?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Mipangilio na logi haitabadilika. Hakuna faili zitakazofutwa.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Faili zilizorejeshwa: {0}. Folda tupu zimeondolewa: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Imeshindwa kurejesha: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Folda zimerukwa: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - hitilafu</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Hakuna cha kutendua - logi ya uhamishaji haina chochote.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Imetenduliwa: {0} kati ya faili {1} zimerejeshwa katika maeneo yake asili.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Faili ya upakuaji ya muda - imerukwa</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Kutengwa na sheria</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Wasakinishaji wameachwa bila kuguswa</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Hakuna kategoria inayolingana</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Kisakinishi cha zamani - ufutaji utatolewa</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Wasakinishaji</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Nyaraka</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Picha</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Kumbukumbu</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Sauti</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Nyingine</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>kila kitu kingine</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Folda: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Kinyago: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Chagua folda</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Folda na kategoria</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Wasakinishaji na waliotengwa</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Tabia na usalama</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Uthibitishaji wa kunakili haukufaulu: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Folda zimepewa jina jipya: {0}. Faili zimehamishwa: {1}. Imeshindwa: {2}.</value></data>
+</root>

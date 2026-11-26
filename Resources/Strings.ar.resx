@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>حفظ</value></data>
+  <data name="Cancel" xml:space="preserve"><value>إلغاء</value></data>
+  <data name="Close" xml:space="preserve"><value>إغلاق</value></data>
+  <data name="Refresh" xml:space="preserve"><value>تحديث</value></data>
+  <data name="Back" xml:space="preserve"><value>العودة</value></data>
+  <data name="Next" xml:space="preserve"><value>التالي</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>تطبيق وتشغيل</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>إظهار المعاينة</value></data>
+  <data name="Browse" xml:space="preserve"><value>تصفح</value></data>
+  <data name="Delete" xml:space="preserve"><value>حذف</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>أضف فئة</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>إضافة مجلد</value></data>
+  <data name="AddMask" xml:space="preserve"><value>إضافة قناع الملف</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>إضافة قناع ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>اللغات</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>تلقائي (لغة النظام)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>يمكنك تغيير اللغة لاحقًا في الإعدادات.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - معالج الإعداد</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - الإعدادات</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - سجل العملية</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>المثبتات القديمة</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - فارز التنزيلات</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>الخطوة 1 من 6 – اللغة</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>الخطوة 2 من 6 – الوجهة</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>الخطوة 3 من 6 – الفئات</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>الخطوة 4 من 6 – المثبتون</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>الخطوة 5 من 6 – الاستثناءات</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>الخطوة 6 من 6 – قم بالمراجعة والتقديم</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>اختر لغة الواجهة</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>يمكن للبرنامج اكتشاف لغة النظام لديك تلقائيًا.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>اختر المكان الذي سيتم وضع الملفات المصنفة فيه</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>التنزيلات الداخلية (مستحسن)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>التنزيلات داخل</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>بجوار التنزيلات ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>مجلد مخصص</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>المجلد المصدر:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>ستبدو بنية المجلد هكذا</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(لم يتم تحديد أي فئات - ستبقى الملفات في مكانها)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>حدد الفئات التي تحتاج إليها. يمكنك إعادة تسميتها - يصبح الاسم هو اسم المجلد.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>قائمة الملحقات مفصولة بفواصل. تلتقط الفئة "{0}" كل شيء آخر.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>ممكّن</value></data>
+  <data name="FolderName" xml:space="preserve"><value>اسم المجلد</value></data>
+  <data name="Extensions" xml:space="preserve"><value>الإضافات (مفصولة بفواصل)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>تعد أدوات التثبيت هي السبب الأكثر شيوعًا للفوضى في التنزيلات</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>انتقل إلى المجلد "{0}".</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>انقل المثبتات إلى مجلد منفصل</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>لا تلمس المثبتات</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>لا تلمس المثبتات</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>عرض لحذف المثبتات القديمة</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>الأيام:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>أيام</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>لن يقوم البرنامج أبدًا بحذف أي شيء بمفرده: سيظهر إشعار بالزرين "{0}" و"{1}".</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>لا يلمس البرنامج أبدًا الملفات والمجلدات من هذه القائمة</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>مثال: {0} هو مجلد عمل لا ينبغي فرزه؛ قناع {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>انقر على "{0}" لرؤية خطة الفرز.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>فرز الملفات الموجودة مباشرة بعد التقديم</value></data>
+  <data name="File" xml:space="preserve"><value>ملف</value></data>
+  <data name="Category" xml:space="preserve"><value>الفئة</value></data>
+  <data name="Destination" xml:space="preserve"><value>الوجهة</value></data>
+  <data name="Note" xml:space="preserve"><value>ملاحظة</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>سيتم نقل {0} ملف (ملفات)، وتخطي {1}.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>سيتم عرض {0} المثبت (المثبتات) الأقدم من {1} يومًا للحذف.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>تم تعطيل حذف المثبتات القديمة.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>تعذر إنشاء المعاينة: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>المصدر: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>الخطة: نقل {0} ملف (ملفات)، تخطي {1}، المثبتات القديمة: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>خطأ في المعاينة: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>الإجراءات</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>أعد تشغيل معالج الإعداد</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>التراجع عن الفرز الأخير</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>إعادة تعيين الفرز</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>فتح السجل</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>يتم حذف الملفات فقط بعد تأكيدك في نافذة الإشعارات.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>تشغيل عند بدء تشغيل Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>شاهد مجلد التنزيلات</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>اعتبر الملف مكتملًا عندما يظل حجمه دون تغيير</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>ثانية.</value></data>
+  <data name="Time" xml:space="preserve"><value>الوقت</value></data>
+  <data name="From" xml:space="preserve"><value>من</value></data>
+  <data name="To" xml:space="preserve"><value>ل</value></data>
+  <data name="Status" xml:space="preserve"><value>الحالة</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>نقل التاريخ</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>انتقل</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>تم التراجع عنه</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>تم الحذف</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>مسح السجل</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>نقترح حذف المثبتات القديمة</value></data>
+  <data name="OldHint" xml:space="preserve"><value>حدد تلك التي يمكنك حذفها. لن يتم حذف أي شيء دون تأكيدك.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>حذف المحدد</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>احتفظ بالكل</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} يوم</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>افتح الإعدادات</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>فتح السجل</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>وقفة</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>استئناف</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>التراجع عن الفرز الأخير</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>إعادة تعيين الفرز</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>خروج</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>الفرز نشط.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>متوقف مؤقتًا</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>لم يتم فرز الملفات الجديدة في الوقت الراهن.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>تم استئناف الفرز</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>يقوم البرنامج بمشاهدة التنزيلات مرة أخرى.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>المثبتات القديمة</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>عرض حذف {0} من أدوات التثبيت الأقدم من {1} يومًا.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>تم حذف المثبتات</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>الملفات المحذوفة: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>التراجع عن الفرز الأخير</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>إعادة تعيين الفرز</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>هل تريد إرجاع جميع الملفات من فرز المجلدات إلى التنزيلات وإزالة المجلدات الفارغة؟</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>لن تتغير الإعدادات والسجل. لن يتم حذف أي ملفات.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>الملفات التي تم إرجاعها: {0}. تمت إزالة المجلدات الفارغة: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>فشل الرجوع: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>المجلدات التي تم تخطيها: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - خطأ</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>لا يوجد شيء للتراجع عنه - سجل النقل فارغ.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>تم التراجع: تم إرجاع {0} من إجمالي {1} من الملفات إلى مواقعها الأصلية.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>ملف التنزيل المؤقت - تم تخطيه</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>مستثنى بقاعدة</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>يتم ترك المثبتات دون تغيير</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>لا توجد فئة مطابقة</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>المثبت القديم - سيتم عرض الحذف</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>المثبتون</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>المستندات</value></data>
+  <data name="CatImages" xml:space="preserve"><value>الصور</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>المحفوظات</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>فيديو</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>الصوت</value></data>
+  <data name="CatOther" xml:space="preserve"><value>أخرى</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>كل شيء آخر</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>المجلد: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>القناع: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>حدد مجلدًا</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>المجلدات والفئات</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>المثبتون والاستثناءات</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>السلوك والسلامة</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>فشل التحقق من النسخ: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>تمت إعادة تسمية المجلدات: {0}. الملفات المنقولة: {1}. فشل: {2}.</value></data>
+</root>

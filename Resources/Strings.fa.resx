@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>ذخیره کنید</value></data>
+  <data name="Cancel" xml:space="preserve"><value>لغو کنید</value></data>
+  <data name="Close" xml:space="preserve"><value>بستن</value></data>
+  <data name="Refresh" xml:space="preserve"><value>تازه کردن</value></data>
+  <data name="Back" xml:space="preserve"><value>برگشت</value></data>
+  <data name="Next" xml:space="preserve"><value>بعدی</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>درخواست و اجرا کنید</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>نمایش پیش نمایش</value></data>
+  <data name="Browse" xml:space="preserve"><value>مرور کنید</value></data>
+  <data name="Delete" xml:space="preserve"><value>حذف کنید</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>اضافه کردن دسته</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>پوشه اضافه کنید</value></data>
+  <data name="AddMask" xml:space="preserve"><value>ماسک فایل را اضافه کنید</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>افزودن ماسک ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>زبان ها</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>خودکار (زبان سیستم)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>بعداً می‌توانید زبان را در تنظیمات تغییر دهید.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - جادوگر راه اندازی</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - تنظیمات</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - گزارش عملیات</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>نصاب های قدیمی</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - مرتب‌کننده دانلودها</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>مرحله 1 از 6 - زبان</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>مرحله 2 از 6 - مقصد</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>مرحله 3 از 6 - دسته بندی ها</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>مرحله 4 از 6 - نصب کننده ها</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>مرحله 5 از 6 - محرومیت ها</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>مرحله 6 از 6 - بررسی و اعمال کنید</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>زبان رابط را انتخاب کنید</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>این برنامه می تواند زبان سیستم شما را به طور خودکار تشخیص دهد.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>محل قرارگیری فایل های مرتب شده را انتخاب کنید</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>دانلودهای داخلی (توصیه می شود)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>دانلودهای داخلی</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>کنار دانلودها ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>پوشه سفارشی</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>پوشه منبع:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>ساختار پوشه به این شکل خواهد بود</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(هیچ دسته‌ای انتخاب نشده است - فایل‌ها در جایی که هستند باقی می‌مانند)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>دسته بندی های مورد نیاز خود را انتخاب کنید. می توانید نام آنها را تغییر دهید - نام به نام پوشه تبدیل می شود.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>لیست پسوندها با کاما از هم جدا شده اند. دسته "{0}" همه چیزهای دیگر را می گیرد.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>فعال شد</value></data>
+  <data name="FolderName" xml:space="preserve"><value>نام پوشه</value></data>
+  <data name="Extensions" xml:space="preserve"><value>پسوندها (با کاما از هم جدا شده اند)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>نصب کننده ها شایع ترین علت به هم ریختگی در دانلودها هستند</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>به پوشه "{0}" بروید</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>نصب کننده ها را به یک پوشه جداگانه منتقل کنید</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>به نصاب ها دست نزنید</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>به نصاب ها دست نزنید</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>پیشنهاد حذف نصب کننده های قدیمی</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>روزها:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>روز</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>این برنامه هرگز چیزی را به تنهایی حذف نمی کند: یک اعلان با دکمه های "{0}" و "{1}" ظاهر می شود.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>این برنامه هرگز فایل ها و پوشه های این لیست را لمس نمی کند</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>مثال: {0} یک پوشه کاری است که نباید مرتب شود. ماسک {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>برای مشاهده طرح مرتب‌سازی روی "{0}" کلیک کنید.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>فایل های موجود را بلافاصله پس از اعمال مرتب کنید</value></data>
+  <data name="File" xml:space="preserve"><value>فایل</value></data>
+  <data name="Category" xml:space="preserve"><value>دسته بندی</value></data>
+  <data name="Destination" xml:space="preserve"><value>مقصد</value></data>
+  <data name="Note" xml:space="preserve"><value>توجه داشته باشید</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} فایل(های) منتقل می شود، {1} از آن صرفنظر می شود.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} نصب‌کننده (های) قدیمی‌تر از {1} روز برای حذف پیشنهاد می‌شود.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>حذف نصب کننده های قدیمی غیرفعال است.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>پیش‌نمایش ساخته نشد: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>منبع: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>طرح: انتقال {0} فایل، رد شدن از {1}، نصب کننده های قدیمی: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>خطای پیش نمایش: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>اقدامات</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>راه اندازی مجدد جادوگر راه اندازی</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>لغو آخرین مرتب‌سازی</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>مرتب سازی را بازنشانی کنید</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>گزارش را باز کنید</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>فایل ها فقط پس از تایید شما در پنجره اعلان حذف می شوند.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>در هنگام راه اندازی ویندوز اجرا شود</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>پوشه دانلودها را تماشا کنید</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>یک فایل را زمانی کامل در نظر بگیرید که اندازه آن بدون تغییر باقی بماند</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>ثانیه</value></data>
+  <data name="Time" xml:space="preserve"><value>زمان</value></data>
+  <data name="From" xml:space="preserve"><value>از</value></data>
+  <data name="To" xml:space="preserve"><value>به</value></data>
+  <data name="Status" xml:space="preserve"><value>وضعیت</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>انتقال تاریخچه</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>منتقل شد</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>لغو شد</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>حذف شد</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>پاک کردن گزارش</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>پیشنهاد می کنیم نصب کننده های قدیمی را حذف کنید</value></data>
+  <data name="OldHint" xml:space="preserve"><value>مواردی را که می توانید حذف کنید انتخاب کنید. هیچ چیزی بدون تایید شما حذف نخواهد شد.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>حذف انتخاب شده</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>همه را نگه دارید</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} روز</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>تنظیمات را باز کنید</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>گزارش را باز کنید</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>مکث کنید</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>رزومه</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>لغو آخرین مرتب‌سازی</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>مرتب سازی را بازنشانی کنید</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>خارج شوید</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>مرتب سازی فعال است.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>مکث کرد</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>فایل های جدید در حال حاضر مرتب نشده اند.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>مرتب سازی از سر گرفته شد</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>برنامه دوباره دانلودها را تماشا می کند.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>نصاب های قدیمی</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>پیشنهاد حذف {0} نصب کننده(های) قدیمی تر از {1} روز.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>نصب کننده ها حذف شدند</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>فایل های حذف شده: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>لغو آخرین مرتب‌سازی</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>مرتب سازی را بازنشانی کنید</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>آیا همه فایل‌ها از پوشه‌های مرتب‌سازی به Downloads برگردانده می‌شوند و پوشه‌های خالی حذف می‌شوند؟</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>تنظیمات و گزارش تغییر نمی کند. هیچ فایلی حذف نخواهد شد</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>فایل های برگشتی: {0}. پوشه های خالی حذف شدند: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>بازگشت ناموفق: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>پوشه‌های حذف شده: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - خطا</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>چیزی برای لغو نیست - گزارش حرکت خالی است.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>لغو شد: {0} از {1} فایل به مکان اصلی خود بازگشتند.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>فایل دانلود موقت - رد شد</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>طبق یک قاعده مستثنی شده است</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>نصب کننده ها دست نخورده باقی می مانند</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>بدون دسته منطبق</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>نصب کننده قدیمی - حذف ارائه خواهد شد</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>نصب کننده ها</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>اسناد</value></data>
+  <data name="CatImages" xml:space="preserve"><value>تصاویر</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>آرشیوها</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>ویدئو</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>صوتی</value></data>
+  <data name="CatOther" xml:space="preserve"><value>دیگر</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>همه چیز دیگر</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>پوشه: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>ماسک: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>یک پوشه را انتخاب کنید</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>پوشه ها و دسته ها</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>نصب کننده ها و موارد استثنا</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>رفتار و ایمنی</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>تأیید کپی انجام نشد: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>پوشه ها تغییر نام دادند: {0}. فایل‌ها منتقل شدند: {1}. ناموفق: {2}.</value></data>
+</root>

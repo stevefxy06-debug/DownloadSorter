@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Salvesta</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Tühista</value></data>
+  <data name="Close" xml:space="preserve"><value>Sule</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Värskenda</value></data>
+  <data name="Back" xml:space="preserve"><value>Tagasi</value></data>
+  <data name="Next" xml:space="preserve"><value>Edasi</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Rakenda ja jookse</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Kuva eelvaade</value></data>
+  <data name="Browse" xml:space="preserve"><value>Sirvige</value></data>
+  <data name="Delete" xml:space="preserve"><value>Kustuta</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Lisa kategooria</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Lisa kaust</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Lisa failimask</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Lisa mask ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Keeled</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Automaatne (süsteemi keel)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Saate keelt hiljem seadetes muuta.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} – häälestusviisard</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} – Seaded</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} – toimingute logi</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Vanad paigaldajad</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} – allalaadimiste sorteerija</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>1. samm 6-st – keel</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>2. samm 6-st – sihtkoht</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>3. samm 6-st – kategooriad</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>4. samm 6-st – paigaldajad</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>5. samm 6-st – välistused</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>6. samm 6-st – vaadake üle ja rakendage</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Valige liidese keel</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Programm suudab teie süsteemikeele automaatselt tuvastada.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Valige, kuhu sorteeritud failid paigutatakse</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Inside Downloads (soovitatav)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Allalaadimiste sees</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Allalaadimiste ({0}) kõrval</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Kohandatud kaust</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Lähtekaust:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Kausta struktuur näeb välja selline</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(kategooriaid pole valitud – failid jäävad sinna, kus nad on)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Valige vajalikud kategooriad. Saate neid ümber nimetada – nimest saab kausta nimi.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Loendilaiendid on eraldatud komadega. Kategooria "{0}" püüab kõike muud.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Lubatud</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Kausta nimi</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Laiendused (komadega eraldatud)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Installerid on allalaadimiste kõige levinum segaduse põhjus</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Teisalda kausta "{0}".</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Teisaldage installijad eraldi kausta</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Ärge puudutage paigaldajaid</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Ärge puudutage paigaldajaid</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Paku vanade installijate kustutamist</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Päevad:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>päevadel</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Programm ei kustuta kunagi midagi ise: kuvatakse märguanne nuppudega "{0}" ja "{1}".</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Programm ei puuduta kunagi selles loendis olevaid faile ja kaustu</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Näide: {0} on töökaust, mida ei tohiks sortida; mask {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Sorteerimisplaani vaatamiseks klõpsake "{0}".</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Sorteerige olemasolevad failid kohe pärast taotlemist</value></data>
+  <data name="File" xml:space="preserve"><value>Fail</value></data>
+  <data name="Category" xml:space="preserve"><value>Kategooria</value></data>
+  <data name="Destination" xml:space="preserve"><value>Sihtkoht</value></data>
+  <data name="Note" xml:space="preserve"><value>Märkus</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} faili teisaldatakse, {1} jäetakse vahele.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>Kustutamiseks pakutakse {0} vana installijat, mis on vanemad kui {1} päeva.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Vanade installijate kustutamine on keelatud.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Eelvaadet ei saanud luua: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Allikas: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Plaan: teisaldage {0} faili, jätke vahele {1}, vanad installijad: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Eelvaate viga: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Tegevused</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Taaskäivitage häälestusviisard</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Tühista viimane sortimine</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Lähtesta sortimine</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Ava logi</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Failid kustutatakse alles pärast teie kinnitust teavitusaknas.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Käivitage Windowsi käivitamisel</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Vaadake kausta Allalaadimised</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Fail loetakse lõpetatuks, kui selle suurus jääb muutumatuks</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>sek.</value></data>
+  <data name="Time" xml:space="preserve"><value>Aeg</value></data>
+  <data name="From" xml:space="preserve"><value>Alates</value></data>
+  <data name="To" xml:space="preserve"><value>To</value></data>
+  <data name="Status" xml:space="preserve"><value>Olek</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Teisalda ajalugu</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Liigutatud</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Tagasi võetud</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Kustutatud</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Tühjenda logi</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Soovitame kustutada vanad installiprogrammid</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Valige need, mida saate kustutada. Midagi ei kustutata ilma teie kinnituseta.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Kustuta valitud</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Hoidke kõik</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} päeva</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Ava seaded</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Ava logi</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Paus</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Jätka</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Tühista viimane sortimine</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Lähtesta sortimine</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Välju</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Sorteerimine on aktiivne.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Peatatud</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Uusi faile pole praegu sorteeritud.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Sorteerimine jätkus</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Programm vaatab uuesti allalaadimisi.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Vanad paigaldajad</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Paku kustutada {0} installija(t), mis on vanemad kui {1} päeva.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Installijad kustutatud</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Kustutatud failid: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Tühista viimane sortimine</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Lähtesta sortimine</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Kas tagastada kõik failid sortimiskaustadest allalaadimiste alla ja eemaldada tühjad kaustad?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Seaded ja logi ei muutu. Ühtegi faili ei kustutata.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Tagastatud failid: {0}. Eemaldatud tühjad kaustad: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Tagastamine ebaõnnestus: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Vahele jäetud kaustad: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} – viga</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Midagi pole tagasi võtta – teisaldamislogi on tühi.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Tagasi võetud: {0} failist {1}-st tagastati algsesse asukohta.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Ajutine allalaaditav fail – vahele jäetud</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Reegliga välistatud</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Paigaldajad jäävad puutumata</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Vastavat kategooriat pole</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Vana installija – pakutakse kustutamist</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Paigaldajad</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Dokumendid</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Pildid</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Arhiivid</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Heli</value></data>
+  <data name="CatOther" xml:space="preserve"><value>muud</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>kõik muu</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Kaust: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Mask: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Valige kaust</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Kaustad ja kategooriad</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Paigaldajad ja välistajad</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Käitumine ja ohutus</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Kopeerimise kinnitamine ebaõnnestus: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Ümbernimetatud kaustad: {0}. Teisaldatud failid: {1}. Ebaõnnestunud: {2}.</value></data>
+</root>

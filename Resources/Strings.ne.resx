@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>बचत गर्नुहोस्</value></data>
+  <data name="Cancel" xml:space="preserve"><value>रद्द गर्नुहोस्</value></data>
+  <data name="Close" xml:space="preserve"><value>बन्द गर्नुहोस्</value></data>
+  <data name="Refresh" xml:space="preserve"><value>रिफ्रेस गर्नुहोस्</value></data>
+  <data name="Back" xml:space="preserve"><value>पछाडि</value></data>
+  <data name="Next" xml:space="preserve"><value>अर्को</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>लागू गर्नुहोस् र चलाउनुहोस्</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>पूर्वावलोकन देखाउनुहोस्</value></data>
+  <data name="Browse" xml:space="preserve"><value>ब्राउज गर्नुहोस्</value></data>
+  <data name="Delete" xml:space="preserve"><value>मेट्नुहोस्</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>कोटी थप्नुहोस्</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>फोल्डर थप्नुहोस्</value></data>
+  <data name="AddMask" xml:space="preserve"><value>फाइल मास्क थप्नुहोस्</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>मास्क थप्नुहोस् ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>भाषाहरू</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>स्वतः (प्रणाली भाषा)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>तपाईं सेटिङहरूमा पछि भाषा परिवर्तन गर्न सक्नुहुन्छ।</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - सेटअप विजार्ड</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - सेटिङहरू</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - सञ्चालन लग</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>पुराना स्थापनाकर्ताहरू</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - डाउनलोड क्रमबद्ध</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>६ को चरण १ - भाषा</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>६ मध्ये २ चरण - गन्तव्य</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>६ मध्ये ३ चरण - कोटीहरू</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>६ मध्ये ४ चरण - स्थापनाकर्ताहरू</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>६ मध्ये ५ चरण - बहिष्करण</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>६ मध्ये ६ चरण - समीक्षा गरी आवेदन दिनुहोस्</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>इन्टरफेस भाषा छान्नुहोस्</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>कार्यक्रमले स्वचालित रूपमा तपाइँको प्रणाली भाषा पत्ता लगाउन सक्छ।</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>क्रमबद्ध गरिएका फाइलहरू कहाँ राख्ने छनोट गर्नुहोस्</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>भित्री डाउनलोडहरू (सिफारिस गरिएको)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>भित्र डाउनलोडहरू</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>डाउनलोडको छेउमा ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>अनुकूलन फोल्डर</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>स्रोत फोल्डर:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>फोल्डर संरचना यस्तो देखिनेछ</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(कुनै कोटीहरू चयन गरिएको छैन - फाइलहरू जहाँ छन् त्यहाँ रहनेछन्)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>तपाईलाई चाहिने कोटीहरू चयन गर्नुहोस्। तपाईंले तिनीहरूलाई पुन: नामाकरण गर्न सक्नुहुन्छ - नाम फोल्डर नाम बन्छ।</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>सूची विस्तारहरू अल्पविरामद्वारा विभाजित। "{0}" वर्गले अरू सबै कुराहरू समात्छ।</value></data>
+  <data name="Enabled" xml:space="preserve"><value>सक्षम गरियो</value></data>
+  <data name="FolderName" xml:space="preserve"><value>फोल्डरको नाम</value></data>
+  <data name="Extensions" xml:space="preserve"><value>विस्तारहरू (अल्पविराम-विभाजित)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>डाउनलोडहरूमा अव्यवस्थाको सबैभन्दा सामान्य कारण स्थापनाकर्ताहरू हुन्</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>"{0}" फोल्डरमा सार्नुहोस्</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>स्थापनाकर्ताहरूलाई छुट्टै फोल्डरमा सार्नुहोस्</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>स्थापनाकर्ताहरूलाई नछुनुहोस्</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>स्थापनाकर्ताहरूलाई नछुनुहोस्</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>पुराना स्थापनाकर्ताहरू मेटाउन प्रस्ताव गर्नुहोस्</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>दिनहरू:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>दिनहरू</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>कार्यक्रमले आफैंले कुनै पनि कुरा कहिल्यै मेटाउने छैन: "{0}" र "{1}" बटनहरू भएको सूचना देखा पर्नेछ।</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>कार्यक्रमले यस सूचीबाट फाइलहरू र फोल्डरहरूलाई कहिल्यै छुँदैन</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>उदाहरण: {0} एक कार्य फोल्डर हो जुन क्रमबद्ध हुनु हुँदैन; मास्क {1}।</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>क्रमबद्ध योजना हेर्न "{0}" मा क्लिक गर्नुहोस्।</value></data>
+  <data name="SortNow" xml:space="preserve"><value>अवस्थित फाइलहरू आवेदन गरेपछि तुरुन्तै क्रमबद्ध गर्नुहोस्</value></data>
+  <data name="File" xml:space="preserve"><value>फाइल</value></data>
+  <data name="Category" xml:space="preserve"><value>श्रेणी</value></data>
+  <data name="Destination" xml:space="preserve"><value>गन्तव्य</value></data>
+  <data name="Note" xml:space="preserve"><value>नोट</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} फाइल(हरू) सारिनेछ, {1} छोडियो।</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} पुरानो स्थापनाकर्ता(हरू) {1} दिन भन्दा पुरानो मेटाउनको लागि प्रस्ताव गरिनेछ।</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>पुराना स्थापनाकर्ताहरू मेटाउने कार्य असक्षम गरिएको छ।</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>पूर्वावलोकन निर्माण गर्न सकिएन: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>स्रोत: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>योजना: सार्नुहोस् {0} फाइल(हरू), छोड्नुहोस् {1}, पुराना स्थापनाकर्ताहरू: {2}।</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>पूर्वावलोकन त्रुटि: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>कार्यहरू</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>सेटअप विजार्ड पुन: सुरु गर्नुहोस्</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>पछिल्लो क्रमबद्धता पूर्ववत गर्नुहोस्</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>क्रमबद्ध रिसेट गर्नुहोस्</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>लग खोल्नुहोस्</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>सूचना विन्डोमा तपाईंको पुष्टिकरण पछि मात्र फाइलहरू मेटाइन्छ।</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>विन्डोज स्टार्टअपमा चलाउनुहोस्</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>डाउनलोड फोल्डर हेर्नुहोस्</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>एउटा फाइललाई पूर्ण रूपमा विचार गर्नुहोस् जब यसको साइज अपरिवर्तित रहन्छ</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>सेकेन्ड</value></data>
+  <data name="Time" xml:space="preserve"><value>समय</value></data>
+  <data name="From" xml:space="preserve"><value>बाट</value></data>
+  <data name="To" xml:space="preserve"><value>को</value></data>
+  <data name="Status" xml:space="preserve"><value>स्थिति</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>इतिहास सार्नुहोस्</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>सारियो</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>अन्डू गरियो</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>मेटाइयो</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>लग खाली गर्नुहोस्</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>हामी पुराना स्थापनाकर्ताहरू मेटाउन सुझाव दिन्छौं</value></data>
+  <data name="OldHint" xml:space="preserve"><value>तपाईंले मेटाउन सक्नेहरूलाई चयन गर्नुहोस्। तपाईको पुष्टि बिना केहि पनि मेटिने छैन।</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>चयन गरिएको मेटाउनुहोस्</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>सबै राख्नुहोस्</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} दिन</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>सेटिङ्हरू खोल्नुहोस्</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>लग खोल्नुहोस्</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>रोक्नुहोस्</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>पुन: सुरु गर्नुहोस्</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>पछिल्लो क्रमबद्धता अनडू गर्नुहोस्</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>क्रमबद्ध रिसेट गर्नुहोस्</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>बाहिर निस्कनुहोस्</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>क्रमबद्ध सक्रिय छ।</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>रोकियो</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>नयाँ फाइलहरू अहिलेको लागि क्रमबद्ध गरिएको छैन।</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>क्रमबद्ध पुन: सुरु भयो</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>कार्यक्रम फेरि डाउनलोड हेर्दै छ।</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>पुराना स्थापनाकर्ताहरू</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>{1} दिन भन्दा पुरानो {0} स्थापनाकर्ता(हरू) मेटाउन प्रस्ताव गर्नुहोस्।</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>स्थापनाकर्ताहरू मेटाइयो</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>मेटाइएका फाइलहरू: {0}।</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>पछिल्लो क्रमबद्धता अनडू गर्नुहोस्</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>क्रमबद्ध रिसेट गर्नुहोस्</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>फोल्डरहरू क्रमबद्ध गरेर सबै फाइलहरू डाउनलोडहरूमा फर्काएर खाली फोल्डरहरू हटाउने हो?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>सेटिङ र लग परिवर्तन हुनेछैन। कुनै पनि फाइलहरू मेटिने छैनन्।</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>फाइलहरू फर्काइयो: {0}। खाली फोल्डरहरू हटाइयो: {1}।</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>फर्काउन असफल: {0}।</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>फोल्डरहरू छोडियो: {0}।</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - त्रुटि</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>अनडू गर्न केहि छैन - सार्ने लग खाली छ।</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>अन्डू: {1} फाइल(हरू) मध्ये {0} तिनीहरूको मूल स्थानहरूमा फर्कियो।</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>अस्थायी डाउनलोड फाइल - छोडियो</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>नियम द्वारा बहिष्कृत</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>स्थापनाकर्ताहरू छुटेका छन्</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>कुनै मिल्दो वर्ग छैन</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>पुरानो स्थापनाकर्ता - मेटाउने प्रस्ताव गरिनेछ</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>स्थापनाकर्ताहरू</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>कागजातहरू</value></data>
+  <data name="CatImages" xml:space="preserve"><value>छविहरू</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>अभिलेखहरू</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>भिडियो</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>अडियो</value></data>
+  <data name="CatOther" xml:space="preserve"><value>अन्य</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>अरू सबै</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>फोल्डर: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>मास्क: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>फोल्डर चयन गर्नुहोस्</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>फोल्डरहरू र कोटीहरू</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>स्थापनाकर्ता र बहिष्करणहरू</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>व्यवहार र सुरक्षा</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>प्रतिलिपि प्रमाणीकरण असफल भयो: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>फोल्डरहरू पुन: नामकरण गरियो: {0}। फाइलहरू सारियो: {1}। असफल: {2}।</value></data>
+</root>

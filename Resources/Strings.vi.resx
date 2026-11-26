@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Lưu</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Hủy bỏ</value></data>
+  <data name="Close" xml:space="preserve"><value>Đóng</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Làm mới</value></data>
+  <data name="Back" xml:space="preserve"><value>Quay lại</value></data>
+  <data name="Next" xml:space="preserve"><value>Tiếp theo</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Áp dụng và chạy</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Hiển thị bản xem trước</value></data>
+  <data name="Browse" xml:space="preserve"><value>Duyệt qua</value></data>
+  <data name="Delete" xml:space="preserve"><value>Xóa</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Thêm danh mục</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Thêm thư mục</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Thêm mặt nạ tập tin</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Thêm mặt nạ ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Ngôn ngữ</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Tự động (ngôn ngữ hệ thống)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Bạn có thể thay đổi ngôn ngữ sau trong Cài đặt.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - Trình hướng dẫn thiết lập</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - Cài đặt</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - Nhật ký hoạt động</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Trình cài đặt cũ</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - trình sắp xếp lượt tải xuống</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Bước 1 trên 6 - Ngôn ngữ</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Bước 2 trên 6 - Đích đến</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Bước 3 trên 6 - Danh mục</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Bước 4/6 - Trình cài đặt</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Bước 5/6 - Loại trừ</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Bước 6/6 - Xem xét và áp dụng</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Chọn ngôn ngữ giao diện</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Chương trình có thể tự động phát hiện ngôn ngữ hệ thống của bạn.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Chọn nơi các tập tin được sắp xếp sẽ được đặt</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Tải xuống bên trong (được khuyến nghị)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Tải xuống bên trong</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Bên cạnh Tải xuống ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Thư mục tùy chỉnh</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Thư mục nguồn:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Cấu trúc thư mục sẽ như thế này</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(không có danh mục nào được chọn - các tệp sẽ giữ nguyên vị trí của chúng)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Chọn các danh mục bạn cần. Bạn có thể đổi tên chúng - tên sẽ trở thành tên thư mục.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Liệt kê các phần mở rộng được phân tách bằng dấu phẩy. Danh mục "{0}" nắm bắt mọi thứ khác.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Đã bật</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Tên thư mục</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Phần mở rộng (được phân tách bằng dấu phẩy)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Trình cài đặt là nguyên nhân phổ biến nhất gây ra sự lộn xộn trong Tải xuống</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Di chuyển tới thư mục "{0}"</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Di chuyển trình cài đặt vào một thư mục riêng</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Không chạm vào trình cài đặt</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Không chạm vào trình cài đặt</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Đề nghị xóa trình cài đặt cũ</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Ngày:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>ngày</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Chương trình sẽ không bao giờ tự xóa bất cứ thứ gì: một thông báo có nút "{0}" và "{1}" sẽ xuất hiện.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Chương trình không bao giờ chạm vào các tập tin và thư mục từ danh sách này</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Ví dụ: {0} là thư mục công việc không nên sắp xếp; mặt nạ {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Nhấp vào "{0}" để xem kế hoạch sắp xếp.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Sắp xếp các tập tin hiện có ngay sau khi áp dụng</value></data>
+  <data name="File" xml:space="preserve"><value>tập tin</value></data>
+  <data name="Category" xml:space="preserve"><value>Danh mục</value></data>
+  <data name="Destination" xml:space="preserve"><value>Điểm đến</value></data>
+  <data name="Note" xml:space="preserve"><value>Lưu ý</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} tệp sẽ được di chuyển, {1} bị bỏ qua.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} (các) trình cài đặt cũ hơn {1} ngày sẽ được đề nghị xóa.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Việc xóa các trình cài đặt cũ bị vô hiệu hóa.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Không thể tạo bản xem trước: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Nguồn: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Kế hoạch: di chuyển {0} tệp, bỏ qua {1}, trình cài đặt cũ: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Lỗi xem trước: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>hành động</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Khởi động lại trình hướng dẫn thiết lập</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Hoàn tác việc sắp xếp cuối cùng</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Đặt lại sắp xếp</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Mở nhật ký</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Các tập tin chỉ bị xóa sau khi bạn xác nhận trong cửa sổ thông báo.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Chạy khi khởi động Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Xem thư mục Tải xuống</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Một tập tin được coi là hoàn chỉnh khi kích thước của nó không thay đổi trong</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>giây.</value></data>
+  <data name="Time" xml:space="preserve"><value>thời gian</value></data>
+  <data name="From" xml:space="preserve"><value>Từ</value></data>
+  <data name="To" xml:space="preserve"><value>Đến</value></data>
+  <data name="Status" xml:space="preserve"><value>Trạng thái</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Di chuyển lịch sử</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Đã di chuyển</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Hoàn tác</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Đã xóa</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Xóa nhật ký</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Chúng tôi khuyên bạn nên xóa trình cài đặt cũ</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Chọn những cái bạn có thể xóa. Sẽ không có gì bị xóa nếu không có sự xác nhận của bạn.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Xóa đã chọn</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Giữ tất cả</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} ngày</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Mở cài đặt</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Mở nhật ký</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Tạm dừng</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Tiếp tục</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Hoàn tác việc sắp xếp cuối cùng</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Đặt lại sắp xếp</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Thoát</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Sắp xếp đang hoạt động.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Đã tạm dừng</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Các tập tin mới hiện chưa được sắp xếp.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Đã tiếp tục sắp xếp</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Chương trình đang xem lại Downloads.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Trình cài đặt cũ</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Đề nghị xóa {0} trình cài đặt cũ hơn {1} ngày.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Đã xóa trình cài đặt</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Tệp đã xóa: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Hoàn tác việc sắp xếp cuối cùng</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Đặt lại sắp xếp</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Đưa tất cả các tệp từ việc sắp xếp các thư mục trở lại Tải xuống và xóa các thư mục trống?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Cài đặt và nhật ký sẽ không thay đổi. Không có tập tin sẽ bị xóa.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Tệp được trả về: {0}. Đã xóa các thư mục trống: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Không trả lại được: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Thư mục bị bỏ qua: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - lỗi</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Không có gì để hoàn tác - nhật ký di chuyển trống.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Hoàn tác: {0} trong số {1} tệp được trả về vị trí ban đầu.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Tệp tải xuống tạm thời - bị bỏ qua</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Bị loại trừ bởi một quy tắc</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Trình cài đặt không bị ảnh hưởng</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Không có danh mục phù hợp</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Trình cài đặt cũ - việc xóa sẽ được cung cấp</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Trình cài đặt</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Tài liệu</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Hình ảnh</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Lưu trữ</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Âm thanh</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Khác</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>mọi thứ khác</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Thư mục: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Mặt nạ: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Chọn một thư mục</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Thư mục và danh mục</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Trình cài đặt và loại trừ</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Hành vi và sự an toàn</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Xác minh bản sao không thành công: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Thư mục được đổi tên: {0}. Tệp đã được di chuyển: {1}. Không thành công: {2}.</value></data>
+</root>

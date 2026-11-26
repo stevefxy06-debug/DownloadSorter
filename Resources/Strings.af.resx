@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Stoor</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Kanselleer</value></data>
+  <data name="Close" xml:space="preserve"><value>Maak toe</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Verfris</value></data>
+  <data name="Back" xml:space="preserve"><value>Terug</value></data>
+  <data name="Next" xml:space="preserve"><value>Volgende</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Dien toe en hardloop</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Wys voorskou</value></data>
+  <data name="Browse" xml:space="preserve"><value>Blaai deur</value></data>
+  <data name="Delete" xml:space="preserve"><value>Vee uit</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Voeg kategorie by</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Voeg gids by</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Voeg lêermasker by</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Voeg masker by ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Tale</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Outo (stelseltaal)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Jy kan die taal later in Instellings verander.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - Opstellingsassistent</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - Instellings</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - Operasielogboek</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Ou installeerders</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - laai sorteerder af</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Stap 1 van 6 - Taal</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Stap 2 van 6 - Bestemming</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Stap 3 van 6 - Kategorieë</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Stap 4 van 6 - Installeerders</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Stap 5 van 6 - Uitsluitings</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Stap 6 van 6 - Hersien en pas toe</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Kies die koppelvlaktaal</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Die program kan jou stelseltaal outomaties opspoor.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Kies waar gesorteerde lêers geplaas sal word</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Binne-aflaaie (aanbeveel)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Binne-aflaaie</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Langs aflaaie ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Gepasmaakte vouer</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Brongids:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Die vouerstruktuur sal so lyk</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(geen kategorieë gekies nie - lêers sal bly waar hulle is)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Kies die kategorieë wat jy nodig het. Jy kan hulle hernoem - die naam word die gidsnaam.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Lys uitbreidings geskei deur kommas. Die "{0}"-kategorie vang alles anders.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Geaktiveer</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Vouer naam</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Uitbreidings (kommageskei)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Installeerders is die mees algemene oorsaak van rommel in aflaaie</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Skuif na die "{0}"-vouer</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Skuif installeerders na 'n aparte vouer</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Moenie aan installeerders raak nie</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Moenie aan installeerders raak nie</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Bied aan om ou installeerders uit te vee</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Dae:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>dae</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Die program sal nooit iets vanself uitvee nie: 'n kennisgewing met "{0}" en "{1}" knoppies sal verskyn.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Die program raak nooit lêers en dopgehou van hierdie lys nie</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Voorbeeld: {0} is 'n werkvouer wat nie gesorteer moet word nie; masker {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Klik "{0}" om die sorteerplan te sien.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Sorteer bestaande lêers onmiddellik na toepassing</value></data>
+  <data name="File" xml:space="preserve"><value>Lêer</value></data>
+  <data name="Category" xml:space="preserve"><value>Kategorie</value></data>
+  <data name="Destination" xml:space="preserve"><value>Bestemming</value></data>
+  <data name="Note" xml:space="preserve"><value>Let wel</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} lêer(s) sou geskuif word, {1} oorgeslaan.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} ou installeerder(s) ouer as {1} dae sal vir uitvee aangebied word.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Die uitvee van ou installeerders is gedeaktiveer.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Kon nie voorskou bou nie: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Bron: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Beplan: skuif {0} lêer(s), slaan {1} oor, ou installeerders: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Voorskoufout: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Aksies</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Herbegin opstellingsassistent</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Ontdoen laaste sortering</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Stel sortering terug</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Maak logboek oop</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Lêers word eers uitgevee nadat u dit in die kennisgewingvenster bevestig het.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Begin met Windows opstart</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Kyk na die Downloads-lêergids</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Oorweeg 'n lêer voltooi wanneer sy grootte onveranderd bly vir</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>sek.</value></data>
+  <data name="Time" xml:space="preserve"><value>Tyd</value></data>
+  <data name="From" xml:space="preserve"><value>Van</value></data>
+  <data name="To" xml:space="preserve"><value>Om</value></data>
+  <data name="Status" xml:space="preserve"><value>Status</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Skuif geskiedenis</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Geskuif</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Ongedaan gemaak</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Geskrap</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Vee logboek uit</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Ons stel voor dat u ou installeerders uitvee</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Kies die wat jy kan uitvee. Niks sal uitgevee word sonder jou bevestiging nie.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Vee geselekteerde uit</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Hou alles</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} dae</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Maak instellings oop</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Maak logboek oop</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pouse</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Hervat</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Ontdoen laaste sortering</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Stel sortering terug</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Verlaat</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Sortering is aktief.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Onderbreek</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Nuwe lêers word nie vir nou gesorteer nie.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Sortering is hervat</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Die program kyk weer na Downloads.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Ou installeerders</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Bied aan om {0} installeerder(s) ouer as {1} dae uit te vee.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Installeerders is uitgevee</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Geskrap lêers: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Ontdoen laaste sortering</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Stel sortering terug</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Stuur alle lêers van sorteervouers terug na Downloads en verwyder leë vouers?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Instellings en die log sal nie verander nie. Geen lêers sal uitgevee word nie.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Lêers teruggestuur: {0}. Leë vouers verwyder: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Kon nie terugstuur nie: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Vouers oorgeslaan: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - fout</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Niks om ongedaan te maak nie - die skuiflog is leeg.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Ontdoen: {0} van {1} lêer(s) is teruggekeer na hul oorspronklike liggings.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Tydelike aflaailêer – oorgeslaan</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Uitgesluit deur 'n reël</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Installeerders word onaangeraak gelaat</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Geen ooreenstemmende kategorie nie</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Ou installeerder - verwydering sal aangebied word</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Installeerders</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Dokumente</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Beelde</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Argiewe</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Oudio</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Ander</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>alles anders</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Vouer: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Masker: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Kies 'n gids</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Dopgehou en kategorieë</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Installeerders en uitsluitings</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Gedrag en veiligheid</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Kopieerverifikasie het misluk: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Vouers hernoem: {0}. Lêers geskuif: {1}. Misluk: {2}.</value></data>
+</root>

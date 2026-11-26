@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Desa</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel·la</value></data>
+  <data name="Close" xml:space="preserve"><value>Tancar</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Actualitza</value></data>
+  <data name="Back" xml:space="preserve"><value>Enrere</value></data>
+  <data name="Next" xml:space="preserve"><value>A continuació</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Aplicar i executar</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Mostra la vista prèvia</value></data>
+  <data name="Browse" xml:space="preserve"><value>Navega</value></data>
+  <data name="Delete" xml:space="preserve"><value>Suprimeix</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Afegeix una categoria</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Afegeix una carpeta</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Afegeix una màscara de fitxer</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Afegeix màscara ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Idiomes</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Automàtic (idioma del sistema)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Podeu canviar l'idioma més endavant a Configuració.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - Assistent de configuració</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - Configuració</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - Registre d'operacions</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Instal·ladors antics</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - classificador de baixades</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Pas 1 de 6 - Idioma</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Pas 2 de 6 - Destinació</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Pas 3 de 6 - Categories</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Pas 4 de 6 - Instal·ladors</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Pas 5 de 6 - Exclusions</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Pas 6 de 6: revisa i aplica</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Trieu l'idioma de la interfície</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>El programa pot detectar automàticament l'idioma del vostre sistema.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Trieu on es col·locaran els fitxers ordenats</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Descàrregues interiors (recomanat)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Descàrregues interiors</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Al costat de Baixades ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Carpeta personalitzada</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Carpeta d'origen:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>L'estructura de carpetes serà així</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(no s'ha seleccionat cap categoria: els fitxers romandran on es troben)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Seleccioneu les categories que necessiteu. Podeu canviar-los el nom: el nom es converteix en el nom de la carpeta.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Llista les extensions separades per comes. La categoria "{0}" recull tota la resta.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Habilitat</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Nom de la carpeta</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Extensions (separades per comes)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Els instal·ladors són la causa més comuna de desordre a les baixades</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Mou a la carpeta "{0}".</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Mou els instal·ladors a una carpeta independent</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>No toqueu els instal·ladors</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>No toqueu els instal·ladors</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Oferiu suprimir instal·ladors antics</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Dies:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>dies</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>El programa mai no suprimirà res per si mateix: apareixerà una notificació amb els botons "{0}" i "{1}".</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>El programa mai toca fitxers i carpetes d'aquesta llista</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Exemple: {0} és una carpeta de treball que no s'ha d'ordenar; màscara {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Feu clic a "{0}" per veure el pla d'ordenació.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Ordena els fitxers existents immediatament després d'aplicar-los</value></data>
+  <data name="File" xml:space="preserve"><value>Fitxer</value></data>
+  <data name="Category" xml:space="preserve"><value>Categoria</value></data>
+  <data name="Destination" xml:space="preserve"><value>Destinació</value></data>
+  <data name="Note" xml:space="preserve"><value>Nota</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>Es mourien {0} fitxers, {1} es saltarien.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>S'oferiran per suprimir {0} instal·ladors antics de més de {1} dies.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>La supressió d'instal·ladors antics està desactivada.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>No s'ha pogut crear la previsualització: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Font: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Pla: moure {0} fitxers, saltar {1}, instal·ladors antics: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Error de previsualització: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Accions</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Reinicieu l'assistent de configuració</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Desfer l'última ordenació</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Restableix l'ordenació</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Obriu el registre</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Els fitxers s'eliminen només després de la vostra confirmació a la finestra de notificació.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Executeu a l'inici de Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Mireu la carpeta de descàrregues</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Considereu un fitxer complet quan la seva mida es mantingui sense canvis durant</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>sec.</value></data>
+  <data name="Time" xml:space="preserve"><value>Temps</value></data>
+  <data name="From" xml:space="preserve"><value>Des de</value></data>
+  <data name="To" xml:space="preserve"><value>A</value></data>
+  <data name="Status" xml:space="preserve"><value>Estat</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Mou la història</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Mogut</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Desfet</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>S'ha suprimit</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Esborra el registre</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Us suggerim que suprimiu els instal·ladors antics</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Seleccioneu els que podeu eliminar. No se suprimirà res sense la teva confirmació.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Suprimeix el seleccionat</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Guarda-ho tot</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} dies</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Obre la configuració</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Obriu el registre</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pausa</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Currículum</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Desfer l'última ordenació</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Restableix l'ordenació</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Sortida</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>L'ordenació està activa.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>En pausa</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Els fitxers nous no estan ordenats de moment.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>S'ha reprès l'ordenació</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>El programa torna a veure Descàrregues.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Instal·ladors antics</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Oferiu suprimir {0} instal·ladors de més de {1} dies.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>S'han suprimit els instal·ladors</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Fitxers suprimits: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Desfer l'última ordenació</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Restableix l'ordenació</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Voleu tornar tots els fitxers de les carpetes d'ordenació a Baixades i suprimiu les carpetes buides?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>La configuració i el registre no canviaran. No se suprimirà cap fitxer.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Fitxers retornats: {0}. S'han eliminat carpetes buides: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>No s'ha pogut tornar: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Carpetes omeses: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - error</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>No hi ha res a desfer: el registre de moviments està buit.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Desfet: {0} de {1} fitxers retornats a les seves ubicacions originals.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Fitxer de descàrrega temporal: s'ha omès</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Exclòs per una norma</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Els instal·ladors es queden intactes</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>No hi ha cap categoria coincident</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Instal·lador antic: s'oferirà la supressió</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Instal·ladors</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Documents</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Imatges</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Arxius</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Vídeo</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Àudio</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Altres</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>tota la resta</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Carpeta: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Màscara: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Seleccioneu una carpeta</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Carpetes i categories</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Instal·ladors i exclusions</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Comportament i seguretat</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>La verificació de còpia ha fallat: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Carpetes canviades de nom: {0}. Fitxers moguts: {1}. Error: {2}.</value></data>
+</root>

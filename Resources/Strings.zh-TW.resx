@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>儲存</value></data>
+  <data name="Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="Close" xml:space="preserve"><value>關閉</value></data>
+  <data name="Refresh" xml:space="preserve"><value>重新整理</value></data>
+  <data name="Back" xml:space="preserve"><value>返回</value></data>
+  <data name="Next" xml:space="preserve"><value>下一步</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>應用並運行</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>顯示預覽</value></data>
+  <data name="Browse" xml:space="preserve"><value>瀏覽</value></data>
+  <data name="Delete" xml:space="preserve"><value>刪除</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>新增類別</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>新增資料夾</value></data>
+  <data name="AddMask" xml:space="preserve"><value>新增檔案遮罩</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>添加遮罩 ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>語言</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>自動（系統語言）</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>您可以稍後在“設定”中更改語言。</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - 設定嚮導</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - 設定</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - 操作日誌</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>老安裝程式</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - 下載排序器</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>第 1 步（共 6 步）- 語言</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>第 2 步（共 6 步）- 目的地</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>第 3 步（共 6 步）- 類別</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>第 4 步（共 6 步）- 安裝程序</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>第 5 步（共 6 步）- 排除</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>第 6 步（共 6 步）- 查看並應用</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>選擇介面語言</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>該程式可以自動檢測您的系統語言。</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>選擇排序後的檔案的放置位置</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>內部下載（建議）</value></data>
+  <data name="DestInside" xml:space="preserve"><value>內部下載</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>下載 ({0}) 旁邊</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>自訂資料夾</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>來源資料夾：</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>資料夾結構將如下所示</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>（未選擇類別 - 文件將保留在原處）</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>選擇您需要的類別。您可以重命名它們 - 該名稱將成為資料夾名稱。</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>列出以逗號分隔的副檔名。 「{0}」類別包含其他所有內容。</value></data>
+  <data name="Enabled" xml:space="preserve"><value>啟用</value></data>
+  <data name="FolderName" xml:space="preserve"><value>資料夾名稱</value></data>
+  <data name="Extensions" xml:space="preserve"><value>副檔名（逗號分隔）</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>安裝程式是導致下載混亂的最常見原因</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>移至“{0}”資料夾</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>將安裝程式移至單獨的資料夾</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>請勿觸摸安裝人員</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>請勿觸摸安裝人員</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>提議刪除舊安裝程序</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>天數：</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>天</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>程式永遠不會自行刪除任何內容：將出現帶有“{0}”和“{1}”按鈕的通知。</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>該程式永遠不會觸及此列表中的文件和資料夾</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>範例：{0} 是不應排序的工作資料夾；遮罩{1}。</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>點選「{0}」即可查看排序計畫。</value></data>
+  <data name="SortNow" xml:space="preserve"><value>應用後立即對現有文件進行排序</value></data>
+  <data name="File" xml:space="preserve"><value>文件</value></data>
+  <data name="Category" xml:space="preserve"><value>類別</value></data>
+  <data name="Destination" xml:space="preserve"><value>目的地</value></data>
+  <data name="Note" xml:space="preserve"><value>注意事項</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>將移動 {0} 個文件，跳過 {1} 個文件。</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>將提供刪除 {0} 個超過 {1} 天的舊安裝程式。</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>停用刪除舊安裝程式。</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>無法建置預覽：{0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>來源：{0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>計畫：移動 {0} 個文件，跳過 {1}，舊安裝程式：{2}。</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>預覽錯誤：{0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>行動</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>重新啟動設定精靈</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>撤銷上次排序</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>重置排序</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>打開日誌</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>只有當您在通知視窗中確認後，檔案才會被刪除。</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>在 Windows 啟動時執行</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>觀看下載資料夾</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>當檔案大小不變時，認為檔案完整</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>秒。</value></data>
+  <data name="Time" xml:space="preserve"><value>時間</value></data>
+  <data name="From" xml:space="preserve"><value>來自</value></data>
+  <data name="To" xml:space="preserve"><value>至</value></data>
+  <data name="Status" xml:space="preserve"><value>狀態</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>移動歷史記錄</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>搬家了</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>未完成</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>已刪除</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>清除日誌</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>我們建議刪除舊的安裝程序</value></data>
+  <data name="OldHint" xml:space="preserve"><value>選擇您可以刪除的。未經您的確認，任何內容都不會被刪除。</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>刪除所選內容</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>全部保留</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} 天</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>開啟設定</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>打開日誌</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>暫停</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>履歷</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>撤銷上次排序</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>重置排序</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>退出</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>排序已啟動。</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>已暫停</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>新文件暫時未排序。</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>分類恢復</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>節目再次觀看下載。</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>老安裝程式</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>提議刪除超過 {1} 天的 {0} 個安裝程式。</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>安裝程式已刪除</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>已刪除的檔案：{0}。</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>撤銷上次排序</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>重置排序</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>將所有文件從排序資料夾返回到“下載”並刪除空資料夾？</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>設定和日誌不會改變。不會刪除任何檔案。</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>傳回的檔案：{0}。已刪除的空白資料夾：{1}。</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>返回失敗：{0}。</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>跳過的資料夾：{0}。</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - 錯誤</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>無需撤消 - 移動日誌為空。</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>已撤銷：{0} 個檔案（共 {1} 個）已傳回其原始位置。</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>暫時下載檔案 - 已跳過</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>被規則排除</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>安裝人員保持不變</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>沒有符合的類別</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>舊安裝程式 - 將提供刪除</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>安裝人員</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>文件</value></data>
+  <data name="CatImages" xml:space="preserve"><value>圖片</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>檔案</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>影片</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>音訊</value></data>
+  <data name="CatOther" xml:space="preserve"><value>其他</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>其他一切</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>資料夾：{0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>遮罩：{0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>選擇一個資料夾</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>資料夾和類別</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>安裝程序和排除</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>行為和安全</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>複製驗證失敗：{0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>資料夾已重新命名：{0}。移動的檔案：{1}。失敗：{2}。</value></data>
+</root>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>ບັນທຶກ</value></data>
+  <data name="Cancel" xml:space="preserve"><value>ຍົກເລີກ</value></data>
+  <data name="Close" xml:space="preserve"><value>ປິດ</value></data>
+  <data name="Refresh" xml:space="preserve"><value>ໂຫຼດຂໍ້ມູນຄືນໃໝ່</value></data>
+  <data name="Back" xml:space="preserve"><value>ກັບຄືນໄປບ່ອນ</value></data>
+  <data name="Next" xml:space="preserve"><value>ຕໍ່ໄປ</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>ສະຫມັກແລະດໍາເນີນການ</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>ສະແດງຕົວຢ່າງ</value></data>
+  <data name="Browse" xml:space="preserve"><value>ຄົ້ນຫາ</value></data>
+  <data name="Delete" xml:space="preserve"><value>ລຶບ</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>ເພີ່ມປະເພດ</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>ເພີ່ມໂຟນເດີ</value></data>
+  <data name="AddMask" xml:space="preserve"><value>ເພີ່ມຫນ້າກາກໄຟລ໌</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>ເພີ່ມໜ້າກາກ ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>ພາສາ</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>ອັດຕະໂນມັດ (ພາສາລະບົບ)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>ທ່ານສາມາດປ່ຽນພາສາໄດ້ພາຍຫຼັງໃນການຕັ້ງຄ່າ.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - ຕົວຊ່ວຍສ້າງ</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - ການຕັ້ງຄ່າ</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - ບັນທຶກການເຮັດວຽກ</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>ຜູ້ຕິດຕັ້ງເກົ່າ</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - ຕົວຈັດຮຽງການດາວໂຫຼດ</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>ຂັ້ນຕອນທີ 1 ຈາກທັງໝົດ 6 - ພາສາ</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>ຂັ້ນຕອນທີ 2 ຈາກທັງໝົດ 6 - ປາຍທາງ</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>ຂັ້ນຕອນທີ 3 ຈາກທັງໝົດ 6 - ປະເພດ</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>ຂັ້ນຕອນທີ 4 ຂອງ 6 - ການຕິດຕັ້ງ</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>ຂັ້ນຕອນທີ 5 ຈາກທັງໝົດ 6 - ການຍົກເວັ້ນ</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>ຂັ້ນຕອນທີ 6 ຈາກທັງໝົດ 6 - ທົບທວນຄືນແລະນໍາໃຊ້</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>ເລືອກພາສາໃນການໂຕ້ຕອບ</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>ໂປຣແກມສາມາດກວດຫາພາສາລະບົບຂອງທ່ານໄດ້ໂດຍອັດຕະໂນມັດ.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>ເລືອກບ່ອນທີ່ໄຟລ໌ຈັດຮຽງຈະຖືກວາງໄວ້</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>ດາວໂຫຼດພາຍໃນ (ແນະນຳ)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>ການດາວໂຫຼດພາຍໃນ</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>ຖັດຈາກດາວໂຫຼດ ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>ໂຟນເດີກຳນົດເອງ</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>ໂຟນເດີທີ່ມາ:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>ໂຄງສ້າງໂຟນເດີຈະເປັນແບບນີ້</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(ບໍ່​ມີ​ການ​ຄັດ​ເລືອກ​ປະ​ເພດ - ໄຟລ​໌​ຈະ​ຢູ່​ບ່ອນ​ທີ່​ພວກ​ເຂົາ​ເຈົ້າ​ຢູ່​)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>ເລືອກ​ປະ​ເພດ​ທີ່​ທ່ານ​ຕ້ອງ​ການ​. ທ່ານສາມາດປ່ຽນຊື່ໃຫ້ເຂົາເຈົ້າ - ຊື່ກາຍເປັນຊື່ໂຟນເດີ.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>ລາຍຊື່ສ່ວນຂະຫຍາຍທີ່ແຍກດ້ວຍເຄື່ອງໝາຍຈຸດ. ໝວດໝູ່ "{0}" ຈັບໄດ້ທຸກຢ່າງອື່ນ.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>ເປີດໃຊ້ແລ້ວ</value></data>
+  <data name="FolderName" xml:space="preserve"><value>ຊື່ໂຟນເດີ</value></data>
+  <data name="Extensions" xml:space="preserve"><value>ສ່ວນຂະຫຍາຍ (ຂັ້ນດ້ວຍເຄື່ອງໝາຍຈຸດ)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>ຜູ້ຕິດຕັ້ງແມ່ນສາເຫດທົ່ວໄປທີ່ສຸດຂອງຄວາມວຸ່ນວາຍໃນການດາວໂຫຼດ</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>ຍ້າຍໄປໂຟນເດີ "{0}".</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>ຍ້າຍຕົວຕິດຕັ້ງໄປຫາໂຟນເດີແຍກຕ່າງຫາກ</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>ຢ່າແຕະຕ້ອງຕົວຕິດຕັ້ງ</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>ຢ່າແຕະຕ້ອງຕົວຕິດຕັ້ງ</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>ສະເໜີໃຫ້ລຶບຕົວຕິດຕັ້ງເກົ່າ</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>ມື້:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>ມື້</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>ໂປຣແກມຈະບໍ່ລຶບຫຍັງອອກເອງ: ການແຈ້ງເຕືອນທີ່ມີປຸ່ມ "{0}" ແລະ "{1}" ຈະປາກົດຂຶ້ນ.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>ໂປຣແກຣມບໍ່ເຄີຍແຕະໄຟລ໌ ແລະໂຟນເດີຈາກລາຍຊື່ນີ້</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>ຕົວຢ່າງ: {0} ແມ່ນໂຟນເດີວຽກທີ່ບໍ່ຄວນຈັດຮຽງ; ໜ້າກາກ {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>ຄລິກ "{0}" ເພື່ອເບິ່ງແຜນການຈັດຮຽງ.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>ຈັດຮຽງໄຟລ໌ທີ່ມີຢູ່ທັນທີຫຼັງຈາກສະຫມັກ</value></data>
+  <data name="File" xml:space="preserve"><value>ໄຟລ໌</value></data>
+  <data name="Category" xml:space="preserve"><value>ປະເພດ</value></data>
+  <data name="Destination" xml:space="preserve"><value>ປາຍທາງ</value></data>
+  <data name="Note" xml:space="preserve"><value>ໝາຍເຫດ</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} ໄຟລ໌ຈະຖືກຍ້າຍ, {1} ຂ້າມໄປ.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} ຕົວຕິດຕັ້ງເກົ່າແກ່ກວ່າ {1} ມື້ຈະຖືກສະເໜີໃຫ້ລຶບ.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>ການລຶບຕົວຕິດຕັ້ງເກົ່າຖືກປິດໃຊ້ງານ.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>ບໍ່ສາມາດສ້າງຕົວຢ່າງໄດ້: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>ທີ່ມາ: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>ແຜນ: ຍ້າຍ {0} ໄຟລ໌, ຂ້າມ {1}, ການຕິດຕັ້ງເກົ່າ: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>ຄວາມຜິດພາດການສະແດງຕົວຢ່າງ: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>ການກະທໍາ</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>ຣີສະຕາດຕົວຊ່ວຍສ້າງການຕັ້ງຄ່າ</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>ຍົກເລີກການຈັດຮຽງຄັ້ງສຸດທ້າຍ</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>ຣີເຊັດການຈັດຮຽງ</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>ເປີດບັນທຶກ</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>ໄຟລ໌ຖືກລຶບພຽງແຕ່ຫຼັງຈາກການຢືນຢັນຂອງທ່ານໃນປ່ອງຢ້ຽມການແຈ້ງເຕືອນ.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>ດໍາເນີນການໃນຕອນເລີ່ມຕົ້ນ Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>ເບິ່ງໂຟນເດີດາວໂຫລດ</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>ພິຈາລະນາໄຟລ໌ທີ່ສົມບູນເມື່ອຂະຫນາດຂອງມັນບໍ່ປ່ຽນແປງ</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>ວິ</value></data>
+  <data name="Time" xml:space="preserve"><value>ເວລາ</value></data>
+  <data name="From" xml:space="preserve"><value>ຈາກ</value></data>
+  <data name="To" xml:space="preserve"><value>ເຖິງ</value></data>
+  <data name="Status" xml:space="preserve"><value>ສະຖານະ</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>ຍ້າຍປະຫວັດສາດ</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>ຍ້າຍ</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>ຍົກເລີກ</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>ລຶບແລ້ວ</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>ລຶບບັນທຶກ</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>ພວກເຮົາແນະນໍາໃຫ້ລຶບການຕິດຕັ້ງເກົ່າ</value></data>
+  <data name="OldHint" xml:space="preserve"><value>ເລືອກອັນທີ່ທ່ານສາມາດລຶບໄດ້. ບໍ່ມີຫຍັງຈະຖືກລຶບອອກໂດຍບໍ່ມີການຢືນຢັນຂອງທ່ານ.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>ລຶບທີ່ເລືອກ</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>ຮັກສາທັງຫມົດ</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} ມື້</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>ເປີດການຕັ້ງຄ່າ</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>ເປີດບັນທຶກ</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>ຢຸດຊົ່ວຄາວ</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>ປະຫວັດຫຍໍ້</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>ຍົກເລີກການຈັດຮຽງຄັ້ງສຸດທ້າຍ</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>ຣີເຊັດການຈັດຮຽງ</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>ອອກໄປ</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>ການຈັດຮຽງແມ່ນເປີດໃຊ້ຢູ່.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>ຢຸດຊົ່ວຄາວ</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>ໄຟລ໌ໃຫມ່ບໍ່ໄດ້ຖືກຈັດຮຽງສໍາລັບໃນປັດຈຸບັນ.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>ສືບຕໍ່ການຈັດຮຽງແລ້ວ</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>ໂປຣແກຣມກຳລັງເບິ່ງການດາວໂຫຼດອີກຄັ້ງ.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>ຜູ້ຕິດຕັ້ງເກົ່າ</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>ສະເໜີໃຫ້ລຶບ {0} ຕົວຕິດຕັ້ງທີ່ເກົ່າກວ່າ {1} ມື້.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>ລຶບຕົວຕິດຕັ້ງແລ້ວ</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>ໄຟລ໌ທີ່ຖືກລຶບ: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>ຍົກເລີກການຈັດຮຽງຄັ້ງສຸດທ້າຍ</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>ຣີເຊັດການຈັດຮຽງ</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>ສົ່ງຄືນໄຟລ໌ທັງໝົດຈາກການຈັດຮຽງໂຟນເດີກັບຄືນໄປຫາການດາວໂຫຼດ ແລະລຶບໂຟນເດີທີ່ຫວ່າງເປົ່າອອກບໍ?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>ການຕັ້ງຄ່າ ແລະບັນທຶກຈະບໍ່ປ່ຽນແປງ. ບໍ່ມີໄຟລ໌ໃດຈະຖືກລຶບ.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>ໄຟລ໌ກັບຄືນມາ: {0}. ລຶບໂຟນເດີຫວ່າງເປົ່າອອກ: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>ກັບຄືນບໍ່ສຳເລັດ: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>ຂ້າມໂຟນເດີ: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - ຜິດພາດ</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>ບໍ່ມີຫຍັງທີ່ຈະຍົກເລີກ - ບັນທຶກການເຄື່ອນໄຫວຫວ່າງເປົ່າ.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>ຍົກເລີກແລ້ວ: {0} ຂອງທັງໝົດ {1} ໄຟລ໌ກັບໄປບ່ອນເດີມຂອງພວກມັນ.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>ໄຟລ໌ດາວໂຫຼດຊົ່ວຄາວ - ຂ້າມໄປ</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>ຍົກເວັ້ນໂດຍກົດລະບຽບ</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>ຜູ້ຕິດຕັ້ງຖືກປະໄວ້ໂດຍບໍ່ໄດ້ສໍາຜັດ</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>ບໍ່ມີປະເພດທີ່ກົງກັນ</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>ການຕິດຕັ້ງເກົ່າ - ການລຶບຈະຖືກສະເຫນີ</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>ຜູ້ຕິດຕັ້ງ</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>ເອກະສານ</value></data>
+  <data name="CatImages" xml:space="preserve"><value>ຮູບພາບ</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>ຮວບຮວມ</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>ວິດີໂອ</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>ສຽງ</value></data>
+  <data name="CatOther" xml:space="preserve"><value>ອື່ນໆ</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>ທຸກຢ່າງອື່ນ</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>ໂຟນເດີ: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>ໜ້າກາກ: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>ເລືອກໂຟນເດີ</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>ໂຟນເດີແລະປະເພດ</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>ການຕິດຕັ້ງແລະການຍົກເວັ້ນ</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>ພຶດຕິກໍາແລະຄວາມປອດໄພ</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>ການຢັ້ງຢືນສຳເນົາລົ້ມເຫລວ: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>ໂຟນເດີປ່ຽນຊື່: {0}. ຍ້າຍໄຟລ໌: {1}. ລົ້ມເຫລວ: {2}.</value></data>
+</root>

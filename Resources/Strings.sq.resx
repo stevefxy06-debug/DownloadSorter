@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Ruaj</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Anulo</value></data>
+  <data name="Close" xml:space="preserve"><value>Mbylle</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Rifresko</value></data>
+  <data name="Back" xml:space="preserve"><value>Mbrapa</value></data>
+  <data name="Next" xml:space="preserve"><value>Tjetra</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Aplikoni dhe vraponi</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Shfaq pamjen paraprake</value></data>
+  <data name="Browse" xml:space="preserve"><value>Shfletoni</value></data>
+  <data name="Delete" xml:space="preserve"><value>Fshije</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Shto kategori</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Shto dosje</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Shto maskë skedari</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Shto maskë ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Gjuhët</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Auto (gjuha e sistemit)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Mund ta ndryshoni gjuhën më vonë te "Cilësimet".</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - Magjistari i konfigurimit</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - Cilësimet</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - Regjistri i funksionimit</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Instalues të vjetër</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - renditësi i shkarkimeve</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Hapi 1 nga 6 - Gjuha</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Hapi 2 nga 6 - Destinacioni</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Hapi 3 nga 6 - Kategoritë</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Hapi 4 nga 6 - Instaluesit</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Hapi 5 nga 6 - Përjashtimet</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Hapi 6 nga 6 - Rishikoni dhe aplikoni</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Zgjidhni gjuhën e ndërfaqes</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Programi mund të zbulojë automatikisht gjuhën e sistemit tuaj.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Zgjidhni se ku do të vendosen skedarët e renditur</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Shkarkime të brendshme (rekomandohet)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Shkarkimet e brendshme</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Pranë shkarkimeve ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Dosje e personalizuar</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Dosja e burimit:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Struktura e dosjes do të duket kështu</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(nuk ka kategori të zgjedhura - skedarët do të qëndrojnë aty ku janë)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Zgjidhni kategoritë që ju nevojiten. Mund t'i riemërtoni - emri bëhet emri i dosjes.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Zgjerimet e listave të ndara me presje. Kategoria "{0}" kap gjithçka tjetër.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Aktivizuar</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Emri i dosjes</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Shtesat (të ndara me presje)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Instaluesit janë shkaku më i zakonshëm i rrëmujës në Shkarkime</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Kalo te dosja "{0}".</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Zhvendosni instaluesit në një dosje të veçantë</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Mos prekni instaluesit</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Mos prekni instaluesit</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Oferta për të fshirë instaluesit e vjetër</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Ditët:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>ditë</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Programi nuk do të fshijë kurrë asgjë vetë: do të shfaqet një njoftim me butonat "{0}" dhe "{1}".</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Programi nuk prek kurrë skedarët dhe dosjet nga kjo listë</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Shembull: {0} është një dosje pune që nuk duhet të renditet; maskë {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Kliko "{0}" për të parë planin e renditjes.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Rendit skedarët ekzistues menjëherë pas aplikimit</value></data>
+  <data name="File" xml:space="preserve"><value>Skedari</value></data>
+  <data name="Category" xml:space="preserve"><value>Kategoria</value></data>
+  <data name="Destination" xml:space="preserve"><value>Destinacioni</value></data>
+  <data name="Note" xml:space="preserve"><value>Shënim</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} skedarë do të zhvendoseshin, {1} do të anashkaloheshin.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} instalues(ët) e vjetër më të vjetër se {1} ditë do të ofrohen për fshirje.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Fshirja e instaluesve të vjetër është çaktivizuar.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Nuk mund të ndërtohej pamja paraprake: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Burimi: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Plani: zhvendosni {0} skedarë, kapërceni {1}, instaluesit e vjetër: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Gabim paraprak: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Veprimet</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Rinisni magjistarin e konfigurimit</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Zhbër klasifikimin e fundit</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Rivendos klasifikimin</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Hap regjistrin</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Skedarët fshihen vetëm pas konfirmimit tuaj në dritaren e njoftimit.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Ekzekutoni në fillimin e Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Shikoni dosjen Shkarkime</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Konsideroni një skedar të përfunduar kur madhësia e tij mbetet e pandryshuar</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>sek.</value></data>
+  <data name="Time" xml:space="preserve"><value>Koha</value></data>
+  <data name="From" xml:space="preserve"><value>Nga</value></data>
+  <data name="To" xml:space="preserve"><value>te</value></data>
+  <data name="Status" xml:space="preserve"><value>Statusi</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Lëvizja e historisë</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Lëvizur</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>E zhbërë</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Fshirë</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Pastro regjistrin</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Ne sugjerojmë të fshini instaluesit e vjetër</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Zgjidhni ato që mund të fshini. Asgjë nuk do të fshihet pa konfirmimin tuaj.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Fshij të zgjedhurin</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Mbaj të gjitha</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} ditë</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Hap cilësimet</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Hap regjistrin</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Ndalo</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Rezyme</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Zhbër klasifikimin e fundit</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Rivendos klasifikimin</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Dilni</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Renditja është aktive.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Në pauzë</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Skedarët e rinj nuk janë renditur për momentin.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Renditja rifilloi</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Programi po shikon përsëri Shkarkimet.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Instalues të vjetër</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Oferta për të fshirë {0} instalues(a) më të vjetër se {1} ditë.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Instaluesit u fshinë</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Skedarët e fshirë: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Zhbër klasifikimin e fundit</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Rivendos klasifikimin</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Të kthehen të gjithë skedarët nga klasifikimi i dosjeve te Shkarkimet dhe të hiqen dosjet boshe?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Cilësimet dhe regjistri nuk do të ndryshojnë. Asnjë skedar nuk do të fshihet.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Skedarët e kthyer: {0}. Dosjet boshe u hoqën: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Kthimi dështoi: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Dosjet e anashkaluara: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - gabim</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Nuk ka asgjë për të zhbërë - regjistri i lëvizjeve është bosh.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>U zhbë: {0} nga {1} skedarë u kthyen në vendndodhjet e tyre origjinale.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Skedari i shkarkimit të përkohshëm - u anashkalua</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Përjashtohet me një rregull</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Instaluesit kanë mbetur të paprekur</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Asnjë kategori që përputhet</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Instaluesi i vjetër - do të ofrohet fshirja</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Instaluesit</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Dokumentet</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Imazhet</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Arkivat</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Audio</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Të tjera</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>çdo gjë tjetër</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Dosja: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Maska: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Zgjidhni një dosje</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Dosjet dhe kategoritë</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Instaluesit dhe përjashtimet</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Sjellja dhe siguria</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Verifikimi i kopjimit dështoi: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Dosjet u riemëruan: {0}. Skedarët e zhvendosur: {1}. Dështoi: {2}.</value></data>
+</root>

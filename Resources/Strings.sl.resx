@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Shrani</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Prekliči</value></data>
+  <data name="Close" xml:space="preserve"><value>Zapri</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Osveži</value></data>
+  <data name="Back" xml:space="preserve"><value>Nazaj</value></data>
+  <data name="Next" xml:space="preserve"><value>Naprej</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Prijavite se in tecite</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Prikaži predogled</value></data>
+  <data name="Browse" xml:space="preserve"><value>Prebrskaj</value></data>
+  <data name="Delete" xml:space="preserve"><value>Izbriši</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Dodaj kategorijo</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Dodaj mapo</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Dodajte masko datoteke</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Dodaj masko ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Jeziki</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Samodejno (sistemski jezik)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Jezik lahko pozneje spremenite v nastavitvah.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} – čarovnik za nastavitev</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} – Nastavitve</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} – Dnevnik operacij</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Stari monterji</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - razvrščevalec prenosov</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Korak 1 od 6 – Jezik</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Korak 2 od 6 – Cilj</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>3. korak od 6 – Kategorije</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Korak 4 od 6 – Monterji</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Korak 5 od 6 – Izključitve</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Korak 6 od 6 – Preglejte in uporabite</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Izberite jezik vmesnika</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Program lahko samodejno zazna jezik vašega sistema.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Izberite, kam bodo nameščene razvrščene datoteke</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Notranji prenosi (priporočeno)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Notranji prenosi</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Poleg Prenosi ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Mapa po meri</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Izvorna mapa:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Struktura mape bo videti takole</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(ni izbranih kategorij - datoteke bodo ostale tam, kjer so)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Izberite kategorije, ki jih potrebujete. Lahko jih preimenujete - ime postane ime mape.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Razširitve seznama ločene z vejicami. Kategorija »{0}« zajema vse ostalo.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Omogočeno</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Ime mape</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Razširitve (ločene z vejicami)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Namestitveni programi so najpogostejši vzrok nereda pri prenosih</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Premakni se v mapo »{0}«.</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Premaknite namestitvene programe v ločeno mapo</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Ne dotikajte se inštalaterjev</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Ne dotikajte se inštalaterjev</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Ponudba za brisanje starih namestitvenih programov</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Dnevi:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>dni</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Program nikoli ne bo ničesar izbrisal sam: pojavilo se bo obvestilo z gumboma »{0}« in »{1}«.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Program se nikoli ne dotakne datotek in map s tega seznama</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Primer: {0} je delovna mapa, ki je ne bi smeli razvrščati; maska ​​{1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Za ogled načrta razvrščanja kliknite »{0}«.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Razvrstite obstoječe datoteke takoj po uporabi</value></data>
+  <data name="File" xml:space="preserve"><value>Datoteka</value></data>
+  <data name="Category" xml:space="preserve"><value>Kategorija</value></data>
+  <data name="Destination" xml:space="preserve"><value>Destinacija</value></data>
+  <data name="Note" xml:space="preserve"><value>Opomba</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} datotek bi bilo premaknjenih, {1} preskočenih.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} stari namestitveni programi, starejši od {1} dni, bodo ponujeni za brisanje.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Brisanje starih namestitvenih programov je onemogočeno.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Ni bilo mogoče zgraditi predogleda: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Vir: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Načrt: premakni {0} datotek, preskoči {1}, stari namestitveni programi: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Napaka predogleda: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Dejanja</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Znova zaženite čarovnika za namestitev</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Razveljavi zadnje razvrščanje</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Ponastavi razvrščanje</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Odpri dnevnik</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Datoteke se izbrišejo šele po vaši potrditvi v oknu z obvestili.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Zaženi ob zagonu sistema Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Oglejte si mapo Prenosi</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Datoteka velja za dokončano, če njena velikost ostane nespremenjena</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>sek.</value></data>
+  <data name="Time" xml:space="preserve"><value>Čas</value></data>
+  <data name="From" xml:space="preserve"><value>Od</value></data>
+  <data name="To" xml:space="preserve"><value>Za</value></data>
+  <data name="Status" xml:space="preserve"><value>Stanje</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Premakni zgodovino</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Premaknjen</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Razveljavljeno</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Izbrisano</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Počisti dnevnik</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Predlagamo, da izbrišete stare namestitvene programe</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Izberite tiste, ki jih lahko izbrišete. Nič ne bo izbrisano brez vaše potrditve.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Izbriši izbrano</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Obdrži vse</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} dni</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Odprite nastavitve</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Odpri dnevnik</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Premor</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Nadaljevanje</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Razveljavi zadnje razvrščanje</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Ponastavi razvrščanje</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Izhod</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Razvrščanje je aktivno.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Zaustavljeno</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Nove datoteke za zdaj niso razvrščene.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Razvrščanje se nadaljuje</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Program spet gleda Prenose.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Stari monterji</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Ponudi brisanje {0} namestitvenih programov, starejših od {1} dni.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Namestitveni programi izbrisani</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Izbrisane datoteke: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Razveljavi zadnje razvrščanje</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Ponastavi razvrščanje</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Vrniti vse datoteke iz map za razvrščanje nazaj v Prenose in odstraniti prazne mape?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Nastavitve in dnevnik se ne bodo spremenili. Nobena datoteka ne bo izbrisana.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Vrnjene datoteke: {0}. Odstranjene prazne mape: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Vrnitev ni uspela: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Preskočene mape: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - napaka</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Nič ni za razveljaviti - dnevnik premika je prazen.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Razveljavljeno: {0} od {1} datotek je vrnjenih na prvotne lokacije.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Začasna datoteka za prenos - preskočeno</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Izključeno s pravilom</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Monterji ostanejo nedotaknjeni</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Ni ustrezne kategorije</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Stari namestitveni program - ponujen bo izbris</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Monterji</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Dokumenti</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Slike</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Arhivi</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Avdio</value></data>
+  <data name="CatOther" xml:space="preserve"><value>drugo</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>vse ostalo</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Mapa: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Maska: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Izberite mapo</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Mape in kategorije</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Monterji in izključitve</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Vedenje in varnost</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Preverjanje kopije ni uspelo: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Preimenovane mape: {0}. Premaknjene datoteke: {1}. Neuspešno: {2}.</value></data>
+</root>

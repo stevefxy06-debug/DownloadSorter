@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Išsaugoti</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Atšaukti</value></data>
+  <data name="Close" xml:space="preserve"><value>Uždaryti</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Atnaujinti</value></data>
+  <data name="Back" xml:space="preserve"><value>Atgal</value></data>
+  <data name="Next" xml:space="preserve"><value>Kitas</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Taikyti ir paleisti</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Rodyti peržiūrą</value></data>
+  <data name="Browse" xml:space="preserve"><value>Naršyti</value></data>
+  <data name="Delete" xml:space="preserve"><value>Ištrinti</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Pridėti kategoriją</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Pridėti aplanką</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Pridėti failo kaukę</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Pridėti kaukę ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Kalbos</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Automatinis (sistemos kalba)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Kalbą vėliau galėsite pakeisti nustatymuose.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} – sąrankos vedlys</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} – Nustatymai</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} – operacijų žurnalas</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Seni montuotojai</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} – atsisiuntimų rūšiavimo priemonė</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>1 veiksmas iš 6 – kalba</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>2 veiksmas iš 6 – paskirties vieta</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>3 veiksmas iš 6 – kategorijos</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>4 veiksmas iš 6 – montuotojai</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>5 veiksmas iš 6 – išskyrimai</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>6 veiksmas iš 6 – peržiūrėkite ir pritaikykite</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Pasirinkite sąsajos kalbą</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Programa gali automatiškai aptikti jūsų sistemos kalbą.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Pasirinkite, kur bus dedami surūšiuoti failai</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>„Inside Downloads“ (rekomenduojama)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Atsisiuntimai viduje</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Šalia atsisiuntimų ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Pasirinktinis aplankas</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Šaltinio aplankas:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Aplanko struktūra atrodys taip</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(pasirinkta jokių kategorijų – failai liks ten, kur yra)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Pasirinkite jums reikalingas kategorijas. Galite juos pervardyti – pavadinimas tampa aplanko pavadinimu.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Sąrašo plėtiniai atskirti kableliais. Kategorija „{0}“ pagauna visa kita.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Įjungta</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Aplanko pavadinimas</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Plėtiniai (atskirti kableliais)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Diegėjai yra dažniausia atsisiuntimų netvarkos priežastis</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Perkelti į aplanką „{0}“.</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Perkelkite diegimo programas į atskirą aplanką</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Nelieskite montuotojų</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Nelieskite montuotojų</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Siūlyti ištrinti senas diegimo programas</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Dienos:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>dienų</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Programa pati niekada nieko neištrins: pasirodys pranešimas su mygtukais „{0}“ ir „{1}“.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Programa niekada neliečia failų ir aplankų iš šio sąrašo</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Pavyzdys: {0} yra darbo aplankas, kurio nereikia rūšiuoti; kaukė {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Spustelėkite „{0}“, kad pamatytumėte rūšiavimo planą.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Surūšiuokite esamus failus iškart po paraiškos</value></data>
+  <data name="File" xml:space="preserve"><value>Failas</value></data>
+  <data name="Category" xml:space="preserve"><value>Kategorija</value></data>
+  <data name="Destination" xml:space="preserve"><value>Paskirties vieta</value></data>
+  <data name="Note" xml:space="preserve"><value>Pastaba</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} failas (-ai) būtų perkeltas (-ai), {1} praleistas.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>Bus pasiūlyta ištrinti {0} seną (-as) diegimo programą (-as), senesnę nei {1} d.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Senų diegimo programų trynimas išjungtas.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Nepavyko sukurti peržiūros: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Šaltinis: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Planas: perkelti {0} failą (-us), praleisti {1}, senos diegimo programos: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Peržiūros klaida: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Veiksmai</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Iš naujo paleiskite sąrankos vedlį</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Anuliuoti paskutinį rūšiavimą</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Iš naujo nustatyti rūšiavimą</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Atidaryti žurnalą</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Failai ištrinami tik patvirtinus pranešimų lange.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Paleiskite Windows paleidžiant</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Stebėkite aplanką Atsisiuntimai</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Laikykite, kad failas baigtas, kai jo dydis nesikeičia</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>sek.</value></data>
+  <data name="Time" xml:space="preserve"><value>Laikas</value></data>
+  <data name="From" xml:space="preserve"><value>Iš</value></data>
+  <data name="To" xml:space="preserve"><value>Į</value></data>
+  <data name="Status" xml:space="preserve"><value>Būsena</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Perkelti istoriją</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Perkeltas</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Anuliuota</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Ištrinta</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Išvalyti žurnalą</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Siūlome ištrinti senas diegimo programas</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Pasirinkite tuos, kuriuos galite ištrinti. Niekas nebus ištrintas be jūsų patvirtinimo.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Ištrinti pasirinktus</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Laikykite viską</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} dienų</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Atidarykite nustatymus</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Atidaryti žurnalą</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pauzė</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Tęsti</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Anuliuoti paskutinį rūšiavimą</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Iš naujo nustatyti rūšiavimą</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Išeiti</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Rūšiavimas aktyvus.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Pristabdyta</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Nauji failai kol kas nerūšiuojami.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Rūšiavimas atnaujintas</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Programa vėl žiūri atsisiuntimus.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Seni montuotojai</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Siūlyti ištrinti {0} diegimo programą (-as), senesnę nei {1} d.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Diegėjai ištrinti</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Ištrinti failai: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Anuliuoti paskutinį rūšiavimą</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Iš naujo nustatyti rūšiavimą</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Grąžinti visus failus iš rūšiavimo aplankų atgal į atsisiuntimus ir pašalinti tuščius aplankus?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Nustatymai ir žurnalas nepasikeis. Jokie failai nebus ištrinti.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Failai grąžinti: {0}. Pašalinti tušti aplankai: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Nepavyko grąžinti: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Praleisti aplankai: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} – klaida</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Nieko anuliuoti – perkėlimo žurnalas tuščias.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Anuliuota: {0} failas iš {1} grąžintas į pradines vietas.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Laikinas atsisiuntimo failas – praleistas</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Išskirta pagal taisyklę</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Montuotojai lieka nepaliesti</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Nėra atitinkančios kategorijos</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Sena diegimo programa – bus pasiūlyta ištrinti</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Montuotojai</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Dokumentai</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Vaizdai</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Archyvai</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Vaizdo įrašas</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Garsas</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Kita</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>visa kita</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Aplankas: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Kaukė: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Pasirinkite aplanką</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Aplankai ir kategorijos</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Montuotojai ir išimtys</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Elgesys ir saugumas</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Nepavyko nukopijuoti patvirtinimo: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Aplankai pervardyti: {0}. Failai perkelti: {1}. Nepavyko: {2}.</value></data>
+</root>

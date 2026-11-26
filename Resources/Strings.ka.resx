@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>შენახვა</value></data>
+  <data name="Cancel" xml:space="preserve"><value>გაუქმება</value></data>
+  <data name="Close" xml:space="preserve"><value>დახურვა</value></data>
+  <data name="Refresh" xml:space="preserve"><value>განაახლეთ</value></data>
+  <data name="Back" xml:space="preserve"><value>უკან</value></data>
+  <data name="Next" xml:space="preserve"><value>შემდეგი</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>მიმართე და გაიქეცი</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>გადახედვის ჩვენება</value></data>
+  <data name="Browse" xml:space="preserve"><value>დათვალიერება</value></data>
+  <data name="Delete" xml:space="preserve"><value>წაშლა</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>კატეგორიის დამატება</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>საქაღალდის დამატება</value></data>
+  <data name="AddMask" xml:space="preserve"><value>დაამატეთ ფაილის ნიღაბი</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>ნიღბის დამატება ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>ენები</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>ავტომატური (სისტემის ენა)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>ენის შეცვლა მოგვიანებით შეგიძლიათ პარამეტრებიდან.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - დაყენების ოსტატი</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - პარამეტრები</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - ოპერაციების ჟურნალი</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>ძველი ინსტალატორები</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - ჩამოტვირთვების დამხარისხებელი</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>ნაბიჯი 1 / 6 - ენა</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>ნაბიჯი 2 / 6 - დანიშნულება</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>ნაბიჯი 3 6-დან - კატეგორიები</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>ნაბიჯი 4 / 6 - ინსტალატორები</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>ნაბიჯი 5 / 6 - გამორიცხვები</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>ნაბიჯი 6 / 6 - გადახედეთ და მიმართეთ</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>აირჩიეთ ინტერფეისის ენა</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>პროგრამას შეუძლია ავტომატურად ამოიცნოს თქვენი სისტემის ენა.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>აირჩიეთ სად განთავსდება დახარისხებული ფაილები</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>შიდა ჩამოტვირთვები (რეკომენდებულია)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>შიგნით ჩამოტვირთვები</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>ჩამოტვირთვების გვერდით ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>მორგებული საქაღალდე</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>წყაროს საქაღალდე:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>საქაღალდის სტრუქტურა ასე გამოიყურება</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(არ არის არჩეული კატეგორიები - ფაილები დარჩება იქ, სადაც არიან)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>აირჩიეთ თქვენთვის საჭირო კატეგორიები. თქვენ შეგიძლიათ გადარქმევა მათ - სახელი ხდება საქაღალდის სახელი.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>სიის გაფართოებები გამოყოფილია მძიმეებით. "{0}" კატეგორია იჭერს ყველაფერს.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>ჩართულია</value></data>
+  <data name="FolderName" xml:space="preserve"><value>საქაღალდის სახელი</value></data>
+  <data name="Extensions" xml:space="preserve"><value>გაფართოებები (მძიმით გამოყოფილი)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>ინსტალატორები ჩამოტვირთვების არეულობის ყველაზე გავრცელებული მიზეზია</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>გადადით "{0}" საქაღალდეში</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>გადაიტანეთ ინსტალატორები ცალკე საქაღალდეში</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>არ შეეხოთ ინსტალატორებს</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>არ შეეხოთ ინსტალატორებს</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>ძველი ინსტალატორების წაშლის შეთავაზება</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>დღეები:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>დღეები</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>პროგრამა თავისთავად არასოდეს წაშლის არაფერს: გამოჩნდება შეტყობინება „{0}“ და „{1}“ ღილაკებით.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>პროგრამა არასოდეს ეხება ფაილებსა და საქაღალდეებს ამ სიიდან</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>მაგალითი: {0} არის სამუშაო საქაღალდე, რომელიც არ უნდა იყოს დახარისხებული; ნიღაბი {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>დააწკაპუნეთ „{0}“-ზე დახარისხების გეგმის სანახავად.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>დაალაგეთ არსებული ფაილები განაცხადისთანავე</value></data>
+  <data name="File" xml:space="preserve"><value>ფაილი</value></data>
+  <data name="Category" xml:space="preserve"><value>კატეგორია</value></data>
+  <data name="Destination" xml:space="preserve"><value>დანიშნულება</value></data>
+  <data name="Note" xml:space="preserve"><value>შენიშვნა</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} ფაილ(ები) გადატანილი იქნება, {1} გამოტოვებულია.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} {1} დღეზე ძველი ინსტალერი(ები) იქნება შემოთავაზებული წასაშლელად.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>ძველი ინსტალატორების წაშლა გამორთულია.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>გადახედვის შექმნა ვერ მოხერხდა: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>წყარო: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>გეგმა: გადაიტანეთ {0} ფაილ(ები), გამოტოვეთ {1}, ძველი ინსტალატორები: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>გადახედვის შეცდომა: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>მოქმედებები</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>გადატვირთეთ დაყენების ოსტატი</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>ბოლო დახარისხების გაუქმება</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>დახარისხების გადატვირთვა</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>გახსენით ჟურნალი</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>ფაილები წაიშლება მხოლოდ შეტყობინებების ფანჯარაში თქვენი დადასტურების შემდეგ.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>გაუშვით Windows-ის გაშვებისას</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>უყურეთ ჩამოტვირთვების საქაღალდეს</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>ჩათვალეთ ფაილი დასრულებულად, როდესაც მისი ზომა უცვლელი რჩება</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>წმ.</value></data>
+  <data name="Time" xml:space="preserve"><value>დრო</value></data>
+  <data name="From" xml:space="preserve"><value>დან</value></data>
+  <data name="To" xml:space="preserve"><value>რომ</value></data>
+  <data name="Status" xml:space="preserve"><value>სტატუსი</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>ისტორიის გადატანა</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>გადავიდა</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>გაუქმებულია</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>წაშლილია</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>ჟურნალის გასუფთავება</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>ჩვენ გირჩევთ წაშალოთ ძველი ინსტალატორები</value></data>
+  <data name="OldHint" xml:space="preserve"><value>აირჩიეთ ის, რისი წაშლაც შეგიძლიათ. თქვენი დადასტურების გარეშე არაფერი წაიშლება.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>არჩეული წაშლა</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>შეინახეთ ყველა</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} დღე</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>გახსენით პარამეტრები</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>გახსენით ჟურნალი</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>პაუზა</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>რეზიუმე</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>ბოლო დახარისხების გაუქმება</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>დახარისხების გადატვირთვა</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>გასვლა</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>დალაგება აქტიურია.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>შეჩერდა</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>ახალი ფაილები ჯერ არ არის დალაგებული.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>დახარისხება განახლდა</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>პროგრამა კვლავ უყურებს ჩამოტვირთვებს.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>ძველი ინსტალატორები</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>შესთავაზეთ წაშალოთ {0} ინსტალერი(ები), რომლებიც ძველია {1} დღეზე.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>ინსტალატორები წაიშალა</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>წაშლილი ფაილები: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>ბოლო დახარისხების გაუქმება</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>დახარისხების გადატვირთვა</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>დააბრუნოთ ყველა ფაილი დახარისხებული საქაღალდეებიდან ჩამოტვირთვებში და წაშალოთ ცარიელი საქაღალდეები?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>პარამეტრები და ჟურნალი არ შეიცვლება. არცერთი ფაილი არ წაიშლება.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>დაბრუნებული ფაილები: {0}. ამოიშალა ცარიელი საქაღალდეები: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>დაბრუნება ვერ მოხერხდა: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>გამოტოვებული საქაღალდეები: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - შეცდომა</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>გასაუქმებელი არაფერია - გადაადგილების ჟურნალი ცარიელია.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>გაუქმებულია: {0} / {1} ფაილ(ებიდან) დაბრუნდა თავდაპირველ მდებარეობებზე.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>დროებითი ჩამოტვირთვა ფაილი - გამოტოვებულია</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>წესით გამორიცხულია</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>ინსტალატორები ხელუხლებელი რჩება</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>შესაბამისი კატეგორია არ არის</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>ძველი ინსტალერი - შესთავაზებენ წაშლას</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>ინსტალატორები</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>დოკუმენტები</value></data>
+  <data name="CatImages" xml:space="preserve"><value>სურათები</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>არქივები</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>ვიდეო</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>აუდიო</value></data>
+  <data name="CatOther" xml:space="preserve"><value>სხვა</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>ყველაფერი დანარჩენი</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>საქაღალდე: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>ნიღაბი: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>აირჩიეთ საქაღალდე</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>საქაღალდეები და კატეგორიები</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>ინსტალატორები და გამონაკლისები</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>ქცევა და უსაფრთხოება</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>ვერ დააკოპირეთ დადასტურება: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>საქაღალდეები შეიცვალა: {0}. ფაილები გადატანილია: {1}. ვერ მოხერხდა: {2}.</value></data>
+</root>

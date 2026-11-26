@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Αποθήκευση</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Ακύρωση</value></data>
+  <data name="Close" xml:space="preserve"><value>Κλείσιμο</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Ανανέωση</value></data>
+  <data name="Back" xml:space="preserve"><value>Πίσω</value></data>
+  <data name="Next" xml:space="preserve"><value>Επόμενο</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Εφαρμόστε και τρέξτε</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Εμφάνιση προεπισκόπησης</value></data>
+  <data name="Browse" xml:space="preserve"><value>Περιήγηση</value></data>
+  <data name="Delete" xml:space="preserve"><value>Διαγραφή</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Προσθήκη κατηγορίας</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Προσθήκη φακέλου</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Προσθήκη μάσκας αρχείου</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Προσθήκη μάσκας ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Γλώσσες</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Αυτόματο (γλώσσα συστήματος)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Μπορείτε να αλλάξετε τη γλώσσα αργότερα στις Ρυθμίσεις.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - Οδηγός εγκατάστασης</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - Ρυθμίσεις</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - Αρχείο καταγραφής λειτουργίας</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Παλιοί εγκαταστάτες</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - ταξινόμηση λήψεων</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Βήμα 1 από 6 - Γλώσσα</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Βήμα 2 από 6 - Προορισμός</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Βήμα 3 από 6 - Κατηγορίες</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Βήμα 4 από 6 - Εγκαταστάτες</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Βήμα 5 από 6 - Εξαιρέσεις</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Βήμα 6 από 6 - Ελέγξτε και εφαρμόστε</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Επιλέξτε τη γλώσσα διεπαφής</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Το πρόγραμμα μπορεί να εντοπίσει αυτόματα τη γλώσσα του συστήματός σας.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Επιλέξτε πού θα τοποθετηθούν τα ταξινομημένα αρχεία</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Εσωτερικές λήψεις (συνιστάται)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Inside Downloads</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Δίπλα στις Λήψεις ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Προσαρμοσμένος φάκελος</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Φάκελος πηγής:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Η δομή του φακέλου θα μοιάζει με αυτό</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(δεν έχουν επιλεγεί κατηγορίες - τα αρχεία θα παραμείνουν εκεί που βρίσκονται)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Επιλέξτε τις κατηγορίες που χρειάζεστε. Μπορείτε να τα μετονομάσετε - το όνομα γίνεται το όνομα του φακέλου.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Επεκτάσεις λίστας διαχωρισμένες με κόμμα. Η κατηγορία "{0}" πιάνει όλα τα άλλα.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Ενεργοποιημένο</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Όνομα φακέλου</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Επεκτάσεις (χωρισμένες με κόμματα)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Τα προγράμματα εγκατάστασης είναι η πιο κοινή αιτία ακαταστασίας στις Λήψεις</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Μεταβείτε στο φάκελο "{0}".</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Μετακινήστε τα προγράμματα εγκατάστασης σε ξεχωριστό φάκελο</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Μην αγγίζετε τους εγκαταστάτες</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Μην αγγίζετε τους εγκαταστάτες</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Προσφορά για διαγραφή παλαιών εγκαταστατών</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Ημέρες:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>ημέρες</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Το πρόγραμμα δεν θα διαγράψει ποτέ τίποτα από μόνο του: θα εμφανιστεί μια ειδοποίηση με τα κουμπιά "{0}" και "{1}".</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Το πρόγραμμα δεν αγγίζει ποτέ αρχεία και φακέλους από αυτήν τη λίστα</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Παράδειγμα: Το {0} είναι ένας φάκελος εργασίας που δεν πρέπει να ταξινομηθεί. μάσκα {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Κάντε κλικ στο "{0}" για να δείτε το σχέδιο ταξινόμησης.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Ταξινομήστε τα υπάρχοντα αρχεία αμέσως μετά την εφαρμογή</value></data>
+  <data name="File" xml:space="preserve"><value>Αρχείο</value></data>
+  <data name="Category" xml:space="preserve"><value>Κατηγορία</value></data>
+  <data name="Destination" xml:space="preserve"><value>Προορισμός</value></data>
+  <data name="Note" xml:space="preserve"><value>Σημείωση</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} αρχεία θα μετακινηθούν, {1} θα παραβλεφθούν.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} παλιό πρόγραμμα εγκατάστασης παλαιότερο των {1} ημερών θα προσφερθούν για διαγραφή.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Η διαγραφή παλαιών προγραμμάτων εγκατάστασης είναι απενεργοποιημένη.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Δεν ήταν δυνατή η δημιουργία προεπισκόπησης: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Πηγή: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Σχέδιο: μετακίνηση {0} αρχείων, παράλειψη {1}, παλιά προγράμματα εγκατάστασης: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Σφάλμα προεπισκόπησης: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Δράσεις</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Επανεκκινήστε τον οδηγό εγκατάστασης</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Αναίρεση τελευταίας ταξινόμησης</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Επαναφορά ταξινόμησης</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Ανοίξτε το αρχείο καταγραφής</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Τα αρχεία διαγράφονται μόνο μετά την επιβεβαίωσή σας στο παράθυρο ειδοποιήσεων.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Εκτέλεση κατά την εκκίνηση των Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Παρακολουθήστε το φάκελο "Λήψεις".</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Θεωρήστε ένα αρχείο ολοκληρωμένο όταν το μέγεθός του παραμένει αμετάβλητο</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>δευτ.</value></data>
+  <data name="Time" xml:space="preserve"><value>Χρόνος</value></data>
+  <data name="From" xml:space="preserve"><value>Από</value></data>
+  <data name="To" xml:space="preserve"><value>προς</value></data>
+  <data name="Status" xml:space="preserve"><value>Κατάσταση</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Μετακίνηση ιστορικού</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Μετακινήθηκε</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Αναίρεση</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Διαγράφηκε</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Εκκαθάριση αρχείου καταγραφής</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Προτείνουμε να διαγράψετε παλιούς εγκαταστάτες</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Επιλέξτε αυτά που μπορείτε να διαγράψετε. Τίποτα δεν θα διαγραφεί χωρίς την επιβεβαίωσή σας.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Διαγραφή επιλεγμένων</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Κρατήστε όλα</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} ημέρες</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Ανοίξτε τις ρυθμίσεις</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Ανοίξτε το αρχείο καταγραφής</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Παύση</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Βιογραφικό</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Αναίρεση τελευταίας ταξινόμησης</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Επαναφορά ταξινόμησης</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Έξοδος</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Η ταξινόμηση είναι ενεργή.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Σε παύση</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Τα νέα αρχεία δεν έχουν ταξινομηθεί προς το παρόν.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Η ταξινόμηση συνεχίστηκε</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Το πρόγραμμα παρακολουθεί ξανά Λήψεις.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Παλιοί εγκαταστάτες</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Προσφορά για διαγραφή {0} προγράμματος εγκατάστασης παλαιότερο των {1} ημερών.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Διαγράφηκαν προγράμματα εγκατάστασης</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Διαγραμμένα αρχεία: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Αναίρεση τελευταίας ταξινόμησης</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Επαναφορά ταξινόμησης</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Επιστροφή όλων των αρχείων από τους φακέλους ταξινόμησης πίσω στις Λήψεις και κατάργηση κενών φακέλων;</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Οι ρυθμίσεις και το αρχείο καταγραφής δεν θα αλλάξουν. Κανένα αρχείο δεν θα διαγραφεί.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Επιστράφηκαν αρχεία: {0}. Καταργήθηκαν οι κενοί φάκελοι: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Αποτυχία επιστροφής: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Φάκελοι που παραβλέφθηκαν: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - σφάλμα</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Δεν υπάρχει τίποτα για αναίρεση - το αρχείο καταγραφής μετακινήσεων είναι κενό.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Αναίρεση: {0} από {1} αρχεία επέστρεψαν στις αρχικές τους τοποθεσίες.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Προσωρινό αρχείο λήψης - παραβλέφθηκε</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Εξαιρείται με κανόνα</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Οι εγκαταστάτες παραμένουν ανέγγιχτοι</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Καμία κατηγορία που να ταιριάζει</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Παλιό πρόγραμμα εγκατάστασης - θα προσφερθεί διαγραφή</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Εγκαταστάτες</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Έγγραφα</value></data>
+  <data name="CatImages" xml:space="preserve"><value>εικόνες</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Αρχεία</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Βίντεο</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Ήχος</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Άλλο</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>όλα τα άλλα</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Φάκελος: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Μάσκα: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Επιλέξτε ένα φάκελο</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Φάκελοι και κατηγορίες</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Εγκαταστάτες και εξαιρέσεις</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Συμπεριφορά και ασφάλεια</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Η επαλήθευση αντιγραφής απέτυχε: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Οι φάκελοι μετονομάστηκαν: {0}. Τα αρχεία μετακινήθηκαν: {1}. Απέτυχε: {2}.</value></data>
+</root>

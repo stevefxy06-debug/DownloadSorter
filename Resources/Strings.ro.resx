@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Save" xml:space="preserve"><value>Salvați</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Anulează</value></data>
+  <data name="Close" xml:space="preserve"><value>Închide</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Reîmprospătați</value></data>
+  <data name="Back" xml:space="preserve"><value>Înapoi</value></data>
+  <data name="Next" xml:space="preserve"><value>În continuare</value></data>
+  <data name="ApplyAndRun" xml:space="preserve"><value>Aplicați și alergați</value></data>
+  <data name="ShowPreview" xml:space="preserve"><value>Afișează previzualizarea</value></data>
+  <data name="Browse" xml:space="preserve"><value>Răsfoiește</value></data>
+  <data name="Delete" xml:space="preserve"><value>Ștergeți</value></data>
+  <data name="AddCategory" xml:space="preserve"><value>Adăugați o categorie</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Adăugați dosar</value></data>
+  <data name="AddMask" xml:space="preserve"><value>Adăugați mască de fișier</value></data>
+  <data name="AddMaskExample" xml:space="preserve"><value>Adăugați mască ({0})</value></data>
+  <data name="Languages" xml:space="preserve"><value>Limbi</value></data>
+  <data name="AutoLanguage" xml:space="preserve"><value>Auto (limba sistemului)</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Puteți schimba limba mai târziu în Setări.</value></data>
+  <data name="WizardTitle" xml:space="preserve"><value>{0} - Expert de configurare</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>{0} - Setări</value></data>
+  <data name="LogTitle" xml:space="preserve"><value>{0} - Jurnal de operare</value></data>
+  <data name="OldTitle" xml:space="preserve"><value>Instalatori vechi</value></data>
+  <data name="TrayText" xml:space="preserve"><value>{0} - sortator de descărcări</value></data>
+  <data name="Step1Title" xml:space="preserve"><value>Pasul 1 din 6 - Limbă</value></data>
+  <data name="Step2Title" xml:space="preserve"><value>Pasul 2 din 6 - Destinație</value></data>
+  <data name="Step3Title" xml:space="preserve"><value>Pasul 3 din 6 - Categorii</value></data>
+  <data name="Step4Title" xml:space="preserve"><value>Pasul 4 din 6 - Instalatori</value></data>
+  <data name="Step5Title" xml:space="preserve"><value>Pasul 5 din 6 - Excluderi</value></data>
+  <data name="Step6Title" xml:space="preserve"><value>Pasul 6 din 6 - Examinați și aplicați</value></data>
+  <data name="LanguagePageTitle" xml:space="preserve"><value>Alegeți limba interfeței</value></data>
+  <data name="LanguageStepHint" xml:space="preserve"><value>Programul poate detecta automat limba sistemului.</value></data>
+  <data name="DestTitle" xml:space="preserve"><value>Alegeți unde vor fi plasate fișierele sortate</value></data>
+  <data name="DestInsideRecommended" xml:space="preserve"><value>Descărcări interne (recomandat)</value></data>
+  <data name="DestInside" xml:space="preserve"><value>Descărcări din interior</value></data>
+  <data name="DestNextTo" xml:space="preserve"><value>Lângă Descărcări ({0})</value></data>
+  <data name="DestCustom" xml:space="preserve"><value>Dosar personalizat</value></data>
+  <data name="SourceLabel" xml:space="preserve"><value>Dosar sursă:</value></data>
+  <data name="StructureTitle" xml:space="preserve"><value>Structura folderului va arăta astfel</value></data>
+  <data name="NoCategories" xml:space="preserve"><value>(nu sunt selectate categorii - fișierele vor rămâne acolo unde sunt)</value></data>
+  <data name="CategoriesTitle" xml:space="preserve"><value>Selectați categoriile de care aveți nevoie. Le puteți redenumi - numele devine numele folderului.</value></data>
+  <data name="CategoriesHint" xml:space="preserve"><value>Listează extensiile separate prin virgule. Categoria „{0}” cuprinde toate celelalte.</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Activat</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Numele dosarului</value></data>
+  <data name="Extensions" xml:space="preserve"><value>Extensii (separate prin virgulă)</value></data>
+  <data name="InstallersTitle" xml:space="preserve"><value>Programele de instalare sunt cea mai frecventă cauză a aglomerației în Descărcări</value></data>
+  <data name="MoveInstallers" xml:space="preserve"><value>Mutați în dosarul „{0}”.</value></data>
+  <data name="MoveInstallersSettings" xml:space="preserve"><value>Mutați instalatorii într-un folder separat</value></data>
+  <data name="LeaveInstallers" xml:space="preserve"><value>Nu atingeți instalatorii</value></data>
+  <data name="LeaveInstallersSettings" xml:space="preserve"><value>Nu atingeți instalatorii</value></data>
+  <data name="OfferDeleteOld" xml:space="preserve"><value>Oferiți ștergerea programelor de instalare vechi</value></data>
+  <data name="DaysLabel" xml:space="preserve"><value>Zile:</value></data>
+  <data name="DaysUnit" xml:space="preserve"><value>zile</value></data>
+  <data name="DeleteSafety" xml:space="preserve"><value>Programul nu va șterge niciodată nimic de la sine: va apărea o notificare cu butoanele „{0}” și „{1}”.</value></data>
+  <data name="ExclusionsTitle" xml:space="preserve"><value>Programul nu atinge niciodată fișierele și folderele din această listă</value></data>
+  <data name="ExclusionExample" xml:space="preserve"><value>Exemplu: {0} este un folder de lucru care nu trebuie sortat; masca {1}.</value></data>
+  <data name="PreviewHint" xml:space="preserve"><value>Faceți clic pe „{0}” pentru a vedea planul de sortare.</value></data>
+  <data name="SortNow" xml:space="preserve"><value>Sortați fișierele existente imediat după aplicare</value></data>
+  <data name="File" xml:space="preserve"><value>Fișier</value></data>
+  <data name="Category" xml:space="preserve"><value>categorie</value></data>
+  <data name="Destination" xml:space="preserve"><value>Destinație</value></data>
+  <data name="Note" xml:space="preserve"><value>Notă</value></data>
+  <data name="PreviewSummary" xml:space="preserve"><value>{0} fișier(e) ar fi mutat(e), {1} omis.</value></data>
+  <data name="PreviewSummaryDeleted" xml:space="preserve"><value>{0} vechi program(e) de instalare mai vechi de {1} zile vor fi oferite spre ștergere.</value></data>
+  <data name="PreviewSummaryNoDeletion" xml:space="preserve"><value>Ștergerea programelor de instalare vechi este dezactivată.</value></data>
+  <data name="PreviewError" xml:space="preserve"><value>Previzualizarea nu a putut fi creată: {0}</value></data>
+  <data name="SourceInfo" xml:space="preserve"><value>Sursa: {0}</value></data>
+  <data name="PreviewPlan" xml:space="preserve"><value>Plan: mutați {0} fișier(e), omiteți {1}, programe de instalare vechi: {2}.</value></data>
+  <data name="PreviewSettingsError" xml:space="preserve"><value>Eroare de previzualizare: {0}</value></data>
+  <data name="Actions" xml:space="preserve"><value>Acțiuni</value></data>
+  <data name="RestartWizard" xml:space="preserve"><value>Reporniți asistentul de configurare</value></data>
+  <data name="UndoLast" xml:space="preserve"><value>Anulați ultima sortare</value></data>
+  <data name="ResetSorting" xml:space="preserve"><value>Resetați sortarea</value></data>
+  <data name="OpenLog" xml:space="preserve"><value>Deschideți jurnalul</value></data>
+  <data name="DeleteWarning" xml:space="preserve"><value>Fișierele sunt șterse numai după confirmarea dvs. în fereastra de notificare.</value></data>
+  <data name="AutoStart" xml:space="preserve"><value>Rulați la pornirea Windows</value></data>
+  <data name="WatchFolder" xml:space="preserve"><value>Urmăriți folderul Descărcări</value></data>
+  <data name="StableLabel" xml:space="preserve"><value>Considerați un fișier complet atunci când dimensiunea acestuia rămâne neschimbată</value></data>
+  <data name="SecondsUnit" xml:space="preserve"><value>sec.</value></data>
+  <data name="Time" xml:space="preserve"><value>timpul</value></data>
+  <data name="From" xml:space="preserve"><value>De la</value></data>
+  <data name="To" xml:space="preserve"><value>Pentru a</value></data>
+  <data name="Status" xml:space="preserve"><value>Stare</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Mutați istoricul</value></data>
+  <data name="StatusMoved" xml:space="preserve"><value>Mutat</value></data>
+  <data name="StatusUndone" xml:space="preserve"><value>Anulat</value></data>
+  <data name="StatusDeleted" xml:space="preserve"><value>Șters</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>Ștergeți jurnalul</value></data>
+  <data name="OldHeader" xml:space="preserve"><value>Vă sugerăm să ștergeți vechile programe de instalare</value></data>
+  <data name="OldHint" xml:space="preserve"><value>Selectați-le pe cele pe care le puteți șterge. Nimic nu va fi șters fără confirmarea dvs.</value></data>
+  <data name="DeleteSelected" xml:space="preserve"><value>Ștergeți selectat</value></data>
+  <data name="KeepAll" xml:space="preserve"><value>Păstrează totul</value></data>
+  <data name="DaysShort" xml:space="preserve"><value>{0} zile</value></data>
+  <data name="TraySettings" xml:space="preserve"><value>Deschideți setările</value></data>
+  <data name="TrayLog" xml:space="preserve"><value>Deschideți jurnalul</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pauză</value></data>
+  <data name="TrayResume" xml:space="preserve"><value>Reluați</value></data>
+  <data name="TrayUndo" xml:space="preserve"><value>Anulați ultima sortare</value></data>
+  <data name="TrayReset" xml:space="preserve"><value>Resetați sortarea</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Ieșire</value></data>
+  <data name="NotifyActive" xml:space="preserve"><value>Sortarea este activă.</value></data>
+  <data name="NotifyPauseTitle" xml:space="preserve"><value>Întrerupt</value></data>
+  <data name="NotifyPause" xml:space="preserve"><value>Fișierele noi nu sunt sortate deocamdată.</value></data>
+  <data name="NotifyResumeTitle" xml:space="preserve"><value>Sortarea a fost reluată</value></data>
+  <data name="NotifyResume" xml:space="preserve"><value>Programul urmărește din nou Descărcări.</value></data>
+  <data name="NotifyOldTitle" xml:space="preserve"><value>Instalatori vechi</value></data>
+  <data name="NotifyOld" xml:space="preserve"><value>Oferiți să ștergeți {0} instalatori mai vechi de {1} zile.</value></data>
+  <data name="NotifyDeletedTitle" xml:space="preserve"><value>Instalatorii au fost șterse</value></data>
+  <data name="NotifyDeleted" xml:space="preserve"><value>Fișiere șterse: {0}.</value></data>
+  <data name="NotifyUndoTitle" xml:space="preserve"><value>Anulați ultima sortare</value></data>
+  <data name="NotifyResetTitle" xml:space="preserve"><value>Resetați sortarea</value></data>
+  <data name="ResetConfirm1" xml:space="preserve"><value>Returnați toate fișierele din folderele de sortare înapoi în Descărcări și eliminați dosarele goale?</value></data>
+  <data name="ResetConfirm2" xml:space="preserve"><value>Setările și jurnalul nu se vor modifica. Niciun fișier nu va fi șters.</value></data>
+  <data name="ResetSummary" xml:space="preserve"><value>Fișiere returnate: {0}. Dosarele goale au fost eliminate: {1}.</value></data>
+  <data name="ResetSummaryFailed" xml:space="preserve"><value>Returul eșuat: {0}.</value></data>
+  <data name="ResetSummarySkipped" xml:space="preserve"><value>Dosare ignorate: {0}.</value></data>
+  <data name="NotifyErrorTitle" xml:space="preserve"><value>{0} - eroare</value></data>
+  <data name="UndoEmpty" xml:space="preserve"><value>Nimic de anulat - jurnalul de mutare este gol.</value></data>
+  <data name="UndoDone" xml:space="preserve"><value>Anulat: {0} din {1} fișiere au revenit la locațiile inițiale.</value></data>
+  <data name="NoteTemp" xml:space="preserve"><value>Fișier de descărcare temporară - omis</value></data>
+  <data name="NoteExcluded" xml:space="preserve"><value>Exclus printr-o regulă</value></data>
+  <data name="NoteInstallersUntouched" xml:space="preserve"><value>Instalatorii sunt lăsați neatinse</value></data>
+  <data name="NoteNoCategory" xml:space="preserve"><value>Nicio categorie care se potrivește</value></data>
+  <data name="NoteOldInstaller" xml:space="preserve"><value>Program de instalare vechi - va fi oferită ștergerea</value></data>
+  <data name="CatInstallers" xml:space="preserve"><value>Instalatori</value></data>
+  <data name="CatDocuments" xml:space="preserve"><value>Documente</value></data>
+  <data name="CatImages" xml:space="preserve"><value>Imagini</value></data>
+  <data name="CatArchives" xml:space="preserve"><value>Arhivele</value></data>
+  <data name="CatVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="CatAudio" xml:space="preserve"><value>Audio</value></data>
+  <data name="CatOther" xml:space="preserve"><value>Altele</value></data>
+  <data name="FallbackExtensions" xml:space="preserve"><value>orice altceva</value></data>
+  <data name="FolderLabel" xml:space="preserve"><value>Dosar: {0}</value></data>
+  <data name="MaskLabel" xml:space="preserve"><value>Mască: {0}</value></data>
+  <data name="ChooseFolder" xml:space="preserve"><value>Selectați un folder</value></data>
+  <data name="TabFolders" xml:space="preserve"><value>Foldere și categorii</value></data>
+  <data name="TabInstallersExclusions" xml:space="preserve"><value>Instalatori și excluderi</value></data>
+  <data name="TabBehavior" xml:space="preserve"><value>Comportament și siguranță</value></data>
+  <data name="CopyCheckFailed" xml:space="preserve"><value>Verificarea copierii a eșuat: {0}</value></data>
+  <data name="FolderRenameSummary" xml:space="preserve"><value>Dosare redenumite: {0}. Fișierele mutate: {1}. Eșuat: {2}.</value></data>
+</root>
