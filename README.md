@@ -18,10 +18,9 @@ It never deletes anything automatically. Old installers are only *offered* for d
 
 ## Quick start (no build required)
 
-1. Download `DownloadSorter-win-x64.zip` from the [latest release](../../releases/latest).
-2. Extract the **whole archive** into any folder. Do not move `DownloadSorter.exe` away from the other files in the archive — language resources live in the subfolders next to it.
-3. Run `DownloadSorter.exe`. There is no installer; it is a portable self-contained app (the .NET runtime is not required).
-4. Complete the wizard (see below). Afterwards the app minimizes to the tray and starts automatically with Windows unless you disable that option.
+1. Download `DownloadSorter.exe` from the [latest release](../../releases/latest). It is a single file (about 1.2 MB).
+2. Copy it anywhere and run it. There is no installer and no extra folders — all 67 translations are built into the executable. The **.NET 8 Desktop Runtime** must be installed on the PC (it is already present if you can build the project from source).
+3. Complete the wizard (see below). Afterwards the app minimizes to the tray and starts automatically with Windows unless you disable that option.
 
 Two useful launch modes:
 
@@ -117,16 +116,16 @@ Requirements: Windows 10/11 and .NET SDK 8.0.
 
 ```bat
 dotnet build -c Release
-dotnet publish -c Release -r win-x64 --self-contained true
+dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:IncludeAllContentForSelfExtract=true -p:DebugType=None
 ```
 
-The self-contained executable is produced at:
+The result is a single file:
 
 ```text
 bin\Release\net8.0-windows\win-x64\publish\DownloadSorter.exe
 ```
 
-Keep the whole `publish` folder together: it contains the satellite resource folders with the translations.
+The translation files in `Resources/` are embedded into the executable, so no satellite folders are produced.
 
 ---
 
@@ -135,7 +134,7 @@ Keep the whole `publish` folder together: it contains the satellite resource fol
 - `App.xaml` / `App.xaml.cs` — entry point, service wiring, tray, window lifecycle and single-instance handling.
 - `Models/` — settings, categories, exclusions, log and preview records.
 - `Services/` — settings/log storage, sorting, watcher, undo, autostart, tray, localization and legacy-folder migration.
-- `Resources/Strings*.resx` — UI translations (neutral English plus 66 satellite cultures).
+- `Resources/Strings*.resx` — UI translations (neutral English plus 66 cultures), embedded into the exe at build time.
 - `ViewModels/` — wizard, settings, log and old-installer window state.
 - `WizardWindow`, `SettingsWindow`, `LogWindow`, `OldInstallersWindow` — WPF windows.
 
